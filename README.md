@@ -7,20 +7,34 @@ graphics, sound, input and storage have been reimplemented for the Wii U.
 
 This is a fan project, not affiliated with or endorsed by Square Enix or Nintendo. Final Fantasy is a trademark of Square Enix.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![A town with the minimap](docs/images/minimap.png) | ![A battle that goes on by itself](docs/images/auto-battle.png) |
+| Minimap, and random encounters turned off with a stick press | Auto battle, with the windows extended to the edges |
+| ![The world map with the CRT filter](docs/images/crt-filter.png) | ![The page of an enemy](docs/images/bestiary.png) |
+| CRT filter | Bestiary |
+| ![The list of tracks](docs/images/music-player.png) | ![A question on the Lunar Whale](docs/images/blue-planet.png) |
+| Music player | Return to the Blue Planet |
+
 ## Highlights
 
 ### Improvements over the original
 
 - **Resolution:** 720p at 60 frames per second, in widescreen or 4:3, shown on the TV and the GamePad at the same time.
-- **Picture filters:** Sharp, Bilinear, Soft, Scanlines and CRT, with adjustable saturation.
-- **Text:** high-resolution lettering, with two optional pixel fonts.
+- **Text:** high-resolution lettering.
 - **Battle screen:** the lower windows extend to the edges of the screen in widescreen.
 - **Controllers:** GamePad, Wii U Pro Controller, Classic Controller and Wii Remote, with configurable buttons.
-- **Languages:** English, French, Japanese, Spanish and Brazilian Portuguese, which can be changed without restarting the game.
+- **Language selection:** the language can be changed at any time, without restarting the game.
 - **Saved games:** stored on the SD card, with support for importing a save from the Wii.
 
 ### New features
 
+- **Spanish and Brazilian Portuguese translations:** neither language was available in the original game, including its European version. English, French and
+  Japanese are also supported.
+- **Picture filters:** Sharp, Bilinear, Soft, Scanlines and CRT, with adjustable saturation.
+- **Pixel fonts:** two optional fonts in the style of the classic games, Pixel and Classic.
 - **Exploration:** faster walking, adjustable random encounters, and a minimap with a chest counter.
 - **Battles:** auto battle with the − Button, full experience for every member still standing, balanced turns, and an option to pause time while choosing commands.
 - **Quicksave:** a Quicksave that remains available after it is loaded.
