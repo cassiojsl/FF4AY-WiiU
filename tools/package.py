@@ -92,6 +92,8 @@ def check_parts(parts):
     parts = b'\0'.join(parts)
     if any(key in parts for key in _keys()):
         raise Refused('the program has a key in it')
+    if build.without_homes(parts) != parts:
+        raise Refused('the program has the name of a folder of someone')
     pieces = {parts[at:at + 32] for at in range(0, len(parts) - 31, 4)}
     for data in contents():
         for at in range(0, len(data) - 36, max(len(data) // 5000, 4)):

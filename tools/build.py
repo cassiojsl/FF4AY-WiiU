@@ -5,6 +5,7 @@ Usage:  python tools/build.py [--run [seconds]]       (--run opens it in Cemu an
 import glob
 import json
 import os
+import re
 import shutil
 import struct
 import subprocess
@@ -64,6 +65,11 @@ LIBRARIES = ['-L' + os.path.join(WUT, 'usr', 'lib'), '-L' + os.path.join(DEVKITP
              '-lmocha', '-lcurl', '-lmbedtls', '-lmbedx509', '-lmbedcrypto', '-lbrotlidec', '-lbrotlicommon', '-lz', '-lwut', '-lm']
 
 
+def without_homes(data):
+    """The same bytes, with dots for each folder of a user of Windows: a library may keep the name of the file it was compiled from."""
+    return re.sub(rb'[A-Za-z]:[/\\]Users[/\\][^/\\\0]+', lambda found: b'.' * len(found[0]), data)
+
+
 def link(name, objects, specs, content=None, title='Final Fantasy IV: The After Years', short='FF4 The After Years'):
     """build/<name>.wuhb, with the files of the folder `content`, if any."""
     elf, rpx, wuhb = (os.path.join(BUILD, name + end) for end in ('.elf', '.rpx', '.wuhb'))
@@ -76,6 +82,10 @@ def link(name, objects, specs, content=None, title='Final Fantasy IV: The After 
     if GAME in objects:
         with open(os.path.join(ROOT, 'orig', 'main.dol'), 'rb') as f, open(ORIGINS) as places:
             recipe.install(loaded, elf, f.read(), os.path.join(BUILD, name + '.map'), json.load(places))
+    with open(loaded, 'rb') as f:
+        data = f.read()
+    with open(loaded, 'wb') as f:
+        f.write(without_homes(data))
     run(os.path.join(DEVKITPRO, 'tools', 'bin', 'elf2rpl.exe'), loaded, rpx)
     run(os.path.join(DEVKITPRO, 'tools', 'bin', 'wuhbtool.exe'), rpx, wuhb, *(['--content=' + content] if content else []),
         '--icon=' + os.path.join(ROOT, 'assets', 'icon.png'), '--name=' + title, '--short-name=' + short)

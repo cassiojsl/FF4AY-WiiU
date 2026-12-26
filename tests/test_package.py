@@ -44,6 +44,16 @@ class PackageTest(unittest.TestCase):
         with self.assertRaisesRegex(package.Refused, 'contents'):
             package.check_parts([b'abc' + content[len(content) // 2:][:0x10000]])
 
+    def test_whose_computer(self):
+        """A library may keep where it was compiled, with the name of whoever did it."""
+        path = b'C:/Users/' + b'someone/lib/a.cpp\0'
+        with self.assertRaisesRegex(package.Refused, 'a folder of someone'):
+            package.check_parts([b'abc' + path])
+        without = build.without_homes(b'abc' + path + b'def')
+        self.assertEqual(without, b'abc' + bytes(b'.' * 16) + b'/lib/a.cpp\0def')
+        package.check_parts([without])
+        package.check_parts(package.parts())
+
     def test_game_in_the_program(self):
         """The check itself is that of tests/test_recipe.py: here, that it is made, and that a failure stops the package."""
         self.assertTrue(package.is_blank())
