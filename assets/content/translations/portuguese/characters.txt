@@ -1,0 +1,55 @@
+# Names of characters. Those that do not change are not here.
+# Each text of the game is after [en], and the Portuguese one after [pt], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #61591188aa338b4a]
+[pt]
+Encapuzado
+
+[en #424dbc1360c76777]
+[pt]
+Ancião
+
+[en #37edeeaec5ab0b5e]
+[pt]
+Monge
+
+[en #b6a6e12ab0b8992d]
+[pt]
+H. de preto
+
+[en #8378a0ed044ec272]
+[pt]
+Mago negro
+
+[en #07fe25fa19c67254]
+[pt]
+Maga branca
+
+[en #162c339a6a91ffa1]
+[pt]
+Monge A
+
+[en #162c309a6a91fa88]
+[pt]
+Monge B
+
+[en #162c319a6a91fc3b]
+[pt]
+Monge C
+
+[en #f596f04d6bcca591]
+[pt]
+Guarda A
+
+[en #f596ed4d6bcca078]
+[pt]
+Guarda B
+
+[en #f596ee4d6bcca22b]
+[pt]
+Guarda C
+
+[en #e6be6101638ef6bd]
+[pt]
+Reservado

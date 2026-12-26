@@ -1,0 +1,1462 @@
+# Menus, shops, saving and messages of the console.
+# Each text of the game is after [en], and the Portuguese one after [pt], with the same line breaks the game shows.
+# [en 63] is only for text number 63 of the list, when the same English word needs another translation there.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #cb489a1a173ac3f0]
+[pt]
+Sim
+
+[en #09205907b5b56cda]
+[pt]
+Não
+
+[en #eb148b1998869903]
+[pt]
+Gil
+
+[en #fe386c25c1567ecf]
+[pt]
+Itens
+
+[en #f35cbf0baf87ac8c]
+[pt]
+Magia
+
+[en #f057a0e36865982f]
+[pt]
+Combos
+
+[en #2a53ff3d816fe533]
+[pt]
+Equipar
+
+[en #ad3e3c8146fc920f]
+[pt]
+Status
+
+[en #cc118b0e140eb557]
+[pt]
+Grupo
+
+[en #207816839f365e8c]
+[pt]
+Formação
+
+[en #9d8b8aa2b404c2c8]
+[pt]
+Ajustes
+
+[en #7f6fb87aa1c562b9]
+[pt]
+Salvar ráp.
+
+[en #33f85f24c0f5f008]
+[pt]
+Salvar
+
+[en #d0152422905e8c8d]
+[pt]
+Superfície
+
+[en #244c3c350ac00d24]
+[pt]
+Superfície lunar
+
+[en #8a314de4fb21b2ab]
+[pt]
+Subterrâneo
+
+[en #c26501e3ade7da3c]
+[pt]
+Usar
+
+[en #63e9a3bd88895816]
+[pt]
+Armas
+
+[en #ed3267c1d2c3a7f4]
+[pt]
+Armaduras
+
+[en #366991b9c9287765]
+[pt]
+Direita
+
+[en #a5c371b4bb75e590]
+[pt]
+Esquerda
+
+[en 63 #a5c371b4bb75e590]
+[pt]
+Resta
+
+[en #351c13d86108cce3]
+[pt]
+Cabeça
+
+[en #f7dbe8a7c839a675]
+[pt]
+Corpo
+
+[en #f9f8e019a044fd15]
+[pt]
+Braço
+
+[en #aa87cd9fad808d82]
+[pt]
+Modo de batalha
+
+[en #3153b3f0bf997bb0]
+[pt]
+Vel. da batalha
+
+[en #d8b4721c20af1645]
+[pt]
+Mensagens
+
+[en #ef7909a72b582e96]
+[pt]
+Cor das janelas
+
+[en #6769de3e1eac7922]
+[pt]
+Voltar ao título
+
+[en #e1b22867dd5bfee2]
+[pt]
+Como o tempo passa na batalha.
+
+[en #a942f175227cc2c9]
+[pt]
+A velocidade do tempo na batalha.
+
+[en #5f582309d257db25]
+[pt]
+Escolha a velocidade das mensagens na batalha.
+
+[en #c1e0bc1a563a1224]
+[pt]
+Escolha o tipo de cor do fundo
+das janelas.
+
+[en #20de4b570184a0fa]
+[pt]
+Sair do jogo sem salvar e
+voltar à tela de título.
+
+[en #5b23b6f9cc1100c9]
+[pt]
+Magia branca
+
+[en #b4c99bbe51e02907]
+[pt]
+Magia negra
+
+[en #4ebc17f75aa10e2b]
+[pt]
+Invocações
+
+[en #df4be7d621198b41]
+[pt]
+Ninjutsu
+
+[en #128b4e4330a9aa9a]
+[pt]
+Provisões
+
+[en #93005ba1cfcdeba4]
+[pt]
+Armas
+
+[en #6a0d95758e0cdde3]
+[pt]
+Armaduras
+
+[en #166a4319b11387ab]
+[pt]
+Comprar
+
+[en #57a6e024d5764965]
+[pt]
+Vender
+
+[en #19bee21a859fbea0]
+[pt]
+Sair
+
+[en #5610df96e15f403b]
+[pt]
+Olá! Do que precisa?
+
+[en #8bf26211ed82a16d]
+[pt]
+Como posso ajudar?
+
+[en #0ebe8490d57a64e9]
+[pt]
+Quantos vai querer?
+
+[en #6fb34c2ad0488423]
+[pt]
+O que quer vender?
+
+[en #2cf2ac6a6d891b8e]
+[pt]
+Quantos vai vender?
+
+[en #71f3ef0bef301c72]
+[pt]
+Você não tem dinheiro suficiente.
+
+[en #4985a35bc213b5e5]
+[pt]
+Você não pode levar mais.
+
+[en #29024a4ece783bcc]
+[pt]
+Desculpe.
+
+[en #1bcf2eb9df7946ee]
+[pt]
+O jogo vai
+fechar. Salvar
+rápido?
+
+[en #7a082fc48506fb54]
+[pt]
+Salvo.
+Use "Carregar ráp."
+para continuar
+depois.
+
+[en #cbbd59ab8024dd08]
+[pt]
+Erro ao salvar.
+
+[en #bf0c7dd234427318]
+[pt]
+Fase
+
+[en #779d92f40b8f4474]
+[pt]
+Efeito
+
+[en #625ad019db843f94]
+[pt]
+Usar
+
+[en #7d3a8fe1b94bbc2c]
+[pt]
+Organizar
+
+[en #1c30a872de45cf8c]
+[pt]
+Largar
+
+[en #6f08f70b7e79c12b]
+[pt]
+Organizado por %s.
+
+[en #bffa0360e54ec2fe]
+[pt]
+Jogar isto fora?
+
+[en #35533924eaacdaad]
+[pt]
+Usar em quem?
+
+[en #48e186fb300e5464]
+[pt]
+Tempo
+
+[en #0d26c806dce48ab0]
+[pt]
+Não pode usar magia.
+
+[en #c686b79ee4944898]
+[pt]
+PM nec.
+
+[en #9f5a5f23312798f0]
+[pt]
+Membros
+
+[en #ce89b870a30590ee]
+[pt]
+Otimizar
+
+[en #113a7872e9ddd520]
+[pt]
+Destro
+
+[en #a29555659973fc1f]
+[pt]
+Canhoto
+
+[en #4ef8e2592f600b2e]
+[pt]
+Ambidestro
+
+[en #c552c510432cf351]
+[pt]
+Não dá para tirar. Inventário cheio.
+
+[en #6665843c86857d22]
+[pt]
+Falta espaço para tirar tudo.
+
+[en #09195207b5af4247]
+[pt]
+Nv
+
+[en #09276807b5bba505]
+[pt]
+PV
+
+[en #09166a07b5ad3538]
+[pt]
+PM
+
+[en #d9874b198e84a5a8]
+[pt]
+EXP
+
+[en #0fbf6dc6a1966408]
+[pt]
+Próx.
+
+[en #82c21acdbcd6e830]
+[pt]
+Força
+
+[en #e24130f1123560a0]
+[pt]
+Velocidade
+
+[en #5f951de778479e56]
+[pt]
+Vigor
+
+[en #e11126731c7f1f6b]
+[pt]
+Intelecto
+
+[en #2bcebd02960a6fe8]
+[pt]
+Espírito
+
+[en #41431f2bbdc5fd3d]
+[pt]
+Ataque
+
+[en #6c02f2ec8c3f52a4]
+[pt]
+Precisão
+
+[en #6958dbb3beffbfd3]
+[pt]
+Defesa
+
+[en #69c57ba556597e40]
+[pt]
+Evasão
+
+[en #6771ba39084d4868]
+[pt]
+Def. mágica
+
+[en #23ac19b8fb4360ff]
+[pt]
+Evas. mágica
+
+[en #af63f54c86021707]
+[pt]
+x
+
+[en #02b9520d419e40b7]
+[pt]
+Equipamento
+
+[en #9c5c6645f6238fcd]
+[pt]
+Habilidades
+
+[en #ddd778ce4b065548]
+[pt]
+Sem habilidades
+
+[en #890ea6022d96ab80]
+[pt]
+Espera
+
+[en #a45a194b58837e4f]
+[pt]
+Ativo
+
+[en #19e84b851836664f]
+[pt]
+Rápido
+
+[en #919e1424f589c498]
+[pt]
+Lento
+
+[en #ea0cb350ea71bc45]
+[pt]
+Degradê
+
+[en #fe31d1c784d29ef4]
+[pt]
+Liso
+
+[en #500fd71a4232050e]
+[pt]
+Vazio
+
+[en #afe9bbfbba27f5ca]
+[pt]
+Salvar jogo
+
+[en #b1adda0f36743449]
+[pt]
+Carregar jogo
+
+[en #fc6c1985b87fce80]
+[pt]
+Carregar ráp.
+
+[en #ac8256732f2ee1e5]
+[pt]
+Dados
+
+[en #6134d4b3c28fcee4]
+[pt]
+Escolha onde salvar.
+
+[en #af4c6a837352edde]
+[pt]
+Escolha o jogo
+a carregar.
+
+[en #dcded5d4a1a6d9c5]
+[pt]
+Você perderá o
+jogo rápido
+atual.
+
+[en #ae4cfc419c807753]
+[pt]
+Continuar do
+jogo rápido?
+
+[en #625d1003e72c8dd7]
+[pt]
+Salvar por cima
+destes dados?
+
+[en #689ed6d98e1e6682]
+[pt]
+Carregar
+estes dados?
+
+[en #c1b8136184d50e23]
+[pt]
+Jogo salvo.
+
+[en #f023069cdf630239]
+[pt]
+Erro ao salvar.
+
+[en #3741f519c32ac391]
+[pt]
+Novo
+
+[en #b4f1dffbb6be6302]
+[pt]
+Final
+
+[en #6680e504ccb07802]
+[pt]
+Cima: +10
+
+[en #e665f566abab107f]
+[pt]
+Direita: +1
+
+[en #de5352a5891088f7]
+[pt]
+Baixo: -10
+
+[en #b22bade907f52b0c]
+[pt]
+Esquerda: -1
+
+[en #502ec9ed3cdc60c0]
+[pt]
+Você tem:
+
+[en #e7ab612ae63438fe]
+[pt]
+Equipado:
+
+[en #a5d675ce1c9221dc]
+[pt]
+Formação do grupo
+
+[en #ea4f08110bb8f15d]
+[pt]
+Tirar
+
+[en #c141d5a7a88d79e6]
+[pt]
+Combo
+
+[en #4d1d709d51fdec0d]
+[pt]
+/Todos
+
+[en #db1595f5c742dfbb]
+[pt]
+Executar
+
+[en #df96df77cb79690e]
+[pt]
+Olá.
+Uma noite custa %d gil.
+Vai ficar conosco?
+
+[en #fa12f22aaacfb71f]
+[pt]
+Volte sempre, por favor.
+
+[en #427f69e9bc0f0c7e]
+[pt]
+Receio que não tenha dinheiro suficiente.
+
+[en #0d721f64ceab54f3]
+[pt]
+%s: Oba! Que emoção!
+
+[en #8378f0aeb1d2200c]
+[pt]
+Não há nada.
+
+[en #1542f217b902c16c]
+[pt]
+Um monstro no baú!
+
+[en #a9928fd4b9952740]
+[pt]
+O baú continha:
+%s!
+
+[en #155033c6bc361cf0]
+[pt]
+Achou %s!
+
+[en #a845921d564d33f7]
+[pt]
+O baú continha:
+%d gil!
+
+[en #bc4e447a8b67e547]
+[pt]
+Achou %d gil!
+
+[en #c411ecd57001251a]
+[pt]
+Lua nova
+
+[en #a7be76baea8f070a]
+[pt]
+Lua crescente
+
+[en #59550b6a99af3ee5]
+[pt]
+Lua cheia
+
+[en #7ec46a47d6e97be8]
+[pt]
+Lua minguante
+
+[en #b7a371822ed26471]
+[pt]
+Novo jogo
+
+[en #2f4f59fff0a99744]
+[pt]
+Escolher história
+
+[en #74a2ba7243532900]
+[pt]
+Salvar no servidor
+
+[en #39a40c2b78514678]
+[pt]
+Como jogar
+
+[en #731be4351ab876bb]
+[pt]
+Site oficial
+
+[en #d84aab12091b25c5]
+[pt]
+Teste campo
+
+[en #87ce448ced9eadcb]
+[pt]
+Teste do mundo
+
+[en #9920e7e13d3b9855]
+[pt]
+Teste de batalha
+
+[en #930a0c0ef6a3d1ee]
+[pt]
+Teste do final
+
+[en #094f56c7513db0d7]
+[pt]
+Quer mesmo sair?
+
+[en #a9ad45bc258a1f2a]
+[pt]
+APERTE QUALQUER BOTÃO
+
+[en #d44916c442f4aade]
+[pt]
+Erro ao carregar.
+
+[en #c3aaa3e829123afb]
+[pt]
+2009 SQUARE ENIX CO., LTD. All Rights Reserved.
+
+[en #af63b74c8601adad]
+[pt]
+:
+
+[en #c9598101984ad5ed]
+[pt]
+PAUSA
+
+[en #f896cf355a9d2fe0]
+[pt]
+Dados extras
+
+[en #61713b5ecf9423c0]
+[pt]
+Conectando. Aguarde
+
+[en #8fa20c53b60934b4]
+[pt]
+Wii Points atuais
+
+[en #5c31d89667df5bdf]
+[pt]
+Blocos livres
+
+[en #b679bf2afcb88d66]
+[pt]
+Wii Points necessários
+
+[en #a67449544eb283dc]
+[pt]
+Wii Points restantes
+
+[en #c062a5715e421e46]
+[pt]
+Blocos necessários
+
+[en #44b09655b8941754]
+[pt]
+Blocos restantes
+
+[en #d52dda8457c506b4]
+[pt]
+Wii Points usados
+
+[en #ca5de80d9b2a647c]
+[pt]
+Blocos usados
+
+[en #3d60209dad8700d2]
+[pt]
+Botão A: avançar   Botão B: voltar
+
+[en #a7e9a9e7493a1df8]
+[pt]
+Botão 2: avançar   Botão 1: voltar
+
+[en #dc9c6219da24762f]
+[pt]
+Começar
+%s?
+
+[en #2173a22399827b86]
+[pt]
+Ajustar tela
+
+[en #d59875086912a6b3]
+[pt]
+Ajusta a imagem à sua televisão.
+
+[en #d2b2c2e0bc84eab5]
+[pt]
+Ajuste a janela até ver
+os quatro cantos na tela.
+
+[en #1942f74385ab93ca]
+[pt]
+Posição X
+
+[en #55ea7fd587bed97f]
+[pt]
+Posição Y
+
+[en #b4cd14b56edabeb2]
+[pt]
+Tamanho
+
+[en #0379fc73608ab971]
+[pt]
+Pronto
+
+[en #3cad521a1cce0fe0]
+[pt]
+* É recomendável ajustar o tamanho
+da imagem à sua televisão.
+
+[en #c9d4c9d62ba3ad77]
+[pt]
+Estes ajustes estão bons?
+
+[en #09313a07b5c3ab60]
+[pt]
+Cima
+
+[en #032c13736048bf35]
+[pt]
+Baixo
+
+[en #16de78e6a34998f0]
+[pt]
+Reduzir
+
+[en #3b151ca64eb26ec1]
+[pt]
+Ampliar
+
+[en #032b27f88bdc3dce]
+[pt]
+Você completou: %s.
+
+[en #97a343c385d686c7]
+[pt]
+Salvar seu progresso?
+
+[en #992a1c83aae60ceb]
+[pt]
+Salvando aqui, você poderá usar seu nível,
+seus itens e outros dados nas
+outras histórias.
+
+[en #8929c67da78285b4]
+[pt]
+Voltar ao título
+sem salvar?
+
+[en #ce6df5f70d8a3b2b]
+[pt]
+Você pode usar nesta história os dados de
+uma história que já terminou.
+Carregar um jogo?
+
+[en #d54102fa8346a366]
+[pt]
+Grupo
+
+[en #26a08b4f26dc4060]
+[pt]
+Não dá para tirar
+%s
+do grupo!
+
+[en #fa6f4c9a622c2dfe]
+[pt]
+Verificando a memória do Wii
+
+[en #efcf950b3cc4fc3b]
+[pt]
+Idioma
+
+[en #dd35b688281b6dea]
+[pt]
+Japonês
+
+[en #4caed5b7a7e5d89b]
+[pt]
+Inglês
+
+[en #75a27f43413e02c5]
+[pt]
+Português
+
+[en #c90436f89ea9a66a]
+[pt]
+Controles
+
+[en #204a663da0167e04]
+[pt]
+Escolha o idioma do jogo.
+
+[en #2c9ceeabee265796]
+[pt]
+Escolha que jogador controla cada personagem.
+
+[en #07f87207b4b9d244]
+[pt]
+1J
+
+[en #08032407b4c3553f]
+[pt]
+2J
+
+[en #07ff5e07b4bfcef6]
+[pt]
+3J
+
+[en #07ee6007b4b15f29]
+[pt]
+4J
+
+[en #04f37df520a5142b]
+[pt]
+Conteúdo licenciado pela Nintendo.
+
+[en #5c6687c9b22049c3]
+[pt]
+Este conteúdo é licenciado pela Nintendo. Ao baixar
+este conteúdo, os Wii Points serão descontados dos
+que estão registrados no Wii Shop Channel.
+Baixar este conteúdo?
+
+[en #49075db5043470e6]
+[pt]
+É preciso ter Wii Points para baixar conteúdo.
+Saia do jogo, abra o Wii Shop Channel
+e confira seus Wii Points.
+
+[en #673d5b09699efcba]
+[pt]
+Wii Points insuficientes. Saia do jogo,
+abra o Wii Shop Channel e adicione Wii Points.
+
+[en #3e1a59ce5b50d74f]
+[pt]
+Não há espaço suficiente na memória do Wii para
+baixar este conteúdo.
+Libere %d blocos: passe dados para um cartão SD
+ou apague dados na tela de
+gerenciamento de dados.
+
+[en #0d3aebc2a6aa62e3]
+[pt]
+Não há espaço suficiente na memória do Wii para
+baixar este conteúdo.
+Passe dados para um cartão SD ou apague dados
+na tela de gerenciamento de dados.
+
+[en #ac68669f4b170401]
+[pt]
+O controle dos pais restringe o uso de Wii Points.
+Digite a senha para suspender
+a restrição por enquanto.
+
+[en #1f113643b10b2572]
+[pt]
+Estes dados salvos não podem ser usados, porque o
+conteúdo adicional de que precisam foi apagado.
+Para usá-los, baixe de novo o conteúdo adicional
+cuja licença você já comprou.
+
+[en #4ce183db7ab87ea8]
+[pt]
+O conteúdo adicional de
+FINAL FANTASY IV: The After Years tem erros.
+Apague-o na tela de gerenciamento de dados
+e baixe-o de novo.
+Se a mensagem voltar a aparecer,
+visite support.nintendo.com.
+
+[en #ca2705eaed147103]
+[pt]
+A compra não foi concluída.
+Saia do jogo e abra o Wii Shop Channel.
+
+[en #8ed76b10edd873ba]
+[pt]
+Não há espaço suficiente na memória do Wii para
+conectar ao servidor. Libere 1 bloco:
+passe dados para um cartão SD ou apague dados
+na tela de gerenciamento de dados.
+
+[en #2a89cf400d01eed9]
+[pt]
+Não há espaço suficiente na memória do Wii para
+conectar ao servidor.
+Passe dados para um cartão SD ou apague dados
+na tela de gerenciamento de dados.
+
+[en #1bf72d4b47b515ed]
+[pt]
+Não foi possível conectar à internet.
+Confira os ajustes de internet do Wii.
+
+[en #79a15c5fcc5eacf9]
+[pt]
+A senha digitada está incorreta.
+
+[en #56c89ca57e5bd480]
+[pt]
+O conteúdo adicional não pode ser baixado porque
+você não aceitou o contrato de usuário.
+Para baixá-lo, aceite o contrato de usuário
+nos ajustes do Wii.
+
+[en #08e580e1a6271911]
+[pt]
+Ocorreu um erro. Aguarde e tente de novo.
+
+Se o erro continuar, visite
+support.nintendo.com.
+
+[en #adb1f6f300d17c72]
+[pt]
+Download concluído.
+
+[en #7c557a9cb9a109c7]
+[pt]
+Baixando
+
+[en #19612c47a762c7e0]
+[pt]
+Código de erro:
+
+[en #10d2dbc4613397f0]
+[pt]
+Atualizado
+
+[en #bb4af824e77c6d72]
+[pt]
+Comprado
+
+[en #b87a1067596d7a10]
+[pt]
+Baixado
+
+[en #65de40fdf82a69eb]
+[pt]
+Wii Points
+
+[en #63ac029b9221d5e3]
+[pt]
+blocos
+
+[en #bb99d4ec27fbb263]
+[pt]
+Concluído
+
+[en #8469c59fd1af5256]
+[pt]
+: Avançar
+
+[en #8c903c7bf0c28740]
+[pt]
+: Voltar
+
+[en #90d874375d0690c4]
+[pt]
+Comprar conteúdo adicional
+
+[en #63d894b1ddb06289]
+[pt]
+Descrição
+
+[en #0c9be2c260c26834]
+[pt]
+História da Rydia
+
+[en #d1b2f64b15bdf944]
+[pt]
+Pacote 1
+
+[en #8a822cead24527de]
+[pt]
+História do Yang
+
+[en #4a92d46f92923b14]
+[pt]
+História do Palom
+
+[en #cd18beb9e3fdf03e]
+[pt]
+História do Edge
+
+[en #d1b2f94b15bdfe5d]
+[pt]
+Pacote 2
+
+[en #c8bfca20521273a0]
+[pt]
+História da Porom
+
+[en #2693be6ebca14b2c]
+[pt]
+História do Edward
+
+[en #d6a3b42c0c89a51e]
+[pt]
+História dos lunarianos
+
+[en #198b3a7895d44f77]
+[pt]
+Os cristais
+
+[en #e11f2ec56535321e]
+[pt]
+Eidolons acorrentados
+
+[en #c1f36bddb4fb61be]
+[pt]
+Yang / Palom / Edge
+
+[en #04656370c7f21877]
+[pt]
+O mestre de Fabul
+
+[en #499ea4d92a3a6979]
+[pt]
+A viagem do mago
+
+[en #d98367813e6d0fca]
+[pt]
+O pulso de Babil
+
+[en #fa11c88b3e731a69]
+[pt]
+Porom / Edward / Os lunarianos
+
+[en #27c28a6147d9aa2b]
+[pt]
+A Baleia Lunar desaparecida
+
+[en #57e93e41c1b1ae64]
+[pt]
+A sina de Damcyan
+
+[en #d7b0d0f3337333a2]
+[pt]
+O planeta azul que se foi
+
+[en #e1153675b17bfd1f]
+[pt]
+O devorador de planetas
+
+[en #1155b9a7317ccf44]
+[pt]
+Rydia volta ao seu segundo lar, o
+Feymarch, e é recebida com
+frieza pela rainha. De repente, o
+rei dos Eidolons e todos os seus
+súditos ficam imóveis, como
+pedra. Com Luca, a filha do rei
+dos anões, Rydia parte para o
+castelo anão para investigar.
+
+[en #d0972db8dbd070b6]
+[pt]
+Yang é o rei de Fabul, mas ainda
+treina todo dia com seus fiéis
+monges. Um dia, sua filha, a
+princesa Ursula, foge do castelo. Ao
+ir buscá-la no monte Hobs, Yang vê
+espantado as Asas Vermelhas no
+céu, prontas para invadir seu país...
+
+[en #b01abfff857577a3]
+[pt]
+O mago negro Palom jurou seguir
+os passos do falecido Tellah e se
+tornar um sábio. O ancião o envia
+a Troia para ensinar magia negra
+a Leonora, uma sacerdotisa
+novata. Para que um reino pacífico
+iria querer tanto poder? O caos
+que abala o mundo está prestes a
+chegar às portas de Troia...
+
+[en #355bf4e8490946e1]
+[pt]
+Edge honra o último desejo de seus
+pais como rei de Eblan. Seu reino
+voltou a prosperar, mas o brilho
+sinistro da Torre de Babil retornou.
+Para investigar esse mau presságio,
+Edge envia quatro de seus ninjas
+mais leais em missões secretas pelo
+mundo todo.
+
+[en #b777979e1e02e23c]
+[pt]
+Quando a Baleia Lunar parte da
+boca do dragão rumo à lua nova, a
+Estrada do Diabo se enche de
+monstros. Diante do perigo, o ancião
+de Mysidia ordena que Porom vá ao
+monte das Provações e procure o
+dragontino eremita que um dia
+serviu a Baron com orgulho...
+
+[en #19e6d5c949d5b1ca]
+[pt]
+Com a ajuda dos vizinhos, Edward
+trouxe de volta à vida o reino de
+Damcyan. Uma noite, vê um meteoro
+cair de seu castelo. Um emissário de
+Baron ordena que ele não se
+aproxime do local, e o rei viaja aos
+domínios de Cecil com Harley, sua
+secretária, em busca de uma
+explicação.
+
+[en #fa2400623c1a0455]
+[pt]
+Após sua grande batalha, os
+lunarianos partiram numa viagem
+sem fim, adormecidos até que
+chegasse a hora. Mas um deles
+desperta de um terrível pesadelo e
+descobre que os cristais da lua
+brilham com uma luz vermelha e
+sinistra em seu palácio...
+
+[en #bcb4d2a568cf3c2f]
+[pt]
+Com o mundo coberto de trevas,
+Rydia e Edge cruzam o céu no Falcon
+em busca dos velhos amigos.
+Enquanto isso, em seu castelo, o rei
+Cecil de Baron ergue a espada
+contra Kain, Rosa e Ceodore.
+Meteoros devastam o mundo. É
+possível deter a lua que se
+aproxima?
+
+[en #de567118447ca7c6]
+[pt]
+Economize comprando juntas neste
+pacote as histórias de Yang, Palom
+e Edge.
+
+[en #987c4aa50883a1d6]
+[pt]
+Economize comprando juntas neste
+pacote as histórias de Porom,
+Edward e dos lunarianos.
+
+[en #8078ded5ced1a362]
+[pt]
+O arquivo não pode ser usado: dados danificados.
+
+[en #efcb83b9fb617429]
+[pt]
+Arquivo danificado apagado.
+
+[en #e280f1582dbfc918]
+[pt]
+Não há espaço suficiente na memória do Wii.
+Libere %d blocos: passe dados para um cartão SD
+ou apague dados na tela de
+gerenciamento de dados do Wii.
+
+[en #5d8a589e05f1a261]
+[pt]
+Não há espaço suficiente na memória do Wii.
+Passe dados para um cartão SD ou apague dados
+na tela de gerenciamento de dados do Wii.
+
+[en #68f060f639f2502f]
+[pt]
+Criar um arquivo para salvar o jogo?
+
+[en #82e71924329bef24]
+[pt]
+Criando arquivo
+
+[en #14223561d9a7af90]
+[pt]
+Você não poderá salvar o jogo.
+Continuar mesmo assim?
+
+[en #c5e63e90f22b4cc5]
+[pt]
+Você não poderá salvar nem carregar jogos.
+Continuar mesmo assim?
+
+[en #b93a12b0d06caefc]
+[pt]
+gravar
+
+[en #4ce6531fbfddd605]
+[pt]
+ler
+
+[en #2e133252ee1a8dab]
+[pt]
+Consulte o manual do Wii para saber mais.
+
+[en #d90047daab7f9cd9]
+[pt]
+Ocorreu um erro ao acessar
+a memória do Wii.
+
+[en #f7ba67bf31e5c53e]
+[pt]
+Não foi possível acessar a memória do Wii.
+
+[en #351354d20bbddd12]
+[pt]
+A memória do Wii está danificada.
+
+[en #ec7c95036b556b40]
+[pt]
+Não há mais espaço na memória do Wii.
+
+[en #ffa29e95936fd289]
+[pt]
+Disponível
+
+[en #175cf3c8eb0463b2]
+[pt]
+Baixar?
+
+[en #92a9eccab6f0fae7]
+[pt]
+Mostra onde
+você está.
+
+[en #c748873501686b74]
+[pt]
+Você está aqui
+
+[en #3cbb519c59969421]
+[pt]
+Outros lugares
+
+[en #9bb102b5a29969de]
+[pt]
+Visão
+
+[en #a78a36b5ec45ffe7]
+[pt]
+Mude a cor de fundo das janelas.
+
+[en #6a1482d25c04bb12]
+[pt]
+Mudar a cor das janelas.
+
+[en #af640f4c86024335]
+[pt]
+R
+
+[en #af63fa4c86021f86]
+[pt]
+G
+
+[en #af63ff4c86022805]
+[pt]
+B
+
+[en #09974b4bc6f367a7]
+[pt]
+Com um controle desconectado,
+o jogador 1 assume o comando.
+
+[en #e3a750a3fa090610]
+[pt]
+Complete
+A atração da lua
+para jogar Os cristais.
+
+[en #10d4e03e1de4846e]
+[pt]
+Não há jogos com dados para importar.
+
+[en #1fdbd643d2c4d149]
+[pt]
+Sem dados
+
+[en #697bb956bc6fe57d]
+[pt]
+Importar
+estes dados?
+
+[en #5b8da019d83159ee]
+[pt]
+jan
+
+[en #f2cfb0199ca3b8c2]
+[pt]
+fev
+
+[en #1e187719b526368b]
+[pt]
+mar
+
+[en #f9f2c919a0406a52]
+[pt]
+abr
+
+[en #1e187019b5262aa6]
+[pt]
+mai
+
+[en #5b49a019d7f78d22]
+[pt]
+jun
+
+[en #5b499e19d7f789bc]
+[pt]
+jul
+
+[en #f9e7e619a0369414]
+[pt]
+ago
+
+[en #9844ab19fa9b214f]
+[pt]
+set
+
+[en #303dbf19bfa89149]
+[pt]
+out
+
+[en #3763f419c347a844]
+[pt]
+nov
+
+[en #e0a33719921aec13]
+[pt]
+dez
+
+[en #09085707b5a0d793]
+[pt]
+AM
+
+[en #09421b07b5d1e9e6]
+[pt]
+PM
+
+[en #3ba84bf4c5215f6d]
+[pt]
+História principal
+
+[en #8cec702402d0f765]
+[pt]
+Importar os dados de %s?
+
+[en #420c75b526b35282]
+[pt]
+conteúdo
+
+[en #cfeda3226d0ec868]
+[pt]
+[Voltar à tela de gerenciamento de dados do Wii]
+
+[en #2883acef6b353eab]
+[pt]
+O arquivo de sistema de "FINAL FANTASY IV: The After
+Years" está danificado.
+Apague "FINAL FANTASY IV: The After Years" na tela
+de gerenciamento de dados e baixe-o de novo
+no Wii Shop Channel.
+Se a mensagem voltar a aparecer,
+visite support.nintendo.com.
+
+[en #a7da0dbca1da3cfc]
+[pt]
+FINAL FANTASY IV
+
+[en #fd7023d4018b66dc]
+[pt]
+THE AFTER YEARS
+
+[en #fe608d4dfc1bac13]
+[pt]
+Pay & Play
+
+[en #71865a9f312ea97c]
+[pt]
+Voltar à tela de gerenciamento de dados do Wii
+
+[en #e7ceefc0444c4342]
+[pt]
+Salvando.
+Não toque no botão Power nem no RESET.
+
+[en #3a1c578fd936ba28]
+[pt]
+Não há espaço suficiente na memória do Wii.
+Libere %d blocos: passe dados para um cartão SD
+ou apague dados na tela de
+gerenciamento de dados do Wii.
+
+[en #5d8a589e05f1a261]
+[pt]
+Não há espaço suficiente na memória do Wii.
+Passe dados para um cartão SD ou apague dados
+na tela de gerenciamento de dados do Wii.
+
+[en #54a94b82a37353ac]
+[pt]
+O arquivo não pode ser usado
+porque os dados estão danificados.
+
+[en #997be255884aebb8]
+[pt]
+Apagar arquivo
+
+[en #d6f3dd5d5b75e368]
+[pt]
+A memória do Wii está danificada.
+Consulte o manual do Wii para saber mais.
+
+[en #fc727cafde1f14a0]
+[pt]
+Salvando. Não toque no
+botão Power nem no RESET.
+
+[en #478cc864861f42a4]
+[pt]
+Não foi possível acessar a memória do Wii.
+Consulte o manual do Wii para saber mais.
+
+[en #b9cdf76d25b5fbfd]
+[pt]
+Ocorreu um erro ao acessar a memória do Wii.
+Consulte o manual do Wii para saber mais.
+
+[en #e0afa2d3d1183abe]
+[pt]
+A bateria está fraca.
+
+[en #a2e03236e634e084]
+[pt]
+A comunicação com o Wii Remote
+foi interrompida.
+
+[en #c573fb15be600d28]
+[pt]
+O servidor não respondeu.
+Confira sua conexão com a internet.

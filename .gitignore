@@ -1,0 +1,10 @@
+# The game, its key and everything made from them
+*.wad
+*.dol
+*.app
+/keys/
+/orig/
+/build/
+# Downloaded tools
+/bin/
+__pycache__/

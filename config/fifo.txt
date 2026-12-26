@@ -1,0 +1,10 @@
+# Functions of the game that write vertices straight to the graphics chip. tools/split.py turns those writes
+# into calls of build/fifo.S.
+fn_800131A8
+fn_800133AC
+fn_800135B4
+fn_800137BC
+fn_800151A8
+fn_80019CA4
+fn_8001AADC
+fn_8001C0CC

@@ -1,0 +1,388 @@
+# Battle commands: name and description.
+# Each text of the game is after [en], and the Spanish one after [es], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #41431f2bbdc5fd3d]
+[es]
+Atacar
+
+[en #fe386c25c1567ecf]
+[es]
+Objetos
+
+[en #5b23b6f9cc1100c9]
+[es]
+Magia blanca
+
+[en #da61b737d2bae0ec]
+[es]
+Lanza magia blanca
+
+[en #b4c99bbe51e02907]
+[es]
+Magia negra
+
+[en #446a70a9e874186a]
+[es]
+Lanza magia negra
+
+[en #7552eba84af2d5da]
+[es]
+Invocar
+
+[en #ea6c0f405e6a7945]
+[es]
+Invoca a un eidolón
+
+[en #86dcb8d33eef4aea]
+[es]
+Oscuridad
+
+[en #15a477e9f9a165ad]
+[es]
+Saltar
+
+[en #5047d137393ee75e]
+[es]
+Salta muy alto y cae para
+causar un gran daño
+
+[en #aff9861a36a1ec31]
+[es]
+Rezar
+
+[en #f724fbf0e2c60d4c]
+[es]
+Reza para recuperar PV
+de todo el grupo
+
+[en #f9a3e0199ffcbd16]
+[es]
+Apuntar
+
+[en #84a3b3798f525730]
+[es]
+Ataque con arco que
+nunca falla
+
+[en #21905715d95b4173]
+[es]
+Concentrar
+
+[en #60e1507e1da5570d]
+[es]
+Reúne fuerzas y golpea
+con un gran daño
+
+[en #70b984de3ae12f5f]
+[es]
+Patada
+
+[en #e6d6b981d39eb734]
+[es]
+Ataca a todos los enemigos
+con una patada voladora
+
+[en #746fee84700f8918]
+[es]
+Resistir
+
+[en #2b32286302619ff3]
+[es]
+Cantar
+
+[en #1ddd23c251e147c0]
+[es]
+Efectos al azar en aliados
+o enemigos
+
+[en #77723273fe0ff27a]
+[es]
+Curar
+
+[en #88bd05c1af5cb42b]
+[es]
+Usa un objeto curativo
+en todo el grupo
+
+[en #1b61db587d3e3f26]
+[es]
+Huir
+
+[en #f188f133fc235d15]
+[es]
+Deja la batalla y ya no
+recibe ataques
+
+[en #b3848440dbfb823f]
+[es]
+Volver
+
+[en #0b84ff0da5cc9cb6]
+[es]
+Farol
+
+[en #d180c19879986b42]
+[es]
+Debilita al enemigo y
+sube tu intelecto
+
+[en #6ec9f70873a476ec]
+[es]
+Magia doble
+
+[en #38ba8a71f2892bfa]
+[es]
+Lanza un hechizo potente
+entre dos personas
+
+[en #0bab1a19aa66027b]
+[es]
+Llorar
+
+[en #a3a042445be96633]
+[es]
+Analizar
+
+[en #77e449f991a2fd06]
+[es]
+Descubre los PV y el punto
+débil del enemigo
+
+[en #16b8cad87bc5fb2f]
+[es]
+Lanzar
+
+[en #39b6071ad1862f01]
+[es]
+Lanza un arma para
+causar daño
+
+[en #d1c81913cc3f1280]
+[es]
+Robar
+
+[en #d888381220e09634]
+[es]
+Roba objetos al enemigo
+
+[en #df4be7d621198b41]
+[es]
+Ninjutsu
+
+[en #66c6c170afd50e2b]
+[es]
+Usa diversas artes ninja
+
+[en #81f26c0d582a0ef8]
+[es]
+Bendecir
+
+[en #3a5c5735a85544d2]
+[es]
+Todo el grupo recupera
+PV y PM poco a poco
+
+[en #69d88ef4b2618980]
+[es]
+Cubrir
+
+[en #981b69b08340feeb]
+[es]
+Recibe el daño en lugar
+de un aliado
+
+[en #087798a417f4c783]
+[es]
+Dejar de cubrir
+
+[en #21725265449b49c4]
+[es]
+Cubrir y atacar
+
+[en #d01c0b5384f27bda]
+[es]
+Recibe el daño de un
+aliado y contraataca
+
+[en #63236091066ae050]
+[es]
+Bendición
+
+[en #15196f2fb6d42912]
+[es]
+Bendice al grupo para
+recuperar PV y PM
+
+[en #a3cbfa9f60808674]
+[es]
+Golpe temerario
+
+[en #787323f302f61908]
+[es]
+Ataque arriesgado: causa
+gran daño si acierta
+
+[en #cb5c70c571dcc182]
+[es]
+Presión
+
+[en #56dea0ed94fb158f]
+[es]
+Impide que el enemigo
+se mueva
+
+[en #1e0a46ea74438b76]
+[es]
+Despertar
+
+[en #fd30ffb3c5255a1e]
+[es]
+Libera el poder lunario
+y mejora tus atributos
+
+[en #b58996906c5c62e3]
+[es]
+Provocar
+
+[en #392050c73be6aeaa]
+[es]
+Atrae los ataques
+del enemigo
+
+[en #d2a2c0889d3946c0]
+[es]
+Golpe y robo
+
+[en #016b7e0070ec995a]
+[es]
+Ataca y roba al
+mismo tiempo
+
+[en #f99df00be8d18f1d]
+[es]
+Gran lanzamiento
+
+[en #6004b26858cd4811]
+[es]
+Causa un gran daño,
+incluso desde atrás
+
+[en #4c0bc91734d02fc3]
+[es]
+Chakra
+
+[en #d0c24955a23c5790]
+[es]
+Cura PV y algunos estados
+alterados
+
+[en #614529c33d8e3880]
+[es]
+Tenketsu
+
+[en #43661a19c1d42c26]
+[es]
+Golpea el punto débil del
+enemigo: gran daño
+
+[en #3b17629fa6119776]
+[es]
+Lanzar gil
+
+[en #eaacefcf91c8c414]
+[es]
+Causa daño lanzando gil
+
+[en #74e60b428bf180df]
+[es]
+Vista aguda
+
+[en #75d0e1e1099d50fd]
+[es]
+Quita los efectos mágicos
+y crea un punto débil
+
+[en #12a1c62f88365d6b]
+[es]
+Saber
+
+[en #8890d58460a4e886]
+[es]
+Shuriken
+
+[en #67038030928b9f5e]
+[es]
+Lanza un shuriken para
+causar daño
+
+[en #c2fbec574eb2f405]
+[es]
+Cometa humana
+
+[en #961f3968f1a8b700]
+[es]
+Se eleva en el cielo y
+ataca con un gran daño
+
+[en #1688d02b1d846067]
+[es]
+Ilusiones
+
+[en #3fbd4fbe373ba56e]
+[es]
+Confunde a los enemigos
+
+[en #7e3d6eea350ff681]
+[es]
+Jive
+
+[en #cffa9c3038849dc5]
+[es]
+Efectos al azar
+en los enemigos
+
+[en #46c02f7c10720780]
+[es]
+Dos hechizos
+
+[en #988f5e718487f43d]
+[es]
+Lanza dos hechizos
+en un solo turno
+
+[en #0fcc0bb99958f39c]
+[es]
+Bailar
+
+[en #59d43fe03aab0a11]
+[es]
+Efectos al azar en aliados
+
+[en #4aae46c07a35e8e4]
+[es]
+Omni
+
+[en #61d96cdd31a67b07]
+[es]
+Doble objeto
+
+[en #1c7c8ca48ae95380]
+[es]
+Doble lanzar
+
+[en #ebecb805d212a7f2]
+[es]
+Magia azul
+
+[en #5859bb2031491281]
+[es]
+Defender
+
+[en #c2bcf1da91e1ca3f]
+[es]
+Cambiar fila
+
+[en #c141d5a7a88d79e6]
+[es]
+Combo

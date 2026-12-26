@@ -1,0 +1,385 @@
+# Battle commands: name and description.
+# Each text of the game is after [en], and the Portuguese one after [pt], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #41431f2bbdc5fd3d]
+[pt]
+Atacar
+
+[en #fe386c25c1567ecf]
+[pt]
+Itens
+
+[en #5b23b6f9cc1100c9]
+[pt]
+Magia branca
+
+[en #da61b737d2bae0ec]
+[pt]
+Lança magia branca
+
+[en #b4c99bbe51e02907]
+[pt]
+Magia negra
+
+[en #446a70a9e874186a]
+[pt]
+Lança magia negra
+
+[en #7552eba84af2d5da]
+[pt]
+Invocar
+
+[en #ea6c0f405e6a7945]
+[pt]
+Invoca um Eidolon
+
+[en #86dcb8d33eef4aea]
+[pt]
+Trevas
+
+[en #15a477e9f9a165ad]
+[pt]
+Saltar
+
+[en #5047d137393ee75e]
+[pt]
+Salta bem alto e cai para
+causar um grande dano
+
+[en #aff9861a36a1ec31]
+[pt]
+Rezar
+
+[en #f724fbf0e2c60d4c]
+[pt]
+Reza para recuperar PV
+de todo o grupo
+
+[en #f9a3e0199ffcbd16]
+[pt]
+Mirar
+
+[en #84a3b3798f525730]
+[pt]
+O ataque com arco sempre
+acerta
+
+[en #21905715d95b4173]
+[pt]
+Concentrar
+
+[en #60e1507e1da5570d]
+[pt]
+Junta forças para causar
+um grande dano
+
+[en #70b984de3ae12f5f]
+[pt]
+Chute
+
+[en #e6d6b981d39eb734]
+[pt]
+Ataca todos os inimigos
+com uma voadora
+
+[en #746fee84700f8918]
+[pt]
+Resistir
+
+[en #2b32286302619ff3]
+[pt]
+Cantar
+
+[en #1ddd23c251e147c0]
+[pt]
+Efeitos ao acaso em aliados
+ou inimigos
+
+[en #77723273fe0ff27a]
+[pt]
+Bálsamo
+
+[en #88bd05c1af5cb42b]
+[pt]
+Usa um item de cura
+em todo o grupo
+
+[en #1b61db587d3e3f26]
+[pt]
+Esconder
+
+[en #f188f133fc235d15]
+[pt]
+Sai da batalha e não
+recebe mais ataques
+
+[en #b3848440dbfb823f]
+[pt]
+Voltar
+
+[en #0b84ff0da5cc9cb6]
+[pt]
+Blefe
+
+[en #d180c19879986b42]
+[pt]
+Enfraquece o inimigo e
+aumenta seu intelecto
+
+[en #6ec9f70873a476ec]
+[pt]
+Magia dupla
+
+[en #38ba8a71f2892bfa]
+[pt]
+Lança uma magia poderosa
+entre duas pessoas
+
+[en #0bab1a19aa66027b]
+[pt]
+Chorar
+
+[en #a3a042445be96633]
+[pt]
+Analisar
+
+[en #77e449f991a2fd06]
+[pt]
+Revela os PV e o ponto
+fraco do inimigo
+
+[en #16b8cad87bc5fb2f]
+[pt]
+Lançar
+
+[en #39b6071ad1862f01]
+[pt]
+Lança uma arma para
+causar dano
+
+[en #d1c81913cc3f1280]
+[pt]
+Roubar
+
+[en #d888381220e09634]
+[pt]
+Rouba itens do inimigo
+
+[en #df4be7d621198b41]
+[pt]
+Ninjutsu
+
+[en #66c6c170afd50e2b]
+[pt]
+Usa várias artes ninja
+
+[en #81f26c0d582a0ef8]
+[pt]
+Abençoar
+
+[en #3a5c5735a85544d2]
+[pt]
+Recupera PV e PM do grupo
+aos poucos
+
+[en #69d88ef4b2618980]
+[pt]
+Cobrir
+
+[en #981b69b08340feeb]
+[pt]
+Recebe o dano no lugar
+de um aliado
+
+[en #087798a417f4c783]
+[pt]
+Não cobrir
+
+[en #21725265449b49c4]
+[pt]
+Cobrir e reagir
+
+[en #d01c0b5384f27bda]
+[pt]
+Recebe o dano no lugar de
+um aliado e contra-ataca
+
+[en #63236091066ae050]
+[pt]
+Bênção
+
+[en #15196f2fb6d42912]
+[pt]
+Abençoa o grupo e recupera
+PV e PM
+
+[en #a3cbfa9f60808674]
+[pt]
+Golpe ousado
+
+[en #787323f302f61908]
+[pt]
+Ataque arriscado: se acerta,
+causa um grande dano
+
+[en #cb5c70c571dcc182]
+[pt]
+Pressão
+
+[en #56dea0ed94fb158f]
+[pt]
+Impede o inimigo de agir
+
+[en #1e0a46ea74438b76]
+[pt]
+Despertar
+
+[en #fd30ffb3c5255a1e]
+[pt]
+Libera o poder lunariano
+e melhora seus atributos
+
+[en #b58996906c5c62e3]
+[pt]
+Provocar
+
+[en #392050c73be6aeaa]
+[pt]
+Atrai os ataques inimigos
+
+[en #d2a2c0889d3946c0]
+[pt]
+Assalto
+
+[en #016b7e0070ec995a]
+[pt]
+Ataca e rouba ao mesmo
+tempo
+
+[en #f99df00be8d18f1d]
+[pt]
+Superlance
+
+[en #6004b26858cd4811]
+[pt]
+Causa um grande dano
+até da fila de trás
+
+[en #4c0bc91734d02fc3]
+[pt]
+Chakra
+
+[en #d0c24955a23c5790]
+[pt]
+Cura PV e alguns estados
+alterados
+
+[en #614529c33d8e3880]
+[pt]
+Tenketsu
+
+[en #43661a19c1d42c26]
+[pt]
+Golpeia o ponto fraco para
+causar um grande dano
+
+[en #3b17629fa6119776]
+[pt]
+Lançar gil
+
+[en #eaacefcf91c8c414]
+[pt]
+Causa dano lançando gil
+
+[en #74e60b428bf180df]
+[pt]
+Olhar penetrante
+
+[en #75d0e1e1099d50fd]
+[pt]
+Anula efeitos mágicos e
+cria um ponto fraco
+
+[en #12a1c62f88365d6b]
+[pt]
+Saber
+
+[en #8890d58460a4e886]
+[pt]
+Shuriken
+
+[en #67038030928b9f5e]
+[pt]
+Lança uma shuriken para
+causar dano
+
+[en #c2fbec574eb2f405]
+[pt]
+Pipa humana
+
+[en #961f3968f1a8b700]
+[pt]
+Sobe ao céu e ataca para
+causar um grande dano
+
+[en #1688d02b1d846067]
+[pt]
+Ilusões
+
+[en #3fbd4fbe373ba56e]
+[pt]
+Confunde os inimigos
+
+[en #7e3d6eea350ff681]
+[pt]
+Ritmo
+
+[en #cffa9c3038849dc5]
+[pt]
+Efeitos ao acaso nos inimigos
+
+[en #46c02f7c10720780]
+[pt]
+Duas magias
+
+[en #988f5e718487f43d]
+[pt]
+Lança duas magias em
+um turno
+
+[en #0fcc0bb99958f39c]
+[pt]
+Dançar
+
+[en #59d43fe03aab0a11]
+[pt]
+Efeitos ao acaso nos aliados
+
+[en #4aae46c07a35e8e4]
+[pt]
+Omni
+
+[en #61d96cdd31a67b07]
+[pt]
+Dois itens
+
+[en #1c7c8ca48ae95380]
+[pt]
+Dois lances
+
+[en #ebecb805d212a7f2]
+[pt]
+Magia azul
+
+[en #5859bb2031491281]
+[pt]
+Defender
+
+[en #c2bcf1da91e1ca3f]
+[pt]
+Trocar fila
+
+[en #c141d5a7a88d79e6]
+[pt]
+Combo

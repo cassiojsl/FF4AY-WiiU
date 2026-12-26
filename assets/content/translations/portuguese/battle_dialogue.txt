@@ -1,0 +1,2622 @@
+# What is said during battles.
+# Each text of the game is after [en], and the Portuguese one after [pt], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #d5eac35b8014e0f9]
+[pt]
+Ceodore: <S2>Sou um dos Asas Vermelhas!
+<W10>Não posso deixar acabar assim...
+
+[en #5a3f80baf427d9cb]
+[pt]
+O golem se aproxima!
+
+[en #74b1e8fead4edd23]
+[pt]
+Quanto mais perto, mais forte ele ataca!
+
+[en #5ed44b01f2b04b67]
+[pt]
+O golem está cada vez mais perto!
+
+[en #6c7f15e88a324530]
+[pt]
+Mas ele baixou a guarda!
+
+[en #90bd45652368f4e5]
+[pt]
+O golem está quase na sua frente!
+
+[en #b5f87f6130289d6b]
+[pt]
+Dessa distância, ele pode esmagar você!
+
+[en #ebc1e24304aaa882]
+[pt]
+O inimigo está exausto e não se move!
+
+[en #0379b6ba6cff219c]
+[pt]
+Agora é a hora de atacar!
+
+[en #5c5a396351667a98]
+[pt]
+O golem recuperou o equilíbrio!
+
+[en #ab704b416bdec4d0]
+[pt]
+Wedge: Como pode ver, a cor dos
+comandos muda conforme o efeito
+da lua.<K>
+
+[en #c70bbe2bfbcac6c7]
+[pt]
+Os comandos que a lua fortalece
+aparecem em verde, e os que ela
+enfraquece, em vermelho.<W2><K>
+
+[en #e427985bc1929690]
+[pt]
+Preste atenção nessas cores durante
+a batalha. Elas podem decidir o
+resultado da luta!<W2>
+
+[en #afd7ba2db4dd5355]
+[pt]
+Wedge: Imagino que já saiba como a
+fase da lua pode afetá-lo
+na batalha.
+
+[en #88888ec977e7fd62]
+[pt]
+Ceodore: Sim, senhor!
+
+[en #75057ac8833715e4]
+[pt]
+Agora é lua cheia, então a magia negra
+está mais forte. A magia branca
+não muda.<K>
+
+[en #4e49e1e005cd3388]
+[pt]
+Veja os comandos. Os ataques com
+armas perderam metade da força!<W3>
+
+[en #874fa6ea5d632174]
+[pt]
+Wedge: Vou explicar o básico
+de um combo.<K>
+
+[en #6c9d08f43d45bbd7]
+[pt]
+Wedge: Na minha vez, vamos apertar
+direita no direcional para ver o
+comando Combo.<K>
+
+[en #d7e5c03fabef326e]
+[pt]
+Depois de escolher Combo, é preciso
+escolher um parceiro. Neste caso,
+será o capitão Biggs.<K>
+
+[en #e77179d4a694b033]
+[pt]
+Depois, quando chegar a vez do capitão
+Biggs, escolha Atacar.<K>
+
+[en #0f94968cf8f42ae8]
+[pt]
+Com isso, está tudo pronto. Só falta
+executar o combo.<K>
+
+[en #59925cda0fe22f93]
+[pt]
+Vamos tentar!
+
+[en #c313c146b3c6c4e5]
+[pt]
+O potencial oculto de Ceodore desperta!
+
+[en #e5eac8ed3e284f63]
+[pt]
+Um monstro saiu da porta!
+
+[en #6df460614ee324ad]
+[pt]
+Os bonecos estão se unindo em um só!
+
+[en #61465156e495c38b]
+[pt]
+Titan caminha pesado para o abismo.
+
+[en #77e1496144d82c0e]
+[pt]
+Titan: !
+
+[en #61f068caf39e5921]
+[pt]
+Rydia: Titan! Sou eu!
+
+[en #73098005c499e315]
+[pt]
+Rydia: Calca! Brina!?
+
+[en #abd039d1903a90b6]
+[pt]
+Luca: Parem! Vocês dois!
+
+[en #27fc1d265bf87c3f]
+[pt]
+Rydia: Aquele raio...
+
+[en #d8a095a7f6b8ba26]
+[pt]
+Luca: Os circuitos de comportamento
+devem ter pifado!
+
+[en #1ff4f77c1027b2c1]
+[pt]
+Rydia: Luca, não dá para continuar assim!
+
+[en #10a4f034cf7dc6c4]
+[pt]
+Luca: Não encoste um dedo neles, Rydia.
+
+[en #1fc709d6c3671d2e]
+[pt]
+Rydia: O quê!?
+
+[en #74a0abcefd65b67c]
+[pt]
+Luca: Tá? Deixe que eu cuido deles.
+
+[en #3bc88f9bfa658d25]
+[pt]
+Fúria de Gaia
+
+[en #645f68db4030a6d7]
+[pt]
+Rydia: Titan! Sou eu! Rydia!
+
+[en #730eddb800f5c248]
+[pt]
+Rydia: Por favor... Você tem que acordar!
+
+[en #d099c5d68f111b3a]
+[pt]
+Rydia: Ah, não... É igual ao que
+aconteceu em Mist!
+
+[en #28eed7d56afe5506]
+[pt]
+Luca: Como assim?
+
+[en #a65e77c16d42081d]
+[pt]
+Rydia: Titan!
+
+[en #048e0d4ff577bf27]
+[pt]
+Titan: ...
+
+[en #393d5a40c1a86c62]
+[pt]
+Rydia: Sou eu! Rydia!
+
+[en #24c7faa72da2d90b]
+[pt]
+Rydia: Agart corre um perigo mortal!
+
+[en #1bb22785e06d9ba7]
+[pt]
+Rydia: Por favor! Você tem que acordar!
+
+[en #effc31d7f61da6cf]
+[pt]
+Rydia: Não...
+
+[en #66958568b4895e5e]
+[pt]
+Luca: O quê!?
+
+[en #6f8c92b4c288be75]
+[pt]
+Rydia: Ele está... Não! Titan, não!
+
+[en #915408cf6fc2cf5a]
+[pt]
+Luca: Ah, não...
+
+[en #2c1009e775d4c898]
+[pt]
+Rydia: Titan! Por favor!
+
+[en #b606866a05e82b28]
+[pt]
+Está carregando magia de fogo!
+
+[en #4af56ffd576f01f7]
+[pt]
+Precisamos reagir com magia de gelo!
+
+[en #5e424831cc6102d5]
+[pt]
+A magia de fogo está enfraquecendo!
+
+[en #dd63df473e1edbea]
+[pt]
+A magia de fogo está transbordando!
+
+[en #37ae6097a8e96e7f]
+[pt]
+Chefe: Me deem seu poder, capangas!
+
+[en #73e74a64de120138]
+[pt]
+Chefe: Isto não basta!
+
+[en #e8ba58377b4cce67]
+[pt]
+Chefe: Como ousam matá-los!?
+
+[en #c2ed82d6714c69b8]
+[pt]
+Chefe: Vocês vão me pagar!
+
+[en #4a64d73590ccb90f]
+[pt]
+Chefe: Vão!
+
+[en #b28acff0d798c616]
+[pt]
+Chefe: Malditas!
+
+[en #0cf2d70e569dae2b]
+[pt]
+Capanga: Você vem comigo!
+
+[en #c39c30afb4fe1f3e]
+[pt]
+Rydia: Monstros!
+
+[en #7552eba84af2d5da]
+[pt]
+Invocar
+
+[en #8e15c847f642b5ec]
+[pt]
+Nenhum Eidolon apareceu.
+
+[en #34edc11924f00079]
+[pt]
+Rydia: Eles nem me respondem.
+
+[en #a3644e3de74dc9a1]
+[pt]
+Rydia: A vila corre um perigo mortal!
+
+[en #408c34a4e6d17523]
+[pt]
+Rydia: Não posso fazer nada...
+
+[en #5707df5bca718250]
+[pt]
+Tiros de canhão vindos do céu!
+
+[en #7b38617c9f3f1e52]
+[pt]
+Rydia: Luca!
+
+[en #05e4552cbba1be99]
+[pt]
+Rydia: Preciso fazer alguma coisa...
+
+[en #36a4368ec922c4ac]
+[pt]
+Kain: O que foi!?
+
+[en #8eb2b64daa559ee5]
+[pt]
+Kain: Não era isto o que você sempre
+quis!?
+
+[en #7026b77893f7e76f]
+[pt]
+Você queria Cecil morto...
+
+[en #1ca4c66e8e5e5ae3]
+[pt]
+...para ficar com a Rosa só para você!
+
+[en #80908076f581f5cf]
+[pt]
+Regenerar
+
+[en #a0cd1c916bf5038c]
+[pt]
+Rosa: Kain, pare com isso!
+
+[en #d77d6c4fb7e20fd2]
+[pt]
+Rosa: Kain!
+
+[en #7755518c698d27f6]
+[pt]
+Kain: Meu reflexo no espelho...
+
+[en #d2403330976f2a48]
+[pt]
+Dragontino: Rá! Esperei tanto por
+este momento!
+
+[en #7521c4c7204835dd]
+[pt]
+Dragontino: O que foi!?
+
+[en #7c05ff1868e5ab2c]
+[pt]
+Isso é tudo o que você tem!?
+
+[en #00d929c7403a536f]
+[pt]
+Kain: Argh! Como você...!?
+
+[en #13648a434ff4bb1f]
+[pt]
+Dragontino: Enfim estou livre!
+A liberdade é minha, enfim!
+
+[en #e5375545c11872c0]
+[pt]
+Porom: Vejam quantos são! Estão em
+número muito maior!
+
+[en #6cb7e3c8e965dcc2]
+[pt]
+Kain?: Você...
+
+[en #2811b68917e32332]
+[pt]
+Kain: Agora estou pronto para aceitá-lo.
+
+[en #22795d3d13f23c3b]
+[pt]
+Eu... não serei destruído...
+
+[en #5084fe35bb2c5f54]
+[pt]
+Eu... sou invencível!
+
+[en #f82e69e7fe99b79c]
+[pt]
+Capitão: Avançar!
+
+[en #091e731386827073]
+[pt]
+Explosão!
+
+[en #acbfad4ad2951a68]
+[pt]
+Ursula: A coisa está feia!
+
+[en #923a8c94ff664bfd]
+[pt]
+Ursula: Pai... Vou fazer o meu melhor!
+
+[en #e1205c6a00d5bae4]
+[pt]
+Ursula: Pai!
+
+[en #729ada68514a8185]
+[pt]
+Yang: Não tire os olhos do inimigo!
+
+[en #f1dea43003dcffad]
+[pt]
+Yang: Concentre-se, Ursula!
+
+[en #b82a27b844012e20]
+[pt]
+General: Atacar!
+
+[en #a07f5585eda5cdd5]
+[pt]
+Tolos!
+
+[en #bf6d863d76a5a68d]
+[pt]
+Tolos. Contemplem o poder que enfrentam!
+
+[en #ef09a7957dbbc151]
+[pt]
+Yang: Não há esperança.
+
+[en #ae2d748244588b88]
+[pt]
+Se ao menos eu pudesse... empunhar
+minha espada...
+
+[en #ae4102e2c86c7f81]
+[pt]
+Tellah: Argh...
+
+[en #e82fbe89d6385ec7]
+[pt]
+Elfo das trevas: Esta forma já não basta!
+
+[en #8b5e165899ab021f]
+[pt]
+Leonora: Palom!
+
+[en #6a166651605292b6]
+[pt]
+Palom: A magia não funciona!?
+
+[en #fa0e88bf19d97e54]
+[pt]
+Palom: Tá bom, já chega!
+
+[en #7952361d587c095e]
+[pt]
+Palom: É nisto que você vai praticar.
+Vamos lá!
+
+[en #1f348d49770b1d90]
+[pt]
+Leonora: T-t-tá bom!<W5>
+
+[en #0de35c6c5c434787]
+[pt]
+Fogo... Fogo... Fogo...<W5>
+
+[en #1d90e42652bf530c]
+[pt]
+Chamas vermelhas, escaldantes,
+resplandecentes...<W5>
+
+[en #e466e58fad9ba799]
+[pt]
+O fogo ardente de uma fornalha...<W5>
+
+[en #3c308b0b42ba4b95]
+[pt]
+Palom: Ei, ei, ei! Seus PM acabaram!
+O que você está fazendo!?
+
+[en #cb946a98bfc8e413]
+[pt]
+Palom: Ei, ei, ei! Olhe para onde
+está mirando!
+
+[en #ea6da17f3156ee76]
+[pt]
+Palom: Continue lançando! Não pare!
+
+[en #44568acabf83c9e4]
+[pt]
+Palom: O que você está fazendo!?
+Viemos praticar magia negra!
+Leve isto a sério!
+
+[en #57fe4db579295cdf]
+[pt]
+Leonora aprendeu Mini Fogo!
+
+[en #60a3218df4b0b769]
+[pt]
+Palom: Com isso você não queima nem
+um pedaço de papel.
+
+[en #77a538e4c1baf18a]
+[pt]
+Leonora: ...Sim, senhor.
+
+[en #42f981feb488df03]
+[pt]
+Vou fazer o meu melhor!
+
+[en #177bddc56ee59a21]
+[pt]
+Leonora aprendeu Mini Gelo!
+
+[en #200c2399d966400c]
+[pt]
+Palom: Bom, pelo menos cara de frio
+você tem.
+
+[en #ae385e99fbbf73c5]
+[pt]
+Leonora: E-estou fazendo o que posso!
+
+[en #11d2578b4b92b5e1]
+[pt]
+Leonora aprendeu Mini Raio!
+
+[en #4fad6284f49f6c36]
+[pt]
+Palom: Pelo menos agora sabemos que
+você tem talento para algo...
+
+[en #b7b2fc2898a5db05]
+[pt]
+Leonora: Só que não é um talento que me
+deixe muito contente...
+
+[en #4119cb8e70cf6139]
+[pt]
+Leonora: Frio... Frio...
+
+[en #a6c5f00bc665ef8c]
+[pt]
+Leonora: Trovões... Nuvens de chuva...
+Relâmpagos!
+
+[en #616985a5e085d270]
+[pt]
+Garota misteriosa: É só isso?
+
+[en #c7c778011a9cf755]
+[pt]
+Garota misteriosa: Agora, morra.
+
+[en #6424cc2028f713b1]
+[pt]
+O pássaro gil olha para você.
+
+[en #b3848440dbfb823f]
+[pt]
+Voltar
+
+[en #9df212d89cab196d]
+[pt]
+Esconder-se
+
+[en #31502a5ab70c0380]
+[pt]
+O pássaro gil saiu voando.
+
+[en #2aa8d260d89b87e4]
+[pt]
+Troca de barreira
+
+[en #b8cf010564988679]
+[pt]
+O ponto fraco do dragão espada mudou!
+
+[en #5c1e9bd64f373f16]
+[pt]
+Descubra o ponto fraco pela magia dele!
+
+[en #5a458d1d305c989d]
+[pt]
+Agora ele é fraco contra fogo.
+
+[en #0694339aab783242]
+[pt]
+Agora ele é fraco contra gelo.
+
+[en #00f661784f864319]
+[pt]
+Agora ele é fraco contra raio.
+
+[en #7ea72b21634c08a7]
+[pt]
+Sofreu dano de fogo
+
+[en #5613c02392e1ed92]
+[pt]
+Sofreu dano de gelo
+
+[en #fd1f847a01181f79]
+[pt]
+Sofreu dano de raio
+
+[en #753d950e8aa83466]
+[pt]
+Sofreu dano sem elemento
+
+[en #d0a39427d10d5645]
+[pt]
+Ele reage a toda magia sem elemento!
+
+[en #4023b94de96e5c59]
+[pt]
+Descubra o ponto fraco e ataque!
+
+[en #6db7864d5aa559b9]
+[pt]
+Preparando a primeira troca de barreira
+
+[en #ae816d4f62cacbb7]
+[pt]
+Fraco: fogo; sofre dano de fogo
+
+[en #13b7d544e34eeee2]
+[pt]
+Fraco: fogo; sofre dano de gelo
+
+[en #e6959c2d4a6392e9]
+[pt]
+Fraco: fogo; sofre dano de raio
+
+[en #863f45ddf27aa3f0]
+[pt]
+Fraco: gelo; sofre dano de fogo
+
+[en #45862b3b00f79397]
+[pt]
+Fraco: gelo; sofre dano de gelo
+
+[en #175b9fd1d8777948]
+[pt]
+Fraco: gelo; sofre dano de raio
+
+[en #8c3054fb99f360b5]
+[pt]
+Fraco: raio; sofre dano de fogo
+
+[en #ebb1f4cf232968d8]
+[pt]
+Fraco: raio; sofre dano de gelo
+
+[en #96de5a72a25fbeab]
+[pt]
+Fraco: raio; sofre dano de raio
+
+[en #090fce2ec8d6053d]
+[pt]
+Conseguiu "Fogo?"!
+
+[en #0f05e08cf4b1f5cb]
+[pt]
+Conseguiu "Gelo?"!
+
+[en #a952311dad39c665]
+[pt]
+Conseguiu "Raio?"!
+
+[en #368f538c58e4148b]
+[pt]
+Cantem, minhas belezinhas!
+
+[en #0776206051ee6cee]
+[pt]
+Golbez: Adeus, Cecil.
+
+[en #c6f24babf7ea0754]
+[pt]
+Porom: Ramuh! Por que faz isto!?
+
+[en #36f1a83897078d71]
+[pt]
+Ancião: Não!
+
+[en #6416dc759313325f]
+[pt]
+Porom: Ancião!
+
+[en #0d71e8dd7e46ea4a]
+[pt]
+Mago negro: Porom! Não dá para
+continuar assim!
+
+[en #09b5d6986b6acd28]
+[pt]
+Maga branca: Porom! Não dá para
+continuar assim!
+
+[en #b399467c32124cc2]
+[pt]
+Garota misteriosa: Incompreensível.
+
+[en #1e041b1aab41f2c1]
+[pt]
+Edge: Ifrit!?<K>
+
+[en #c2f1e4f15c19d2aa]
+[pt]
+Edge: Rydia... O que aconteceu com
+a Rydia!?
+
+[en #4d092c685b70a798]
+[pt]
+???: Perdoe o atraso, senhor!
+
+[en #7f7c44dba7d1b14b]
+[pt]
+Edge: Gekkou!
+
+[en #0189c0e882a0d67b]
+[pt]
+???: Mestre! Não se distraia!
+
+[en #dbb114d78a704974]
+[pt]
+Edge: Zangetsu!
+
+[en #2d8f3830720a917e]
+[pt]
+???: Mestre, o senhor exige demais de si.
+
+[en #7528bbe8935ac9ae]
+[pt]
+Edge: Izayoi!
+
+[en #ca1a7212f9cf37a0]
+[pt]
+???: Nem pense em me deixar para trás!
+
+[en #35a7cc71768292d8]
+[pt]
+Edge: Tsukinowa!
+
+[en #2206856fb59051b7]
+[pt]
+Edge: Argh! Encurralado!<W10><K>
+
+[en #78f8570c97414684]
+[pt]
+Garota misteriosa: Já pode morrer.<K>
+
+[en #29a7f4080a4831aa]
+[pt]
+Edge: Não se eu puder evitar!
+
+[en #8d9ee13776ead988]
+[pt]
+Edge: Esqueçam ela! Continuem correndo!<W10>
+
+[en #e9917dfeb1776d7f]
+[pt]
+Golbez: Cecil!
+
+[en #7d5aa958e6f2f813]
+[pt]
+Golbez: Espere! Cecil, pare!
+
+[en #b9d66f8141a19cc7]
+[pt]
+Fusoya: Asura!
+
+[en #386656ac5281c735]
+[pt]
+Golbez: Por quê? Por que está invocando
+os Eidolons!?
+
+[en #19b53a85180aefd3]
+[pt]
+Desvanecer
+
+[en #859083681588ce1c]
+[pt]
+Todos os efeitos mágicos anulados!
+
+[en #389bde303582bcbd]
+[pt]
+Ninguém pode... me destruir...
+
+[en #342a7f2611a9bc0c]
+[pt]
+O mal... é evolução...
+
+[en #948d0f0ea3bced9e]
+[pt]
+...em sua forma mais pura!
+
+[en #0d58fa4500cf8f3d]
+[pt]
+Fusoya: Chegou a hora, Golbez.
+
+[en #9509f6e5d1d17df0]
+[pt]
+Golbez: !?
+
+[en #f5a585fbf5458725]
+[pt]
+Fusoya: Para o Planeta Azul!
+
+[en #bff9fbcd8cf915b4]
+[pt]
+Golbez: Fusoya!
+
+[en #351230aec2e98061]
+[pt]
+Golbez: Velho fraco! Você não é nada
+diante de mim!
+
+[en #a750385d96d7db3f]
+[pt]
+Tellah: Enfim chegou a hora do Meteoro.
+
+[en #9026cc12ea133b05]
+[pt]
+Cecil: Não, Tellah! Não faça isso!
+
+[en #e06cd2bf1c4fc573]
+[pt]
+Yang: É você que ele vai destruir!
+
+[en #bc76aed4646f4980]
+[pt]
+Tellah: Que assim seja! Que minha vida
+alimente a magia que dará fim à dele!
+
+[en #337b154424bbd89c]
+[pt]
+Golbez: Im... impossível!
+
+[en #289486fd70b5cd1f]
+[pt]
+Golbez: Um Eidolon...
+
+[en #fe17e0704cdad538]
+[pt]
+Um dragão sombrio, destruído por
+simples névoa?
+
+[en #03be259e84989338]
+[pt]
+Voz de mulher: Está tudo bem. Já podem
+se mexer!
+
+[en #19478d9c30ba6e7c]
+[pt]
+Cecil: Essa voz...
+
+[en #d688db475f5c2531]
+[pt]
+O dano mágico aumentou o ataque!
+
+[en #195ea19174aab070]
+[pt]
+Fusoya: Você não esteve longe da
+realidade. Esse tempo não foi em vão.
+
+[en #e5238278d24089f0]
+[pt]
+Fusoya: Nunca se esqueça... Você viveu
+para este exato momento!
+
+[en #d8f555b6fa2742e7]
+[pt]
+Fusoya: Não há do que se envergonhar.
+Pise no Planeta Azul como um
+lunariano orgulhoso!
+
+[en #61333d347886e778]
+[pt]
+Golbez: Ha, ha, ha! É só esse o poder
+que você tem?
+
+[en #9bbc0b8768a0c052]
+[pt]
+Que pena.
+
+[en #b42a3e94b46e1322]
+[pt]
+Golbez: Seus olhos ainda devem estar
+livres. Abra-os e contemple o
+verdadeiro terror!
+
+[en #e2e083b63b76b74f]
+[pt]
+Venha a mim, criatura das sombras!
+
+[en #8ff1b3f71414a376]
+[pt]
+Hi, hi. Enganei você!
+
+[en #8197fa22dae0ad3d]
+[pt]
+Vou devolver em dobro!
+
+[en #35fac6d93ca244a6]
+[pt]
+Cecil: O que foi, Kain?
+Está falando sério!?
+
+[en #cbc235996b5ac5f9]
+[pt]
+Cecil: Ah, então é sério...
+Pois deixe-me retribuir o favor!
+
+[en #e973accaefee75d2]
+[pt]
+Rosa: Não!
+
+[en #59b6d35def4ff213]
+[pt]
+Kain: Odin!
+
+[en #01920638f40f40b1]
+[pt]
+Odin: Há quanto tempo, Kain.
+
+[en #bfcaadc6bc9956c0]
+[pt]
+Kain: M-majestade!?
+
+[en #5dc9c8d9bed1a900]
+[pt]
+Cid: É verdade! É a voz do falecido rei,
+que descanse em paz!
+
+[en #d702843ec86d158d]
+[pt]
+Odin: E vejam quem está diante de mim...
+Rosa, Ceodore, todos os meus filhos
+de Baron.
+
+[en #9791286e19073408]
+[pt]
+Como eu poderia erguer minha espada
+contra qualquer um de vocês?
+
+[en #df5415756c598bdd]
+[pt]
+Kain: Majestade!
+
+[en #4a2930b7e0605bc5]
+[pt]
+Odin: Vocês têm que salvar Cecil...
+e a sua pátria!
+
+[en #789255fac59dde1b]
+[pt]
+Rydia: Bahamut!
+
+[en #160813e80c1d92c2]
+[pt]
+Rydia: Ah, não... O rei dos Eidolons
+também, não!
+
+[en #9f4c74b22212f734]
+[pt]
+Ramuh: Ry... dia!
+
+[en #fe585bed4ffa5ad7]
+[pt]
+Rydia: Ramuh, por favor...
+
+[en #e4abe9d0d009f928]
+[pt]
+Eu o conheço bem... Você é bom e gentil!
+
+[en #e61fb0aeac2de6d5]
+[pt]
+Edge: Lá vamos nós!
+
+[en #0cbddd8f9e5ce9f9]
+[pt]
+Rydia: Ifrit! Por favor, você tem que
+voltar a si!
+
+[en #29d47d3a4e0756cd]
+[pt]
+Rydia: Ifrit!
+
+[en #58b679cca4187a9f]
+[pt]
+Ifrit: ...
+
+[en #1d84771dc41144d5]
+[pt]
+Edge: Argh! De novo, o jeito é correr!
+
+[en #bf8368db0c34f4e4]
+[pt]
+Edge: Rá!!!
+
+[en #f96acfcc6e1dae9c]
+[pt]
+Ifrit: !!!
+
+[en #bf2606914ad83475]
+[pt]
+Edge: Surpreso? Você não é o único que
+domina o fogo.
+
+[en #a3cbce9d70ae262a]
+[pt]
+Luca: Esperem aí! Não se esqueceram de
+nós, né?
+
+[en #2c5aea4d9f930411]
+[pt]
+Edge: Heh. Bom, tanto faz. Vamos!
+
+[en #cc9809e798cf52d5]
+[pt]
+Ifrit: Rydi... a?
+
+[en #53e550d3a8ecfc74]
+[pt]
+Rydia: Ifrit! Você voltou!
+
+[en #4bb187b0baec1ccb]
+[pt]
+Rubicante: O que foi? Perdeu as presas?
+
+[en #191335e78b20aca6]
+[pt]
+Rubicante: É só essa a garra que você tem?
+
+[en #89aabc30edc6ebd2]
+[pt]
+Edge: Pare!
+
+[en #acbe20ce41ca0527]
+[pt]
+Rubicante: Agora, lembre-se dela! Da
+verdadeira chama gravada em você!
+
+[en #b21b23d1870456bd]
+[pt]
+Rydia: Shiva! Sou eu, Rydia!
+
+[en #6a12b49b2f218812]
+[pt]
+Edge: Está perdendo tempo, Rydia!
+
+[en #b15c562b0d9647ae]
+[pt]
+Luca: Devolva o meu Palom!
+
+[en #fa006576beb36cb1]
+[pt]
+Shiva: Você... É você... Rydia?
+
+[en #cd3b866850b4260a]
+[pt]
+Rydia: Shiva!
+
+[en #7f7e704a23f5b42d]
+[pt]
+Shiva: Eu... O que eu estava fazendo?
+
+[en #74a99ac90600f568]
+[pt]
+Rydia: Ela parou!
+
+[en #33c38f115d795009]
+[pt]
+Edge: É a nossa chance!
+
+[en #8735b98a9923c0a5]
+[pt]
+Rydia: Espere! A Shiva só quer voltar ao
+normal! Tenho certeza!
+
+[en #ad94ac68b16689e7]
+[pt]
+Rydia: Por favor! Acalme-se!
+
+[en #bbb6a25e96c328bd]
+[pt]
+Sílfides: Quem são vocês!? Vocês tiraram
+o Yang de nós!
+
+[en #8079142231e05186]
+[pt]
+Edge: Hunf. Lá vamos nós!
+
+[en #c45d120d61ecc555]
+[pt]
+Rydia: Pare! As sílfides não têm culpa!
+
+[en #24ca17bdb0013aa3]
+[pt]
+Sílfides: Devolvam o Yang! Queremos ver
+o Yang!
+
+[en #ed646557e1466180]
+[pt]
+Rydia: O Yang espera que vocês acordem!
+Ele quer ver todas como antes!
+
+[en #2ee55ab45dff1b45]
+[pt]
+Sílfides: Esperando... O Yang está
+esperando... por nós?
+
+[en #b4127da4d12b1ad6]
+[pt]
+Rydia: Por favor, você tem que acordar!
+
+[en #864a5e871e043dee]
+[pt]
+Luca: Não adianta, Rydia! O Titan não
+consegue ouvir você!
+
+[en #05889974414d3622]
+[pt]
+Rydia: Consegue, sim! Eu sei que consegue!
+
+[en #aa460599a743290d]
+[pt]
+Luca: Rydia...
+
+[en #2d6ed370d2d8e85d]
+[pt]
+Rydia: Titan e eu estamos juntos a vida
+inteira! Desde que eu era criança!
+
+[en #8898ff3f8f6b235e]
+[pt]
+Titan: Rydia... Rydi... a...!!!
+
+[en #5de3c81e90db74c2]
+[pt]
+Edge: Rubicante!
+
+[en #d6698a016b7410f6]
+[pt]
+Rubicante: Então é este o homem que
+resistiu ao meu fogo?
+
+[en #f78f2c5d4d099259]
+[pt]
+Edge: O quê?
+
+[en #cbb579de28423342]
+[pt]
+???: Edge!
+
+[en #184f33ac3c5af792]
+[pt]
+Edge: Rydia! Eu mandei você fugir!
+
+[en #28c9253f55539542]
+[pt]
+Rydia: Achou que eu ia obedecer?
+
+[en #568e08a73163a6f0]
+[pt]
+Edge: Heh. Você é quem sabe.
+
+[en #62c72cb343d5d538]
+[pt]
+Ele está juntando água para um tsunami!
+
+[en #03a031268cf652db]
+[pt]
+Ele se recolheu no casco!
+
+[en #1aa332979f8c68ee]
+[pt]
+O raio atravessou a barreira!
+
+[en #86dcb8d33eef4aea]
+[pt]
+Trevas
+
+[en #e0a6a735a2ad693a]
+[pt]
+Presa negra
+
+[en #1b61db587d3e3f26]
+[pt]
+Fugir
+
+[en #da913a33267b7fc6]
+[pt]
+O combo falhou!
+
+[en #d27492ce664297a9]
+[pt]
+Niiyama: Rá!
+
+[en #1a9cda3f7d3a2b78]
+[pt]
+Niiyama: Iá!
+
+[en #181d7ed69b5513d8]
+[pt]
+Niiyama: Não me olhe assim!
+
+[en #82d0f8f24f121862]
+[pt]
+Niiyama: Iááá!
+
+[en #ef0abcb6e7e9275a]
+[pt]
+Ele mordeu a própria língua!
+
+[en #8d5e5856356894c0]
+[pt]
+Vamos! Vamos dançar juntos!
+
+[en #029d2c4a710f3170]
+[pt]
+Palom: Eu sabia!
+
+[en #a4f58c0a88396af2]
+[pt]
+Cecil: Ah... aaah...!
+
+[en #f9749076bddd7ef4]
+[pt]
+Porom: O que é isto!?
+
+[en #e21d8a34275775ea]
+[pt]
+Yang: É uma alma morta, presa ao mundo
+material pelo mal que a cerca!
+
+[en #15d4575e6cffd5fd]
+[pt]
+Kain: Você deve ser o chefe da guarda.
+
+[en #99409c74e69eee74]
+[pt]
+Golbez: Baigan...
+
+[en #e1dc9e28443b8d54]
+[pt]
+Baigan: Eu renasci... pelo cristal...
+
+[en #8518d2db0e19d863]
+[pt]
+Baigan: Cuidado... Ele ainda vive...
+
+[en #1c1beca6993bc9c5]
+[pt]
+Baigan: Por favor... enquanto ainda
+tenho vida...
+
+[en #20fb11cd8026ed88]
+[pt]
+Yang: Você!
+
+[en #e1876b0ca2b1fba5]
+[pt]
+Cid: Não! Elas também!?
+
+[en #8a870ed9235f24e2]
+[pt]
+Cecil: Argh... aaah...!
+
+[en #89889dbb24c64e19]
+[pt]
+Rosa: As da Torre de Zot!
+
+[en #1cefbf693ac21a63]
+[pt]
+Kain: As capangas da Barbariccia!
+
+[en #eab8354dea2372d1]
+[pt]
+Golbez: As irmãs Magus...
+
+[en #3ad3ee2d2e744e79]
+[pt]
+Sandy: Nos transformaram... em cópias
+sem vontade...
+
+[en #8d9ff1f2c41a5bda]
+[pt]
+Cindy: É... melhor assim...
+
+[en #ce080b83dcc43a35]
+[pt]
+Mindy: Minhas... minhas irmãs...
+
+[en #023bd5b08d75bc0d]
+[pt]
+Barnabas: Uuungh...
+
+[en #4a6c204297b25468]
+[pt]
+Lugae: Não... Meu doce, meu doce Barnabas...
+
+[en #d98cac3da6c47c4b]
+[pt]
+Cecil: Ungh... aaah!
+
+[en #6fe38c368b288af4]
+[pt]
+Kain: Eu sabia!
+
+[en #5942288133685a02]
+[pt]
+Rydia: Você!
+
+[en #50ab4b822609b0d9]
+[pt]
+Golbez: Lugae!
+
+[en #9855440a620aed97]
+[pt]
+Yang: Nunca pensei que voltaria a
+enfrentá-lo!
+
+[en #cdb7367fa908b637]
+[pt]
+Lugae: Ha, ha, ha! Sim, isso mesmo...
+
+[en #705a58adf9d52993]
+[pt]
+Vou mostrar a eles... o seu poder...
+
+[en #07da37b4ac58111f]
+[pt]
+Cecil: Ah... aaargh!
+
+[en #fb53f053129cd795]
+[pt]
+Rosa: Quem são vocês!?
+
+[en #715018c8230b2457]
+[pt]
+Rydia: Não! Os do Edge, não...!
+
+[en #4da1fb3ca1b45cdf]
+[pt]
+Edge: P-pai! Mãe!?
+
+[en #df98f0c43612a2a9]
+[pt]
+Kain: É o que eu temia.
+
+[en #5a20031414385978]
+[pt]
+Rei de Eblan: Edge...
+
+[en #39ab8922e0b75267]
+[pt]
+Edge: Pai!
+
+[en #969fa936fce15038]
+[pt]
+Rainha de Eblan: Você se tornou... um
+homem tão bom...
+
+[en #cbd0f819acba9085]
+[pt]
+Edge: Mãe...
+
+[en #20ef33c6681cf20a]
+[pt]
+Rei de Eblan: Não chore por nós, Edge...
+Estamos felizes...
+
+[en #0cc863df7f13fc9d]
+[pt]
+Rainha de Eblan: Sim... Felizes... por
+poder vê-lo... mais uma vez...
+
+[en #8be9ad3e90048e86]
+[pt]
+Edge: É... Eu também!
+
+[en #62f208e618c9aa7f]
+[pt]
+Rei de Eblan: Por favor... Salve Eblan...
+Salve nosso mundo...
+
+[en #71f1d97683240b5b]
+[pt]
+Rei de Eblan: Por favor... digam ao Edge...
+
+[en #a1b452097cca609d]
+[pt]
+Rainha de Eblan: Digam... ao nosso
+único filho...
+
+[en #957aae084ceab1c5]
+[pt]
+Rei de Eblan: Que ele salve... Eblan...
+Que salve nosso mundo...
+
+[en #62d420744f27debc]
+[pt]
+Rainha de Eblan: Por... favor...
+
+[en #574c36e6a95c0f4b]
+[pt]
+Cecil: Argh... aaah...!
+
+[en #4364d0c24f934b5d]
+[pt]
+Rydia: Você é...
+
+[en #142bb65847a46442]
+[pt]
+Palom: Não mudou muito, hein?
+
+[en #3be1299ca7ca01f2]
+[pt]
+Porom: Vou fazer você dormir para sempre.
+
+[en #a126774f22ab3cf4]
+[pt]
+Edge: Você também, não...
+
+[en #c06b46d9025d1484]
+[pt]
+Rosa: O arquidemônio!
+
+[en #51f23fb0d1e38b69]
+[pt]
+Kain: Como eu suspeitava...
+
+[en #56a757439892ed89]
+[pt]
+Golbez: Scarmiglione, arquidemônio da
+terra!
+
+[en #7a426afe658a5709]
+[pt]
+Scarmiglione: Ka, ha, ha!
+
+[en #1a3fedf6df561fe5]
+[pt]
+Scarmiglione: Aaargh... Por favorrr...
+
+[en #2f6c7da6acf7f618]
+[pt]
+Antesss... que essssmaguem minha alma...
+
+[en #f0c8054ecad7293e]
+[pt]
+Scarmiglione: Eu... agradeçççço...
+
+[en #19141ded6739b9ab]
+[pt]
+Sssou... um dosss essspíritosss...
+da terra...
+
+[en #47dd82d1e844d22d]
+[pt]
+Scarmiglione: Messstre Golbez...
+Eu era horrendo... e messsmo asssim...
+
+[en #5f0ac78ab891a901]
+[pt]
+Você veio por mim... Sssó você...
+
+[en #2fe4349e5b1dd214]
+[pt]
+Porom: É ele!
+
+[en #ac56288fd3612a09]
+[pt]
+Palom: Heh! Quem diria que eu veria você
+de novo!
+
+[en #e10eff2163b68b5e]
+[pt]
+Cecil: Argh... aaah...!!!
+
+[en #851122e37346e97a]
+[pt]
+Yang: O arquidemônio da água!
+
+[en #82e1b6e174268e3c]
+[pt]
+Golbez: Cagnazzo, o Rei Afogado.
+
+[en #b880594f7d902057]
+[pt]
+Cagnazzo: Isto é... a morte?
+
+[en #182e308bab20bc5e]
+[pt]
+Sim... Perturbaram meu sono...
+
+[en #0e7de1db264e4757]
+[pt]
+Ka, ha, ha... Agora... posso dormir
+de novo...
+
+[en #6c2155ab5d57cc3d]
+[pt]
+Golbez: Descanse em paz... Talvez um dia
+eu também o encontre em seu inferno.
+
+[en #e64db432e723c026]
+[pt]
+Cagnazzo: Mestre Golbez... É uma honra...
+encontrá-lo de novo...
+
+[en #84b578872dd9edc7]
+[pt]
+Não há palavras... que expressem...
+
+[en #9bb0307bf8a8a01e]
+[pt]
+Cecil: Argh... aaargh!
+
+[en #00a2a55c7efb60e1]
+[pt]
+Yang: Foi o que pensei!
+
+[en #745097c8ad8eee5d]
+[pt]
+Cid: Reviveram você também!?
+
+[en #a42c47239c3bac92]
+[pt]
+Rosa: A arquidemônio da Torre de Zot!
+
+[en #4d33c04fc98adaef]
+[pt]
+Kain: Nunca imaginei lutar contra você
+de novo.
+
+[en #3e063a77df648934]
+[pt]
+Golbez: Barbariccia!
+
+[en #311262d227be728c]
+[pt]
+Barbariccia: Eu lhe agradeço... Voltei a
+ser eu mesma...
+
+[en #2470d94c6e19ad05]
+[pt]
+Kain: Eu sei. Foi por isso que dei um fim
+em você.
+
+[en #4ae7ff3cbadb14b1]
+[pt]
+Barbariccia: Você... Kain... Eu sabia...
+
+[en #ad2d73bc499e92fa]
+[pt]
+Barbariccia: Mestre... Golbez!
+
+[en #d7b116d292beea1e]
+[pt]
+Golbez: Volte ao seu sono eterno,
+Barbariccia...
+
+[en #24caf5d77a3addcb]
+[pt]
+Barbariccia: Que alegria... vê-lo
+de novo...
+
+[en #f1c6ce7ce3a3e511]
+[pt]
+Barbariccia: Eu... Sim... Sou uma
+arquidemônio!
+
+[en #63669a0eb590c948]
+[pt]
+Edge: Rubicante!!!
+
+[en #a694d2883f85582b]
+[pt]
+Cecil: Argh... aaah!
+
+[en #b7cd587a52fb5310]
+[pt]
+Kain: Você...?
+
+[en #4d30718f5835a60c]
+[pt]
+Rosa: Você parece estar... sofrendo?
+
+[en #163fa86b298bb4ab]
+[pt]
+Rydia: Isto é diferente de tudo o que
+enfrentamos até agora.
+
+[en #a5828751c779c41f]
+[pt]
+Golbez: Até você foi pego nisto?
+
+[en #fac1fd774c91ad66]
+[pt]
+Rubicante: Argh... Eu...
+Eu sou Rubicante!
+
+[en #2ec4c7d29fd128f8]
+[pt]
+Rubicante: Argh... aaah!
+O que... está fazendo!?
+
+[en #0a63815e5145e101]
+[pt]
+Rubicante: Me derrube... Agora!
+
+[en #de26a077ebe1f8f6]
+[pt]
+Rubicante: Sim... Isso mesmo...
+
+[en #ebd2390f85add15d]
+[pt]
+Edge: O que você...!?
+
+[en #440d13fdbac40172]
+[pt]
+Rubicante: Heh, heh... Então você a achou...
+A sua verdadeira força...
+
+[en #e8fa8e6916d64a20]
+[pt]
+PV e PM restaurados!
+
+[en #a98e5b1a0c58c872]
+[pt]
+Rubicante: Você precisa detê-la... Detenha
+esta lua... com todas as suas forças!
+
+[en #5cfc38171b72d458]
+[pt]
+Golbez: Rubicante!
+
+[en #e7bec01786fa425e]
+[pt]
+Rubicante: Está tudo... nas mãos de...
+
+[en #67fef9509cf80a14]
+[pt]
+Cecil: Argh... ah... aaah!!!
+
+[en #d62f7d38acdc8b5c]
+[pt]
+Golbez: Aí está!
+
+[en #775d92e2ff6fd26d]
+[pt]
+Rydia: O que significa isto!?
+
+[en #6db3ca902a75572b]
+[pt]
+Edge: Isto... isto é de Babil!
+
+[en #3879fd2e8fff58a3]
+[pt]
+Kain: O coração do gigante!
+
+[en #3601da167da5e8a5]
+[pt]
+Rosa: Reviveram até isto!?
+
+[en #093e471304709037]
+[pt]
+Cecil: Ungh... aaargh!!!
+
+[en #38f00e3d3a9935e7]
+[pt]
+Rosa: Eu sabia... Ele caiu nas mãos
+do inimigo!
+
+[en #9a2527b9a4037a02]
+[pt]
+Rydia: Majestade, por favor! Acorde!
+
+[en #0b6461c3505d6bd5]
+[pt]
+Kain: Ele não nos ouve?
+
+[en #9fd7fa74ce5a098b]
+[pt]
+Edge: Estamos de mãos atadas!
+
+[en #450e33718a45c5ef]
+[pt]
+Asura: Meu rei!
+
+[en #74220dd48f705d97]
+[pt]
+Leviathan: ...
+
+[en #242a27c54eb853b4]
+[pt]
+Asura: Roubaram sua alma e seu corpo!?
+
+[en #4aa9e6ce0b69609c]
+[pt]
+Asura: Não me entende!? Sou eu, Asura, e
+aqui está Rydia, a criança que você
+tanto ama!
+
+[en #8274d760ec1acbb2]
+[pt]
+Rydia: Majestade, por favor! O senhor
+precisa se lembrar!
+
+[en #9fa463d4a82393a4]
+[pt]
+Leviathan: !!!
+
+[en #b862340ec22a75ef]
+[pt]
+Asura: Pare! Por favor, pare!
+
+[en #ab4526e1c506db0a]
+[pt]
+Leviathan: Ry... Rydi... a...!
+
+[en #6a0ad202d8b5af11]
+[pt]
+Cecil: Argh... aaargh...!
+
+[en #86b7f87ada9b52dd]
+[pt]
+Rosa: E-espere um pouco!
+
+[en #f301af13b7355e71]
+[pt]
+Kain: Não adianta! Ela está sob o controle
+daquela garota!
+
+[en #9d4d9df6868559a0]
+[pt]
+Rydia: Minha rainha! Por favor, pare!
+
+[en #9e711271d7bb2ab3]
+[pt]
+Edge: Ela não nos entende!?
+
+[en #0e18e0132b520b12]
+[pt]
+Leviathan: Asura!
+
+[en #9ac26f2a39ec67bb]
+[pt]
+Asura: ...
+
+[en #d1810b7ac64304ff]
+[pt]
+Leviathan: Sou eu! Não está vendo!?
+
+[en #9984a048c22b6e9a]
+[pt]
+Asura: !
+
+[en #ddf1704d38770782]
+[pt]
+Leviathan: Abra os olhos! Não vê contra
+quem dirige sua fúria!?
+
+[en #6349d7f03ab1c0ff]
+[pt]
+Leviathan: Lembre-se dos dias que
+passamos com nossa querida filha!
+
+[en #1c5bfacc867d6e5c]
+[pt]
+Asura: Nossa... filha?
+
+[en #cc70cc89ed456eb5]
+[pt]
+Rydia: Por favor, minha rainha!
+Abra os olhos!
+
+[en #c8770a369b352689]
+[pt]
+Asura: Ry... dia!
+
+[en #99ca7bf032fb0642]
+[pt]
+Cavaleiro das trevas: Este é meu
+verdadeiro eu...
+
+[en #2af4b4ae2d896333]
+[pt]
+Cavaleiro das trevas: Não preciso destes
+corpos... destas cascas.
+
+[en #ca481901afe2dbc5]
+[pt]
+Eu... eu sou o verdadeiro Cecil!
+
+[en #89945bf7751eab48]
+[pt]
+Cecil: Argh... aaargh!!!
+
+[en #31068bc81a58cef1]
+[pt]
+Cavaleiro das trevas: A última chama?
+Basta, sua casca!
+
+[en #36a5340140f00ac1]
+[pt]
+Golbez: Ce... cil!
+
+[en #0b705d20da3cb222]
+[pt]
+Cecil: !!!
+
+[en #df1bcf713cd4dd50]
+[pt]
+Cavaleiro das trevas: Não era o que você
+queria!? Morrer pelas mãos do irmão
+que abandonou?
+
+[en #ac052d2ec1ad0392]
+[pt]
+Cavaleiro das trevas: Por que... por que
+o escolhe, Rosa!?
+
+[en #5f3863a1526f115f]
+[pt]
+Este homem me jogou fora como lixo!
+Levou o mundo à própria destruição!
+
+[en #22a4eac2c01e45ed]
+[pt]
+Rosa: Você não é o meu Cecil!
+
+[en #5aa16d73b5274250]
+[pt]
+Rosa: Ceodore!
+
+[en #aaff59c971c034c5]
+[pt]
+Cavaleiro das trevas: Ceodore...
+
+[en #aceeb793ae3cd7f4]
+[pt]
+Ceodore: Você... você não é meu pai!
+
+[en #9089d765739153ba]
+[pt]
+Meu pai está bem aqui!
+
+[en #f770a7556ab4ca87]
+[pt]
+Cavaleiro das trevas: Ceodore... você
+também?
+
+[en #6b2b70f4c8c4bde4]
+[pt]
+Cavaleiro das trevas: Muito bem, Ceodore...
+Que assim seja...
+
+[en #7c6ee720c6c11b2f]
+[pt]
+Você também terá a eternidade...
+
+[en #8bd9c67f5a2720ca]
+[pt]
+Em troca da sua vida!
+
+[en #278f6a9cd1b5e29d]
+[pt]
+Rosa: Ceodore!?
+
+[en #aefd7494bbe5fe75]
+[pt]
+Cecil: Ceo... dore!
+
+[en #ae931eb386a1cb1d]
+[pt]
+Cavaleiro das trevas: !!!
+
+[en #b9081ceb2701fc05]
+[pt]
+Ceodore: Pai!
+
+[en #eb36d341e0ad7b33]
+[pt]
+Rosa: Cecil!
+
+[en #939d320e0b1281ce]
+[pt]
+Cecil: Vamos, Ceodore!
+
+[en #c6311fbed723a5cf]
+[pt]
+Cecil voltou para a luz!
+
+[en #cee5eb9aa8e55a65]
+[pt]
+Cavaleiro das trevas: Eu... eu sou Cecil!
+O verdadeiro Cecil!
+
+[en #cb170f1a7f99b7aa]
+[pt]
+Cavaleiro das trevas: Ridículo...
+Como você poderia ser Cecil!?
+
+[en #8ec7ceb4c3d0e542]
+[pt]
+Então o que... o que eu sou!?
+
+[en #7155fc41ca638301]
+[pt]
+Cecil: Você é eu mesmo. É verdade...
+A parte que um dia se fechou
+para o mundo.
+
+[en #b1b66ae6ea2a5bf3]
+[pt]
+Cavaleiro das trevas: Eu... eu...!
+
+[en #09387a434eb60909]
+[pt]
+Cecil: Mas aqueles dias acabaram.
+Você não está mais sozinho!
+
+[en #b8b3bfda4758684b]
+[pt]
+Criador do jogo: Ah! Esse livro!
+
+[en #cda374f8a0300dfb]
+[pt]
+Criador do jogo: Ai, que saudade...
+
+[en #cf5abc657f714e0d]
+[pt]
+Sim, isso mesmo... Meu nome é
+Takashi Tokita.
+
+[en #53125b2fab281859]
+[pt]
+Criador do jogo: E este... este era o meu
+próprio exemplar.
+
+[en #6923488de54850b3]
+[pt]
+Criador do jogo: Quem diria... Uma época em
+que se pode jogar no celular.
+
+[en #0cdca5f74c8b3fa5]
+[pt]
+Imuimu: Ai... Não consigo mais trabalhar...
+
+[en #37af1b0d4bfdbb73]
+[pt]
+Kaoriko e Natsuko: Nãããão!!!
+
+[en #0b456df1053a077c]
+[pt]
+Kaoriko: Natsuko! É hora de usar a nossa
+técnica!
+
+[en #494c54b16533d3ce]
+[pt]
+Natsuko: Entendido!
+
+[en #2a5de146f32c51aa]
+[pt]
+Kaoriko: Lá vamos nós! O combo
+"Desenvolvedora solitária"!
+
+[en #a5305f8e38b7903d]
+[pt]
+Natsuko: !!!
+
+[en #3cc477a028be8325]
+[pt]
+Nabeko: Ha, haaa! Tenho mais mãos! Espere...
+isto são mãos!? Ei! Por que está
+censurado!? Não vale!
+
+[en #4df60c97249a1a62]
+[pt]
+Nabeko: Estas coisas que parecem mãos
+estão todas meladas! Vou borrifar
+você com elas!
+
+[en #2783f6cf030b9784]
+[pt]
+Nabeko: Melecas, melecas, melecas!
+Melecas fresquinhas e frutadas... Ugh.
+Yamada, p-preciso me sentar...
+
+[en #defe7231bb9a08f3]
+[pt]
+Nabeko: Argh! Com o teclado melado não dá
+para digitar! Ah, não, e os nossos
+prazos!?
+
+[en #503096bfb2542618]
+[pt]
+Momiyama: Tenho habilidades que podem
+causar dano...
+
+[en #7cd794d1a9af1439]
+[pt]
+Momiyama: Agora é sempre a minha vez!
+
+[en #7481fcbf42f858ac]
+[pt]
+Momiyama: Bom, talvez sempre não, mas...
+
+[en #2589a29f75f1c562]
+[pt]
+Momiyama: Essa magia deu um trabalhão para
+programar, viu?
+
+[en #fd8615946cc01458]
+[pt]
+Momiyama: Queria ter feito a barra de
+tempo...
+
+[en #9bedcc0cdd934e7a]
+[pt]
+Nakahara: Que ataque incrível...
+
+[en #c93256fad12434bb]
+[pt]
+Só me deixe dizer uma coisa antes de ir...
+
+[en #dc6ffe55aee51324]
+[pt]
+O porco adamantino...
+
+[en #82970c8e03b269cb]
+[pt]
+...vive!
+
+[en #035beedb53a298cc]
+[pt]
+Niiyama: Tenho que perder mais dois quilos...
+
+[en #a5dd29a4cf28c2b1]
+[pt]
+Wanchin: Não temos gente suficiente!
+
+[en #ea6a9453d1e1eef0]
+[pt]
+Shingo Narumi: Faço o que for preciso!
+
+[en #ef77e735d6fe3a1e]
+[pt]
+Wanchin: Aqui está! O fruto supremo dos
+nossos esforços!
+
+[en #ee5db1008668be99]
+[pt]
+Shingo Narumi: Rá! Agora os prazos não serão
+problema!
+
+[en #a417563008d875c8]
+[pt]
+Kurihara: Vamos acabar com eles com nosso
+Ataque delta!
+
+[en #264b4ecfd862e7bf]
+[pt]
+Wanchin: Espelho!
+
+[en #e41afcc57b5878a9]
+[pt]
+Wanchin: Ah, não! O Espelho não funcionou!
+
+[en #23d475b62c37b44a]
+[pt]
+Kurihara: O-o quê!? É sério?
+Mas eu já lancei!
+
+[en #86e2f9cdc55ca947]
+[pt]
+Shingo Narumi: Aaaah!
+
+[en #df5221f4037b7e72]
+[pt]
+Wanchin e Kurihara: Narumi!
+
+[en #02301c31155cb041]
+[pt]
+Wanchin: Olhe só o que você fez!
+
+[en #1915582c46529851]
+[pt]
+Kurihara: Seu demônio! Seu monstro!
+Seu... chefe final!
+
+[en #a7d13a8470388f08]
+[pt]
+Wanchin: Obrigado...
+
+[en #3b58664d46ec742b]
+[pt]
+Kurihara: O que vocês estão fazendo!?
+
+[en #ff680a2b8089b171]
+[pt]
+Kuromaku: Tá, lá vou eu!
+
+[en #011e00dc454cf7cd]
+[pt]
+...Hã? O chefe está me chamando?
+
+[en #1b4d6c11549334a4]
+[pt]
+De novo, não...
+
+[en #d82ee7160d99c9e9]
+[pt]
+Tá, no meu lugar vem a equipe de testes!
+
+[en #cc54ee76a1514d60]
+[pt]
+Demonichin: Estou pronto! Me dê um pouco
+de Pressa!
+
+[en #d0e029bf56d291e2]
+[pt]
+Demonichin: !!!
+
+[en #b60ea67decdee583]
+[pt]
+Como você consegue usar magia negra!?
+
+[en #757c72d28e045fa6]
+[pt]
+Mad Vegan: Estranho...
+Pensei que podia usar magia branca.
+
+[en #650dfe03910c72a1]
+[pt]
+Cynico: Por nós, está bom.
+
+[en #d07f1eea91857bd6]
+[pt]
+Mild Ghost: Por aqui, nenhum problema!
+
+[en #16b6d7cc8611a843]
+[pt]
+Mad Vegan: Estranho...
+
+[en #4c43517315289093]
+[pt]
+Demonichin: Ah, tanto faz!
+Eu cuido disto!
+
+[en #717fbc9899792d0e]
+[pt]
+Cynico: Veja se faz direito!
+
+[en #fdf57defbd9f658b]
+[pt]
+Mad Vegan: Se é assim que vai ser...
+
+[en #01213f1e3a8c2946]
+[pt]
+Demonichin: Tive uma ótima ideia!
+
+[en #866101f4cc3c2e47]
+[pt]
+Cynico: Ah, não, isso não!
+Seu covarde!
+
+[en #1edb969448268a8e]
+[pt]
+Mild Ghost: Aqui você tem que usar suas
+habilidades normais!
+
+[en #c18d2647ff7c4219]
+[pt]
+Demonichin e Mad Vegan: Lá vai!
+Os comandos de depuração!!!
+
+[en #0aa9422dcda40da3]
+[pt]
+Copiando reação...
+
+[en #e247ca4cbd2d1f77]
+[pt]
+Cópia concluída.
+
+[en #988c65e0df161fbc]
+[pt]
+Executando reação...
+
+[en #94e7e76bc74cbdaf]
+[pt]
+Espelho automático ativado.
+
+[en #4ec2ecc07f78be18]
+[pt]
+Absorção de elementos ativada.
+
+[en #2fe4457286310619]
+[pt]
+As trevas protegem o Criador!
+
+[en #0b7237cf145e3a0c]
+[pt]
+É preciso dissipar as trevas!
+
+[en #30716e7e12f08d14]
+[pt]
+Que os cristais iluminem as trevas!
+
+[en #861fd6e7a8e5095d]
+[pt]
+O ponto fraco mudou!
+
+[en #01c45a8bfa8e4a77]
+[pt]
+O kraken está acumulando poder!
+
+[en #ad3b22990f3bf47a]
+[pt]
+Ômega-escudo quebrado
+
+[en #7c17f2bb2d3c6e2f]
+[pt]
+Ultros mudou de repente!
+
+[en #4f35be8cd74183e0]
+[pt]
+Ele está acumulando poder para Meteoro!
+
+[en #5f9f69c7729e5b6d]
+[pt]
+Criador: Este... este cristal...
+O que é?
+
+[en #e8bff071b0abf57b]
+[pt]
+O brilho do cristal deteve o Criador!
+
+[en #f4a9bee2736d0834]
+[pt]
+Criador: Me detenham... Me detenham...
+agora!!!
+
+[en #51a42f24ec2ec819]
+[pt]
+Criador: A destruição já começou... A
+minha... e a desta lua...
+Vocês têm que fugir!
+
+[en #865458a11a1c1ba6]
+[pt]
+Gilgamesh: Achei você, monstro!
+
+[en #3dbbde5a1f68ba91]
+[pt]
+Gilgamesh: Iááá!
+
+[en #a0b6555a3d3f3152]
+[pt]
+Gilgamesh: Raaah!
+
+[en #d4542bd87d37e02e]
+[pt]
+Gilgamesh: ...Bartz...?
+
+[en #95f916e531e375b7]
+[pt]
+Gilgamesh: A culpa é toda minha...
+
+[en #dd9bdb82c190f574]
+[pt]
+Eu estava com dor de barriga...
+
+[en #3ed4643411500f32]
+[pt]
+Não consigo usar toda a minha força...
+
+[en #81d18fc7eb59881a]
+[pt]
+Brincadeirinha!
+
+[en #5b4f119dc69231af]
+[pt]
+Ultros: Ho, ho, ho! Por aqui ninguém passa!
+Não, senhor! E nada de implicar
+comigo, hein!
+
+[en #bcb13ed4eebb53af]
+[pt]
+Ultros: Uma garota fofinha, mas é só
+uma boneca...
+
+[en #8aa9a079c6bdb3b1]
+[pt]
+Ultros: Uma garota fofinha.
+Bem o meu tipo! Iiii!
+
+[en #d0293f94430f266d]
+[pt]
+Ultros: Quantas garotas!
+Ai, estou no paraíso!
+
+[en #9a0a7c97065eef95]
+[pt]
+Ultros: Eca, eca...
+Aaargh...
+
+[en #ec50bc9a16f8919c]
+[pt]
+Ultros: Eca! Odeio homens musculosos!
+
+[en #e946c1d13887931c]
+[pt]
+Ultros: Uma barba branca...
+Esplêndida!
+
+[en #8c397e9f637562a8]
+[pt]
+Ultros: Seus músculos...
+Você não tem nenhum.
+
+[en #9c37b5ff448adbb5]
+[pt]
+Ultros: Eca! Odeio cavalheiros
+musculosos!
+
+[en #3604a253784c0d2a]
+[pt]
+Ultros: Eca! Odeio homens musculosos!
+...Mas espere, você não tem nada!
+
+[en #8227e7a4ec9ff67b]
+[pt]
+Ultros: Opa... Você tem o mesmo cheiro
+que eu!
+
+[en #75fe5c12a69ade8d]
+[pt]
+Ultros: Eca! Odeio homens musculosos!
+E você, é o reserva?
+
+[en #17637ceb03ce87cf]
+[pt]
+Ultros: Eca! Odeio homens musculosos!
+Músculo demais!
+
+[en #0d9be5c54cd66b21]
+[pt]
+Ultros: Uuuh! Adoro homens altos, morenos
+e bonitos!
+
+[en #88a7a1377e6a0c3e]
+[pt]
+Ultros: Eca! Odeio homens musculosos!
+E ainda por cima tão novo!
+
+[en #000a5d9ed274e566]
+[pt]
+Ultros: Desculpe, não gosto de brincar com
+bonecos!
+
+[en #9ec04f7affce866a]
+[pt]
+Ultros: Eca! Odeio homens musculosos!
+Todos fortões e tal!
+
+[en #d0d84db5f675fc7d]
+[pt]
+Ultros: Eca! Odeio homens musculosos!
+E descalços, ainda por cima!
+
+[en #0cc5135714b320ac]
+[pt]
+Meu nome é Última... O poder supremo,
+criado na antiguidade...
+
+[en #0a503ed679f0fc17]
+[pt]
+Não sou vida, e sim poder em sua forma
+mais pura.
+
+[en #a9390b8ea5a048c0]
+[pt]
+Todas as formas de vida mais fracas
+perecerão diante de mim!
+
+[en #32f5e4c569798e53]
+[pt]
+Mênade: Nós vamos detê-los.
+
+[en #68793f4296cd05c9]
+[pt]
+Mênade: Cuidem daquela criança.
+
+[en #9be05b9eed7cf9da]
+[pt]
+Mênade: Aquela criança somos nós.
+
+[en #fc6b87c5143831b9]
+[pt]
+Mênade: Aquela criança é o nosso futuro...
+
+[en #d6eb3ad44551adfc]
+[pt]
+Mênade: Criador, como pôde...?
+
+[en #ff148ac4b23cfbb3]
+[pt]
+Mênade: Você é o nosso pai!
+
+[en #58f2371fde27b465]
+[pt]
+Criador: Ob...
+
+[en #d2187b99eb230baf]
+[pt]
+Obri...
+
+[en #4015692be35914fe]
+[pt]
+Obrigado...
+
+[en #1d26e05c8cf0a8de]
+[pt]
+Obrigado a todos!
+
+[en #50165786ed80e791]
+[pt]
+Bahamut: ...
+
+[en #efbbbe34027601f7]
+[pt]
+Rydia: Bahamut! Sou eu!
+Por favor, você tem que se lembrar!
+
+[en #63b60e28e5e26050]
+[pt]
+Asura: Bahamut!
+
+[en #e7cc9640fb568fcd]
+[pt]
+Asura: Esta não é a lua a que você pertence!
+
+[en #bc10e0c4db55fdd5]
+[pt]
+Garota misteriosa: Vocês perdem tempo!
+
+[en #c87ed478b64690e1]
+[pt]
+Rydia: Minha rainha!
+
+[en #d31d389afa2faa64]
+[pt]
+Leviathan: Bahamut!
+
+[en #cee89f8824f43fb8]
+[pt]
+Rydia: Majestade!
+
+[en #55a3c64ded673ae6]
+[pt]
+Leviathan: Se ele continuar sob o controle
+dela, não teremos escolha!
+
+[en #08e9dfc874e9d1ab]
+[pt]
+Garota misteriosa: Agora! Acabe com eles!
+
+[en #ce10140efb41a578]
+[pt]
+Garota misteriosa: O quê?
+
+[en #c1f49ab20e20555a]
+[pt]
+Garota misteriosa: Não... Não!
+
+[en #33519bc88f46c9c3]
+[pt]
+Bahamut: Ousou acreditar que mandava em
+nossos Eidolons?
+
+[en #618598ceed40476c]
+[pt]
+Bahamut: Meus Eidolons são muito mais que
+meros peões do poder!
+
+[en #9a442ddd5ce863e0]
+[pt]
+A verdadeira luz habita em você?
+Bahamut, pai de todos os Eidolons,
+dará o seu juízo final!
+
+[en #ecae424cad098a39]
+[pt]
+Garota misteriosa: E-Espelho...
+
+[en #a0a26545b61db1e0]
+[pt]
+Bahamut: Está gastando saliva à toa!
+
+[en #f9b28f3c5c1b4ded]
+[pt]
+Rydia: ...Bahamut!
+
+[en #31597f73f52fbc52]
+[pt]
+Bahamut: Rydia... Os Eidolons estarão
+sempre com você!
+
+[en #f5b28130580f6e5b]
+[pt]
+Os bonecos se unem em um só!
+
+[en #012e90a835f246e7]
+[pt]
+???: Já chega.
+
+[en #34f6bf5568cfaac8]
+[pt]
+Noite sem fim, iluminada por asas de fogo...
+
+[en #2f9f05c48594f4f5]
+[pt]
+Presa pela espada que dança e se lança...
+
+[en #750bd51836adc117]
+[pt]
+Que ela corte as trevas que nos cercam...
+
+[en #a66fe132f96e5f9d]
+[pt]
+E faça soar o sino do amanhã!
+
+[en #1612d788cfab965f]
+[pt]
+Agora! Invocamos a antiga técnica
+de Eblan...
+
+[en #758bfc17306cd1be]
+[pt]
+Ave fênix!
+
+[en #10248abca158ae00]
+[pt]
+P-para o chiqueiro com você!
+
+[en #015f9c836b8d9240]
+[pt]
+Dê seu poder ao Meteoro!
+
+[en #355686d3cd3534df]
+[pt]
+Muito bem.
+
+[en #fd98e331d52ccec5]
+[pt]
+Meteoro duplo
+
+[en #15a477e9f9a165ad]
+[pt]
+Saltar
+
+[en #a870fb82764782e5]
+[pt]
+Destruir
+
+[en #1c3461f13244ede3]
+[pt]
+Dividir-se
+
+[en #f9929e2d356260c5]
+[pt]
+Multiplicar-se
+
+[en #c1fff4f356dfb2fb]
+[pt]
+Transformar-se
+
+[en #55203100b0614174]
+[pt]
+Esmagar
+
+[en #dcae2d6dfacb9746]
+[pt]
+Explodir
+
+[en #4993444bfd3f3e5e]
+[pt]
+Desabamento
+
+[en #e633cce5d12830a3]
+[pt]
+Tentáculo
+
+[en #b11c6e84dc9ca810]
+[pt]
+Fundir-se
+
+[en #f3a969ef02d92b9c]
+[pt]
+Roda
+
+[en #88353cc723b080ef]
+[pt]
+Metástase
+
+[en #42c773043054e7f8]
+[pt]
+Ultros: Todas são garotas fofinhas.
+Bem o meu tipo! Iiii!

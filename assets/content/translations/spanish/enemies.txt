@@ -1,0 +1,1219 @@
+# Names of enemies. Those that do not change are not here.
+# Each text of the game is after [en], and the Spanish one after [es], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #8c5c95181bd43b19]
+[es]
+Basilisco
+
+[en #3c9dd0c71a7c4caa]
+[es]
+Colimbo infernal
+
+[en #ab196b6f055f06de]
+[es]
+Ojo flotante
+
+[en #c8a666f793ac3235]
+[es]
+Larva
+
+[en #6481d7c4d27f855b]
+[es]
+Murciélago de cueva
+
+[en #99811a93648affa3]
+[es]
+Treant
+
+[en #e50dee35db23fab5]
+[es]
+Rata espada
+
+[en #1f0d7453d76c6e67]
+[es]
+Mago diminuto
+
+[en #62a563200c72bf8f]
+[es]
+Sahagin del desierto
+
+[en #5045f01467401e0b]
+[es]
+Polilla ocular
+
+[en #595ff4cd23fcedd9]
+[es]
+Ciempiés
+
+[en #aa94c55701534ece]
+[es]
+Gusano de arena
+
+[en #66d8cd0bc378a9ed]
+[es]
+Sapo gigante
+
+[en #0794f165b3b99bc3]
+[es]
+Concha colmillo
+
+[en #b3708edf8c3c5c9f]
+[es]
+Zombi
+
+[en #7003bb8a6823de30]
+[es]
+Pez asesino
+
+[en #b8029cc27afa7486]
+[es]
+Flor de sangre
+
+[en #3c440622fef1e57f]
+[es]
+Sapogro
+
+[en #9bf731ac5c0c438c]
+[es]
+Mousse roja
+
+[en #97c48598b619f731]
+[es]
+Gelatina amarilla
+
+[en #9157341ac8e38570]
+[es]
+Leshy
+
+[en #0873739c7c5d1190]
+[es]
+Oruga
+
+[en #16c98f110402b332]
+[es]
+Capitán goblin
+
+[en #a299e741e090ec28]
+[es]
+Lagarto negro
+
+[en #10d59264a95c7a9b]
+[es]
+Adamantoise
+
+[en #286b8975180f9f7e]
+[es]
+Domovoi
+
+[en #34a407505f64ad82]
+[es]
+Bavarois morado
+
+[en #58f4b53e9b798eb1]
+[es]
+Soldado de Baron
+
+[en #c3ac225273c8316b]
+[es]
+General
+
+[en #e7bb9fb9ace916c7]
+[es]
+Erizo metralla
+
+[en #9f1a39b296b5db5b]
+[es]
+Pequeño asesino
+
+[en #667ce922df000824]
+[es]
+Flor mortal
+
+[en #2bcebd02960a6fe8]
+[es]
+Espíritu
+
+[en #73c6ad85b7235b4e]
+[es]
+Esqueleto
+
+[en #31ae69b6c87992f5]
+[es]
+Cocatriz
+
+[en #6c11644e0ffbf6c1]
+[es]
+Gárgola
+
+[en #51b8c305ca2daebf]
+[es]
+Cría de ruk
+
+[en #9e41e9d22a783fa9]
+[es]
+Belfegor
+
+[en #435542157a6d99b6]
+[es]
+Ameba
+
+[en #21f3c3bc025b03f4]
+[es]
+Caimán
+
+[en #61d399593a11fc31]
+[es]
+Salpicador
+
+[en #a91544ec35c67d73]
+[es]
+Marino de Baron
+
+[en #c7de3ba77ff5490b]
+[es]
+Capitán
+
+[en #8a71d424f1e62f3e]
+[es]
+Alma
+
+[en #aeb14affa87a445a]
+[es]
+Huesos sangrientos
+
+[en #7bd2c35a1612db16]
+[es]
+Ghoul
+
+[en #724a0accd38a2c1a]
+[es]
+Craneosoldado
+
+[en #856b0ce27c2bafda]
+[es]
+Reaparecido
+
+[en #8218ea6fb9815464]
+[es]
+Súcubo
+
+[en #7440e54de27e8ad1]
+[es]
+Naga de cueva
+
+[en #913b7200377feef6]
+[es]
+Dragón de hueso
+
+[en #27ea9c1b5ff6d665]
+[es]
+Pez eléctrico
+
+[en #1d32400bd9c6d1d3]
+[es]
+Caimán gigante
+
+[en #368ee98e0c08492b]
+[es]
+Hidra
+
+[en #bf0ab324fe0d8136]
+[es]
+Gusano de agua
+
+[en #d774f9d14523295d]
+[es]
+Guardia de Baron
+
+[en #05d359f7b6794433]
+[es]
+Lamia
+
+[en #d175ec4e3723142c]
+[es]
+Erizo de púas
+
+[en #f77154c4bd2b9ccb]
+[es]
+Serpiente ettin
+
+[en #dc9db2e033977f4e]
+[es]
+Ánima de tormenta
+
+[en #9fb534c7eea8a51e]
+[es]
+Azotamentes
+
+[en #80fd44c099a2064a]
+[es]
+Ogro
+
+[en #677c99f89b763921]
+[es]
+Caballero negro
+
+[en #afccddccb229fa9a]
+[es]
+Caballero centauro
+
+[en #766c5d45b5a7040b]
+[es]
+Vampiresa
+
+[en #87eaeb5eb7dc4f29]
+[es]
+Titiritero
+
+[en #7069e00f7eb708cf]
+[es]
+Títere
+
+[en #c2a628fdcaa50a44]
+[es]
+Ala sombría
+
+[en #553c36d108d3cbbc]
+[es]
+Castañuela diabólica
+
+[en #074ffff484774769]
+[es]
+Marilith menor
+
+[en #535207ff814cdfb9]
+[es]
+Caballero cruel
+
+[en #f660f8d4392bb9d4]
+[es]
+Armadillo
+
+[en #94bc501674a0ae3e]
+[es]
+Soldado femenina
+
+[en #73f5f23385a1232d]
+[es]
+Caballero fantasma
+
+[en #d4dffe9846028957]
+[es]
+Dinozombi
+
+[en #87a70d9fc05e0a49]
+[es]
+Tortuga de magma
+
+[en #41a51d19c989e861]
+[es]
+Diablillo
+
+[en #b3987fc16d3e352b]
+[es]
+Soñador maligno
+
+[en #f7c3d7a7c824f7b1]
+[es]
+Bomba
+
+[en #87dc9dd60a6568a2]
+[es]
+Bomba gris
+
+[en #6c150e6cccce79aa]
+[es]
+Quimera
+
+[en #19dbe211d494c5be]
+[es]
+Tortuga cruel
+
+[en #cbc309356ab23234]
+[es]
+Lomo de hierro
+
+[en #495c94ac9728340a]
+[es]
+Can de llamas
+
+[en #db8b6edde3cc099d]
+[es]
+Gorgona
+
+[en #90578d415d58a296]
+[es]
+Gólem de piedra
+
+[en #e7816013e22dc300]
+[es]
+Matriarca lamia
+
+[en #920ead15030ef1b5]
+[es]
+Sapo de ciénaga
+
+[en #ea71e42b70c07a1b]
+[es]
+Ruk
+
+[en #f4116053e495cd20]
+[es]
+Hechicero
+
+[en #6b7bdc30aab50ba8]
+[es]
+Ogro loco
+
+[en #c5a07166ef2641cc]
+[es]
+Muñeca maligna
+
+[en #f5b5dcdab4613268]
+[es]
+Murciélago sangriento
+
+[en #c35586bc2b67630b]
+[es]
+Aracne
+
+[en #4e6151c61e76641d]
+[es]
+Caballero de fuego
+
+[en #8c73f402f3b33417]
+[es]
+Cañón láser
+
+[en #d286a53d96275bdc]
+[es]
+Globo
+
+[en #2d962fbcfd86ebff]
+[es]
+Granada oscura
+
+[en #8f59c66bdcde9ee9]
+[es]
+Horror de la peste
+
+[en #334898f432c4cd7f]
+[es]
+Desintegrador óptico
+
+[en #925b60b261b8f193]
+[es]
+Dragón mecánico
+
+[en #706953a05cfeb2dd]
+[es]
+Mandrágora
+
+[en #a928811200befc2c]
+[es]
+Tunelador
+
+[en #427c42aa4e93f9f2]
+[es]
+Gusano del abismo
+
+[en #b891d2da919a9ada]
+[es]
+Ojo de sangre
+
+[en #7266ee37e93e929b]
+[es]
+Babosa lunar
+
+[en #96cd466f608c87bc]
+[es]
+Lagarto de hielo
+
+[en #95e3ff210933accc]
+[es]
+Aleteador infernal
+
+[en #57dc01e8d6ea575a]
+[es]
+Murciélago vampiro
+
+[en #c5705f135b0ce0d4]
+[es]
+Bestia de escarcha
+
+[en #6af61a4effeb5a4d]
+[es]
+Invocador
+
+[en #4f57018d6a8e19e0]
+[es]
+Hechicera
+
+[en #a5efba9867b4753a]
+[es]
+Puerta trampa
+
+[en #058cee7ca34a18f4]
+[es]
+Bruja de ciénaga
+
+[en #a5e40f7db5850773]
+[es]
+Treant anciano
+
+[en #3abe2cf1c236ad0a]
+[es]
+Cerebro de quimera
+
+[en #f20e72613a59c676]
+[es]
+Virus lunar
+
+[en #0dd83eb347b6aea5]
+[es]
+Aliento de Zemus
+
+[en #bde65d3f9fdfda86]
+[es]
+Mousse blanca
+
+[en #6da48b3560db4d01]
+[es]
+Flan negro
+
+[en #9bf18284783d3c62]
+[es]
+Malicia de Zemus
+
+[en #407c0da6ae0b0406]
+[es]
+Gólem de mitril
+
+[en #76aaa2dca1f8df7f]
+[es]
+Dragón verde
+
+[en #c4ad73394ab81163]
+[es]
+Princesa flan
+
+[en #b0a2c80c4683ad7e]
+[es]
+Ojo vigilante
+
+[en #70ee2afb02eb75aa]
+[es]
+Soldado mecánico
+
+[en #f3feb79ea8ab2091]
+[es]
+Armadura viviente
+
+[en #96ac650744ddbbd2]
+[es]
+Guardián de Selene
+
+[en #1ba28b82a992d141]
+[es]
+Malboro
+
+[en #8903cdc6f6603fab]
+[es]
+Dragón plateado
+
+[en #8725e87191d87774]
+[es]
+Dragón amarillo
+
+[en #4c4b79d3eb6c93e4]
+[es]
+Eucariota
+
+[en #cd5c3cb05fff3e91]
+[es]
+Máscara mortuoria
+
+[en #5985a3b6b14057b5]
+[es]
+Centaurión
+
+[en #753b2c99ed480453]
+[es]
+Demonio acorazado
+
+[en #bb29ca2eb8bc6e58]
+[es]
+Gólem de acero
+
+[en #4427ebd6b878643b]
+[es]
+Ahriman
+
+[en #0534bb50268d06ac]
+[es]
+Lunasaurio
+
+[en #2af9e46a5bf947c2]
+[es]
+Rastreador
+
+[en #874035d12f53dcb7]
+[es]
+Sabio oscuro
+
+[en #018649122872c491]
+[es]
+Bahamut oscuro
+
+[en #5eb8ac3a8dbf91c1]
+[es]
+Procariota
+
+[en #fdd81e815b614df0]
+[es]
+Dragón azul
+
+[en #73170713724b5a02]
+[es]
+Dragón dorado
+
+[en #0cf16139906adecc]
+[es]
+Dragón del trueno
+
+[en #54ff63fc2aaf7835]
+[es]
+Dragón blanco
+
+[en #f5d366c9fb78831f]
+[es]
+Dragón rojo
+
+[en #3d111897f64e6e6f]
+[es]
+Dragón de niebla
+
+[en #b1c763d1d7397173]
+[es]
+Octomamut
+
+[en #b2ed005822d4eb90]
+[es]
+Hormiga león
+
+[en #a58a815f729ff188]
+[es]
+Mamá bomba
+
+[en #de60c38fbcc44def]
+[es]
+Brazo derecho
+
+[en #901eb31baf511c8a]
+[es]
+Brazo izquierdo
+
+[en #68a2a9b600b38680]
+[es]
+Elfo oscuro
+
+[en #e575cc2833903bfc]
+[es]
+Dragón sombrío
+
+[en #db5f7d12cf3c4e32]
+[es]
+Doctor
+
+[en #4912fa6cff8ebdf5]
+[es]
+Dr. Lugae
+
+[en #464d0ac9b8355fad]
+[es]
+Rey de Eblan
+
+[en #954cc6ee2362dd38]
+[es]
+Reina de Eblan
+
+[en #38e17c86270c436c]
+[es]
+Muro demoníaco
+
+[en #a84b57916582cb78]
+[es]
+Archidemonio elemental
+
+[en #6d3999344f4f9c98]
+[es]
+Dragón oscuro
+
+[en #e869ddf5e6a50bd1]
+[es]
+Nodo defensivo
+
+[en #997fd933ccaf562d]
+[es]
+Dragontino
+
+[en #c1a105a7a8de5ffa]
+[es]
+Bardo
+
+[en #37edeeaec5ab0b5e]
+[es]
+Monje
+
+[en #1ac82d536762c882]
+[es]
+Caballero oscuro
+
+[en #fa7ae77e2cb0c883]
+[es]
+Chica
+
+[en #963336fc3be95f95]
+[es]
+Cráneo reptante
+
+[en #5727540b22ee2585]
+[es]
+Módulo de ataque
+
+[en #a2704579907db7e6]
+[es]
+Monstruo 214
+
+[en #b2a83103cf6df533]
+[es]
+Huevo misterioso
+
+[en #d981f05565549ba5]
+[es]
+Dragón de tormenta
+
+[en #c243241ff1aec635]
+[es]
+Gusano gigante
+
+[en #77339523a2c1bbd2]
+[es]
+Maestro flan
+
+[en #9d72a97abc2f79cf]
+[es]
+Tiranosaurio
+
+[en #5ba9d1519fe8be74]
+[es]
+Máquina mortal
+
+[en #7cdd650ff9bf5e7c]
+[es]
+Gran malboro
+
+[en #34f1e983cb28c9d8]
+[es]
+Sapo dorado
+
+[en #85e1746e183da868]
+[es]
+Águila de niebla
+
+[en #a26396fbd12b7722]
+[es]
+Kraken de niebla
+
+[en #be6f08e10d56ecfc]
+[es]
+Invocador de niebla
+
+[en #3dbfb2d04821cf1d]
+[es]
+Metamorfo
+
+[en #6e183ea8375fbadc]
+[es]
+Aparición
+
+[en #ed4f4e0da5b849a1]
+[es]
+Flan dorado
+
+[en #ae572de1de0c7527]
+[es]
+Mousse de polvo
+
+[en #48907b776b0c3e73]
+[es]
+Equidna
+
+[en #a031e8b0ecd2c0f5]
+[es]
+Reina lamia
+
+[en #5db05ca9213045eb]
+[es]
+Soldado de élite
+
+[en #21f0460e713eb39b]
+[es]
+Tortuga gil
+
+[en #66b4db9cae47c861]
+[es]
+Braquioraidos
+
+[en #b392d1e80edb2250]
+[es]
+Rey bomba
+
+[en #8bf3502bf833c14f]
+[es]
+Sapo de platino
+
+[en #3780b851046e78b5]
+[es]
+Títere rencoroso
+
+[en #546230200296ac61]
+[es]
+Títere mortal
+
+[en #1536ab978fffe814]
+[es]
+Dragón de cristal
+
+[en #d829411e5c52c6e8]
+[es]
+Dragón demoníaco
+
+[en #e1611f7892373e32]
+[es]
+Malboro pésimo
+
+[en #1db5dcfd9292ff77]
+[es]
+Coeurl regina
+
+[en #cdb4d9ccbb3bdc84]
+[es]
+Caballero del caos
+
+[en #0c00865b0fcf7043]
+[es]
+Demonio de acero
+
+[en #a8fe9b39a0a41417]
+[es]
+Catoblepas
+
+[en #42d5b4142f9ae2ae]
+[es]
+Espectro quimera
+
+[en #96662e89af3f96a4]
+[es]
+Rey behemoth
+
+[en #802aed4e7e6e3321]
+[es]
+Príncipe sahagin
+
+[en #4c0ed8bbda3d4157]
+[es]
+Príncipe goblin
+
+[en #16888120aa3e0555]
+[es]
+Ave estratosférica
+
+[en #498b90f5644043d3]
+[es]
+Protomáscara
+
+[en #10e465a465771917]
+[es]
+Bahamut lunar
+
+[en #42471cff624565b1]
+[es]
+Leviathan lunar
+
+[en #5f790cf207b58f99]
+[es]
+Odin lunar
+
+[en #0bc2eaa23b3638c5]
+[es]
+Asura lunar
+
+[en #50a2b46ebca60d81]
+[es]
+Titan lunar
+
+[en #aad95ed06bddb9f6]
+[es]
+Dragón lunar
+
+[en #79fc556831b7cc89]
+[es]
+Ifrit lunar
+
+[en #b85da69d24693f66]
+[es]
+Ramuh lunar
+
+[en #16a4464b7732c450]
+[es]
+Shiva lunar
+
+[en #543b0eea05c73f8c]
+[es]
+Monje guerrero
+
+[en #717fca616d51932f]
+[es]
+Supermonje
+
+[en #9096283301556f76]
+[es]
+Maestro instructor
+
+[en #591e99966bfb08b9]
+[es]
+Bomba fundente
+
+[en #881ddf13e1e19ecc]
+[es]
+Kain oscuro
+
+[en #ca69b96a648f7fcb]
+[es]
+Bandido
+
+[en #f3082be6da7bf19d]
+[es]
+Goblin luna nueva
+
+[en #2d647dad6f5a35bc]
+[es]
+Goblin luna creciente
+
+[en #860f3aee5ff3c878]
+[es]
+Goblin luna llena
+
+[en #1e8fa637d9ab5a46]
+[es]
+Goblin luna menguante
+
+[en #1830d1eeccd83b56]
+[es]
+Muñeco Piro
+
+[en #d8a20c2f5cd1adec]
+[es]
+Muñeco Hielo
+
+[en #620d928aa70ef4ce]
+[es]
+Muñeco Electro
+
+[en #fdb69690fb846f3f]
+[es]
+Gólem adamantino
+
+[en #e96af276b52fd5af]
+[es]
+Chica misteriosa
+
+[en #57f3e67fee443e86]
+[es]
+Mamut refrigerante
+
+[en #023ef4348df09992]
+[es]
+Sanguijuela refrigerante
+
+[en #35c95c2c60ae6d41]
+[es]
+Títere cuarteto
+
+[en #a440054fa95dcee8]
+[es]
+Tortuga de Agart
+
+[en #2911310d3082c4ed]
+[es]
+Goblin jefe
+
+[en #321a0cf15046f8d2]
+[es]
+Goblin secuaz
+
+[en #894f341b817ab652]
+[es]
+Protomecánico
+
+[en #54b44e3d3709d0ad]
+[es]
+Malicia de Zeromus
+
+[en #6f05b7dea7e29f7b]
+[es]
+Mago Ricardo
+
+[en #68077055af128c4c]
+[es]
+Sacerdote Will
+
+[en #4c884e50a1c85e05]
+[es]
+Mini rojo
+
+[en #91a39579f849ce56]
+[es]
+Mini azul
+
+[en #455c0867fb5bbd76]
+[es]
+Mini amarillo
+
+[en #57da7215b358e72e]
+[es]
+Pájaro gil
+
+[en #2e85ed6dba2af66c]
+[es]
+Dragón espada
+
+[en #1c344dcc2d92c725]
+[es]
+Águila de acantilado
+
+[en #1b581ef0b61a879b]
+[es]
+Polilla marina
+
+[en #440a114b9a34de9e]
+[es]
+Pupila celeste
+
+[en #127864984e269c02]
+[es]
+Murciélago salvaje
+
+[en #1c7a8682c7a95e71]
+[es]
+Protocañón láser
+
+[en #1dedbe81aea99fbb]
+[es]
+Sin usar
+
+[en #504aeffd232cbddb]
+[es]
+Octokraken
+
+[en #c49e40241b29bbee]
+[es]
+Octosanguijuela
+
+[en #71394ba7edb21308]
+[es]
+Infantería zombi
+
+[en #097586b464d58133]
+[es]
+Destripahuesos
+
+[en #2ac1067d9d287baf]
+[es]
+Necrodio
+
+[en #c2e423e66ccf7180]
+[es]
+Llama maligna
+
+[en #75c010898ab86d3d]
+[es]
+Caballero sahagin
+
+[en #114fe756c2871cc5]
+[es]
+Sapo ígneo
+
+[en #5cf09c30e0b80e86]
+[es]
+Caimán ígneo
+
+[en #ca0c487f0b9eb1b0]
+[es]
+Coeurl gris
+
+[en #4af6371b08d4f228]
+[es]
+Dragón maldito
+
+[en #469569ae12d0b8f2]
+[es]
+Conde malboro
+
+[en #a1ad1f5caa9835d9]
+[es]
+Dragón de ébano
+
+[en #fe8cbc9152c5b543]
+[es]
+Gusano mazo
+
+[en #ab0410b15b4511ac]
+[es]
+Sílfides
+
+[en #a5899bb0ceb16b5f]
+[es]
+Gólem fundente
+
+[en #61e32bdf143804eb]
+[es]
+Marqués malboro
+
+[en #ca952ed7ba93bfa8]
+[es]
+Célula verde
+
+[en #b19c9290038389c0]
+[es]
+Material
+
+[en #4ac80eb7cbf5399e]
+[es]
+Gusano jorobado
+
+[en #61011fc33773beb8]
+[es]
+Gran mago
+
+[en #c706d1c1fa165b4d]
+[es]
+Amazona
+
+[en #f8a81b1c88dc30ed]
+[es]
+Dragón esquelético
+
+[en #310242825565f001]
+[es]
+Sombra
+
+[en #f98fe3f4bdc5d662]
+[es]
+Espectro
+
+[en #4502d1336648717f]
+[es]
+Malla viviente
+
+[en #71e7bae1e4cbdd92]
+[es]
+Rey sapo
+
+[en #11f2967f5f5f0bf9]
+[es]
+Obturador sólido
+
+[en #77263cb2d4ea408b]
+[es]
+Cocodrilo
+
+[en #ff1860b968032cd6]
+[es]
+Ave del trueno
+
+[en #1487f451eeb4ec50]
+[es]
+Cuerpo completo
+
+[en #e2e1f9144922a5c7]
+[es]
+Pie derecho
+
+[en #3a3485348652dfd4]
+[es]
+Pie izquierdo
+
+[en #b3f922fbbc355ef7]
+[es]
+Creador
+
+[en #a125f80dabe2bac5]
+[es]
+Astarot
+
+[en #9fa4dc18867dd38b]
+[es]
+Belcebú
+
+[en #62f5e7dcb879269a]
+[es]
+Gigante de hierro
+
+[en #af474dac74ffc894]
+[es]
+Dragón bicéfalo
+
+[en #03a9e82338b9ce5e]
+[es]
+Cerbero
+
+[en #edea30fcec2baa91]
+[es]
+Señor dragón
+
+[en #9f6264c27d87aa82]
+[es]
+Tren fantasma
+
+[en #41883b685cc9975b]
+[es]
+Arma Última
+
+[en #436e4a6d27c2125a]
+[es]
+Mirada mortal
+
+[en #11cdc9b7afae1145]
+[es]
+Gólem de agua
+
+[en #deef3c16dbcc05a1]
+[es]
+Gólem explosivo
+
+[en #79c0d3e60698f464]
+[es]
+Diseñador de juegos
+
+[en #2482ffc360c2f4bc]
+[es]
+Fantasma apacible
+
+[en #7213d4d6924488bc]
+[es]
+Vegano loco
+
+[en #f6b903ece06992b9]
+[es]
+Ménade
+
+[en #aaf34974452e3a68]
+[es]
+Duque malboro
+
+[en #3216db689788737f]
+[es]
+Gusano prensil

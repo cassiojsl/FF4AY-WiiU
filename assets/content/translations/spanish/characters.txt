@@ -1,0 +1,55 @@
+# Names of characters. Those that do not change are not here.
+# Each text of the game is after [en], and the Spanish one after [es], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #61591188aa338b4a]
+[es]
+Encapuchado
+
+[en #424dbc1360c76777]
+[es]
+Anciano
+
+[en #37edeeaec5ab0b5e]
+[es]
+Monje
+
+[en #b6a6e12ab0b8992d]
+[es]
+H. de negro
+
+[en #8378a0ed044ec272]
+[es]
+Mago negro
+
+[en #07fe25fa19c67254]
+[es]
+Maga blanca
+
+[en #162c339a6a91ffa1]
+[es]
+Monje A
+
+[en #162c309a6a91fa88]
+[es]
+Monje B
+
+[en #162c319a6a91fc3b]
+[es]
+Monje C
+
+[en #f596f04d6bcca591]
+[es]
+Guardia A
+
+[en #f596ed4d6bcca078]
+[es]
+Guardia B
+
+[en #f596ee4d6bcca22b]
+[es]
+Guardia C
+
+[en #e6be6101638ef6bd]
+[es]
+Reservado

@@ -1,0 +1,5 @@
+pixel.ttf is "Final Fantasy 3/6 Font" by Veylon, 2010, made with FontStruct (https://fontstruct.com),
+under the Creative Commons Attribution 3.0 licence: http://creativecommons.org/licenses/by/3.0/
+
+pixel.bin is made from it by tools/make_font.py: its letters drawn as an image, in the form the game reads, with the
+nearest sign in the place of the few it lacks.

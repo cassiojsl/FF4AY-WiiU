@@ -1,0 +1,72 @@
+# Instructions of the game changed before linking:  address | instruction | replacement
+# `low_memory` is ours (src/os): what the game reads at 0x80000000 on the Wii. 0xF8 there is the bus clock.
+8001BE48 | lis r5, 0x8000 | lis r5, low_memory@ha
+8001BE50 | lwz r5, 0xf8(r5) | lwz r5, low_memory+0xf8@l(r5)
+800316E8 | lis r4, 0x8000 | lis r4, low_memory@ha
+800316F0 | lwz r0, 0xf8(r4) | lwz r0, low_memory+0xf8@l(r4)
+8001DC0C | lis r4, 0x8000 | lis r4, low_memory@ha
+8001DC10 | lwz r0, 0xf8(r4) | lwz r0, low_memory+0xf8@l(r4)
+# Half of an address goes through the stack, where dtk loses it: 0x801C0000 - 0x53C8 = lbl_801BAC38.
+8006FB34 | lis r0, 0x801c | lis r0, lbl_801BAC38@ha
+8006FB54 | subi r4, r4, 0x53c8 | addi r4, r4, lbl_801BAC38@l
+# The formats of paired singles: an application may not set them, and the Wii U starts threads with these same values.
+8001CE08 | mtspr GQR2, r3 | nop
+8001CE14 | mtspr GQR3, r3 | nop
+8001CE20 | mtspr GQR4, r3 | nop
+8001CE2C | mtspr GQR5, r3 | nop
+# The original of a replaced function branches to itself, too far from the replacement for this kind of branch. It never runs.
+800BCF38 | bne OSGetTime | nop
+# The format of the TV, which chooses between two fonts. NTSC on the Wii asks a register: the western one is ours (src/os/font.c).
+800B7E28 | lis r3, 0x8000 | nop
+800B7E2C | lwz r0, 0xcc(r3) | li r0, 0x1
+800B7E40 | lis r3, 0xcc00 | nop
+800B7E44 | lhz r0, 0x206e(r3) | li r0, 0x0
+800B8AF0 | lis r4, 0x8000 | nop
+800B8AF4 | lwz r0, 0xcc(r4) | li r0, 0x1
+800B8B08 | lis r4, 0xcc00 | nop
+800B8B0C | lhz r0, 0x206e(r4) | li r0, 0x0
+800B8CF8 | lis r4, 0x8000 | nop
+800B8CFC | lwz r0, 0xcc(r4) | li r0, 0x1
+800B8D10 | lis r4, 0xcc00 | nop
+800B8D14 | lhz r0, 0x206e(r4) | li r0, 0x0
+800B8E30 | lis r4, 0x8000 | nop
+800B8E34 | lwz r0, 0xcc(r4) | li r0, 0x1
+800B8E48 | lis r4, 0xcc00 | nop
+800B8E4C | lhz r0, 0x206e(r4) | li r0, 0x0
+# The texts pass by src/text.c first.
+800137BC | stwu r1, -0xb0(r1) | b text_draw
+800140B4 | stwu r1, -0x80(r1) | b text_measure
+# Addresses for the sound chip, which on the Wii are the physical ones. Here our mixer reads them (src/sound), and they are the same.
+8019C944 | addis r3, r3, 0x8000 | addis r3, r3, 0x0
+8019CA60 | addis r27, r27, 0x8000 | addis r27, r27, 0x0
+8019CB80 | addis r27, r27, 0x8000 | addis r27, r27, 0x0
+8019CD4C | addis r3, r3, 0x8000 | addis r3, r3, 0x0
+8019CD94 | addis r26, r26, 0x8000 | addis r26, r26, 0x0
+8019D024 | addis r4, r4, 0x8000 | addis r4, r4, 0x0
+8019D0C0 | addis r4, r4, 0x8000 | addis r4, r4, 0x0
+8019D1A0 | addis r3, r3, 0x8000 | addis r3, r3, 0x0
+8019D490 | addis r0, r3, 0x8000 | addis r0, r3, 0x0
+8019D4DC | addis r0, r3, 0x8000 | addis r0, r3, 0x0
+8019D524 | addis r3, r3, 0x8000 | addis r3, r3, 0x0
+8019D584 | addis r3, r28, 0x8000 | addis r3, r28, 0x0
+8019D610 | addis r3, r3, 0x8000 | addis r3, r3, 0x0
+8019D65C | addis r3, r28, 0x8000 | addis r3, r28, 0x0
+8019D6D8 | addis r28, r28, 0x8000 | addis r28, r28, 0x0
+8019E8FC | addis r6, r26, 0x8000 | addis r6, r26, 0x0
+8019E910 | addis r26, r26, 0x8000 | addis r26, r26, 0x0
+8019E960 | addis r3, r3, 0x8000 | addis r3, r3, 0x0
+8019E974 | addis r4, r3, 0x8000 | addis r4, r3, 0x0
+# The bus clock, for how much the sound chip can do in one block
+800D21D8 | lis r4, 0x8000 | lis r4, low_memory@ha
+800D21E0 | lwz r4, 0xf8(r4) | lwz r4, low_memory+0xf8@l(r4)
+# The page of options (src/options.S).
+80033A8C | stwu r1, -0x210(r1) | b title_update
+80041294 | stwu r1, -0x1a0(r1) | b title_draw
+# While the game looks at its saves, before the title, it says it is loading, not that it checks the Wii's memory.
+80032CB4 | bne .L_80032D34 | b .L_80032D34
+# The menu in the place of a line of the game's Settings (src/settings_screen.c).
+8004F7B4 | stwu r1, -0x10(r1) | b settings_screen
+8005AB9C | bl fn_80067F60 | bl settings_screen_name
+8005AE44 | bl fn_80067F60 | bl settings_screen_language
+8005AF28 | bl fn_80067BD0 | bl settings_screen_about
+8005AF74 | bl fn_80067BD0 | bl settings_screen_about

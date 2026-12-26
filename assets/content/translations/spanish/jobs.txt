@@ -1,0 +1,103 @@
+# Jobs.
+# Each text of the game is after [en], and the Spanish one after [es], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #669b18c6d2d9c95b]
+[es]
+Ninguno
+
+[en #c3517c4ac8ebe97c]
+[es]
+Paladín
+
+[en #997fd933ccaf562d]
+[es]
+Dragontino
+
+[en #3c571f9ac9733a85]
+[es]
+Drag. sacro
+
+[en #37edeeaec5ab0b5e]
+[es]
+Monje
+
+[en #bfbe0fa78fcf5d2b]
+[es]
+Ninja
+
+[en #d15e4513bbba4b09]
+[es]
+Kunoichi
+
+[en #b952cd26cd0b3658]
+[es]
+Ingeniero
+
+[en #e79a3e25cc845ae2]
+[es]
+Aprendiz
+
+[en #6af61a4effeb5a4d]
+[es]
+Invocadora
+
+[en #07fe25fa19c67254]
+[es]
+Mago blanco
+
+[en #8378a0ed044ec272]
+[es]
+Mago negro
+
+[en #d901f1b83bb1458d]
+[es]
+Novicia
+
+[en #23a651a8149b8cd0]
+[es]
+Realeza
+
+[en #4c21542e9047f8c8]
+[es]
+Príncipe
+
+[en #a252ed5abedd0425]
+[es]
+Lunario
+
+[en #7dca5efcfd4ff22d]
+[es]
+Secretaria
+
+[en #a4a37b780c96543c]
+[es]
+Alas Rojas
+
+[en #de6036147a0ca517]
+[es]
+Anciano
+
+[en #0372ef73608484ac]
+[es]
+Muñeca
+
+[en #79a2341835c376d4]
+[es]
+???
+
+[en #291032483e978155]
+[es]
+Soldado
+
+[en #1ac82d536762c882]
+[es]
+Cab. oscuro
+
+[en #fea458f4de8a8d76]
+[es]
+Princesa
+
+[en #130e8d32a3b08469]
+[es]
+Sacerdotisa

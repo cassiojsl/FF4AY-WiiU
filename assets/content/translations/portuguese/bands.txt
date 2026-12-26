@@ -1,0 +1,662 @@
+# Bands: name and description.
+# Each text of the game is after [en], and the Portuguese one after [pt], with the same line breaks the game shows.
+# [en 63] is only for text number 63 of the list, when the same English word needs another translation there.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #25fd6f2ae5a1aa69]
+[pt]
+Espada de luz
+
+[en #48a6b1107a203f9e]
+[pt]
+Corta um inimigo com uma espada envolta em poder
+sagrado
+
+[en #31f49b4a97349e5c]
+[pt]
+Fio vibrante
+
+[en #b1335b85e8c410ea]
+[pt]
+Ataca todos os inimigos
+
+[en #897dc55d6b1c9ce6]
+[pt]
+Corte cruzado
+
+[en #f74a622204e5cbb5]
+[pt]
+Corta um inimigo de lado a lado
+
+[en #9de7fcc635b09251]
+[pt]
+Quebra-máquinas
+
+[en #230b43aec7e5b234]
+[pt]
+Causa um grande dano a inimigos do tipo máquina
+
+[en #993e3634f5bf6dda]
+[pt]
+Racha-crânio elétrico
+
+[en #708c6e30317316c1]
+[pt]
+Dá em um inimigo um golpe na cabeça carregado de
+raios
+
+[en #ec39ac5171db70f0]
+[pt]
+Calca e Brina
+
+[en #c0974f586b843758]
+[pt]
+Calca e Brina unem seu poder para lançar uma magia ao
+acaso
+
+[en #2f249fbce5db1263]
+[pt]
+Vai, Calcabrina!
+
+[en #3f5887ca4c9ec83d]
+[pt]
+Ataca todos os inimigos com fogo e raios
+
+[en #139665a11d9bf230]
+[pt]
+Fúria de duas asas
+
+[en #792f9d62d8ad3e1d]
+[pt]
+Golpeia um inimigo pelos dois lados
+
+[en #3ce2c205d0b88686]
+[pt]
+Palma carmesim estelar
+
+[en #3b7e2e560919161c]
+[pt]
+Um golpe potente e calculado contra um inimigo
+
+[en #48feeb9521ff3e80]
+[pt]
+Um pouco de magia negra
+
+[en #6424523c18f77010]
+[pt]
+Prática de magia negra
+
+[en #f62450d270aebaf9]
+[pt]
+Bomba de partículas
+
+[en #60e8f74bd9fe2bd7]
+[pt]
+Causa um grande dano sem elemento a um inimigo
+
+[en #6e207b117786dcd1]
+[pt]
+Anel da lua ardente
+
+[en #d62b4d119ceee102]
+[pt]
+Investida em chamas contra um inimigo
+
+[en #6655e2db3f0a85c3]
+[pt]
+Dança da lua gelada
+
+[en #b4cb9a9294dfd795]
+[pt]
+Congela um inimigo e o estilhaça
+
+[en #6d14de38dc9be5a7]
+[pt]
+Duplo corte do vento
+
+[en #dfbc61a7b63780b8]
+[pt]
+Ataque aéreo contra todos os inimigos
+
+[en #4ae48c6d7b2d9326]
+[pt]
+Lua selvagem
+
+[en #ce4c0ae15ff70273]
+[pt]
+Vaga-lumes fantasmas
+
+[en #38cade93c0c49c7d]
+[pt]
+Cura PV e alguns estados alterados do grupo, conforme
+os PV perdidos pelos participantes
+
+[en #9040a34b3cef88c8]
+[pt]
+Corrida do vendaval
+
+[en #c2b978bce8668944]
+[pt]
+Acelera o tempo para todos os aliados
+
+[en #cb55dea9af675656]
+[pt]
+Roda dos elementos
+
+[en #201045322a008f74]
+[pt]
+Ataca todos os inimigos com fogo, gelo e raios
+
+[en #67e67a0b7405b003]
+[pt]
+Arte final: Ave fênix
+
+[en #270b53442c5e3312]
+[pt]
+Ataca todos os inimigos com fogo
+
+[en #9648c2b4770e0acb]
+[pt]
+Banquete da terra
+
+[en #d6fb53b353603801]
+[pt]
+Cura PV e alguns estados alterados do grupo
+
+[en #6ec9f70873a476ec]
+[pt]
+Magia dupla
+
+[en #11bd9358a074e543]
+[pt]
+Lançam juntos uma magia para lhe dar mais poder
+
+[en #c29c1885e8060339]
+[pt]
+Corte cruzado supremo
+
+[en #cfc72ba4514ebebd]
+[pt]
+Cortam juntos um inimigo de lado a lado
+
+[en #d0dc8120918f417d]
+[pt]
+Caçador X
+
+[en #4b9c5fb07e82489c]
+[pt]
+Golpe crítico contra um inimigo
+
+[en #2d5c4da543f097c4]
+[pt]
+Salto sagrado
+
+[en #0dc54bd684dbaae1]
+[pt]
+Ataca todos os inimigos com a ira divina
+
+[en #6332ed3a1dee1914]
+[pt]
+Cura divina
+
+[en #4b70870fa84e54d7]
+[pt]
+Cura os PV do grupo com a bênção da lua
+
+[en #1d663589f8b61a27]
+[pt]
+Lança-foguetes
+
+[en #643e4201246fd55f]
+[pt]
+Encanta as armas com fogo para atacar o inimigo
+
+[en #1511a982487dd210]
+[pt]
+Dupla magia negra
+
+[en #7e8b16d81a22a1e1]
+[pt]
+Lançam juntos uma poderosa magia negra
+
+[en #7bebe08006689c7c]
+[pt]
+Coração partido
+
+[en #ffed71a8da8108da]
+[pt]
+Atinge todos os inimigos com os sentimentos do casal
+
+[en #01a0b57a44255cda]
+[pt]
+Tornado ígneo
+
+[en #bf44d1fa0d9ebc2a]
+[pt]
+Dá às armas o poder do fogo e atinge todos os inimigos
+
+[en #51728eb71f0a4d04]
+[pt]
+Inferno
+
+[en #dd7677921eaefccc]
+[pt]
+Ataque de fogo arrasador contra todos os inimigos
+
+[en #604625f6f5210212]
+[pt]
+Onda de raios
+
+[en #505072e3cf8efec6]
+[pt]
+Varre todos os inimigos com o poder do raio
+
+[en #91e6198e6874665e]
+[pt]
+Duplo tomahawk
+
+[en #61f4613faea06045]
+[pt]
+Os dois lançam seus machados em um inimigo
+
+[en #448bd5531ba100ee]
+[pt]
+Onda de geada
+
+[en #bbd9921dffc5b751]
+[pt]
+Ataque mágico de gelo contra todos os inimigos
+
+[en #f0a49ced51e1d9e5]
+[pt]
+Mecapipa
+
+[en #98cae6cb0359196b]
+[pt]
+Causa dano a todos os inimigos com uma pipa reforçada
+
+[en #3d1871ee0f12da60]
+[pt]
+Evolução delta
+
+[en #f90cd2d4e1c47990]
+[pt]
+Golpeia um inimigo com o poder unido dos três
+
+[en #1f175750bc5e75dd]
+[pt]
+Magia branca pura
+
+[en #5b3e0fb0b65b8619]
+[pt]
+A energia reunida de três magos causa vários efeitos
+mágicos
+
+[en #99d8cff81ed02a95]
+[pt]
+Fio vibrante plus
+
+[en #9637317fa6ece1ef]
+[pt]
+Dois lutadores cortam todos os inimigos
+
+[en #0652d1ed43aef54f]
+[pt]
+Dupla investida
+
+[en #196822e93b9cc379]
+[pt]
+Golpe de espada e punho contra um inimigo
+
+[en #11111027a2159b52]
+[pt]
+Tempestade elétrica
+
+[en #3b2ca6a88cb52c9d]
+[pt]
+Magia de gelo e raio contra todos os inimigos, com dano
+ao acaso
+
+[en #38dfe0f63a6115db]
+[pt]
+Me chame de rainha
+
+[en #b71ee4e95c38f67b]
+[pt]
+Chicoteia o inimigo e o transforma em porco
+
+[en #eb20cd059c643f9b]
+[pt]
+Espada e punho
+
+[en #12755356c682cce7]
+[pt]
+Une o poder de quatro para golpear um inimigo
+
+[en #6dc9e1c109fec6be]
+[pt]
+Valsa mística
+
+[en #ef3185d61007b71a]
+[pt]
+O canto e a dança de três lutadores têm um efeito ao
+acaso
+
+[en #f1905ac6124d549f]
+[pt]
+Moinho celeste
+
+[en #8fed08a35e7a55b7]
+[pt]
+Ataca um inimigo com espada e lança
+
+[en #b362e0e3b37225d3]
+[pt]
+Dupla pressão
+
+[en #b201032e0666dfbc]
+[pt]
+Deixa todos os inimigos mais lentos
+
+[en #3c56a909b6112370]
+[pt]
+Centelha Última
+
+[en #aba34dc4cd602c90]
+[pt]
+Magia sem elemento que causa dano a todos os inimigos
+
+[en #e1d9b494d24f51f1]
+[pt]
+Tempestade de Gelo+
+
+[en #0b4121b6ae9da024]
+[pt]
+Magia de gelo que causa dano a todos os inimigos
+
+[en #27a0c4b131837f0d]
+[pt]
+Lampejo de aço
+
+[en #15d194298a9328a1]
+[pt]
+Cecil toma o poder de Odin para cortar todos os
+inimigos
+
+[en #532512ca4a83795c]
+[pt]
+Salto ilusório
+
+[en #c2a2b8fd9c894443]
+[pt]
+Invoca clones que confundem e atacam um inimigo
+
+[en #01abe5e9c9566169]
+[pt]
+Explosão sagrada
+
+[en #9c0e2e32379d899b]
+[pt]
+Ataque mágico sagrado contra todos os inimigos
+
+[en #222526626ed43497]
+[pt]
+Raio sagrado
+
+[en #affcf28a26ce9e16]
+[pt]
+Redemoinho de fogo
+
+[en #63f19462749ef9ca]
+[pt]
+Envolve um inimigo em um turbilhão de chamas
+
+[en #dabe2f4d5deb489c]
+[pt]
+Estocada certeira
+
+[en #bf684fb9e4dccc46]
+[pt]
+Mira em um inimigo e o atravessa
+
+[en #0f14c0be2e8e806f]
+[pt]
+Calcabrina final
+
+[en #c02953837a266241]
+[pt]
+Calca e Brina, em sua forma completa, atacam todos os
+inimigos
+
+[en #d4e28625e748a8c1]
+[pt]
+Chicote selvagem
+
+[en #e8bdb5a9e088b435]
+[pt]
+Três lutadores açoitam um inimigo sem parar
+
+[en #34204fa2103b8c13]
+[pt]
+Cruz sagrada
+
+[en #7b54e472b84731a9]
+[pt]
+Golpeia todos os inimigos com uma espada de poder
+sagrado
+
+[en #8de12288e9bb2e5a]
+[pt]
+Forma de efeito
+
+[en #89fbe9ca8d6949d8]
+[pt]
+Lança Cura+++, Proteção, Escudo e Pressa nos
+participantes
+
+[en #f17d7929949be507]
+[pt]
+Palom no céu
+
+[en #254e7766acec2a8a]
+[pt]
+Palom ataca todos os inimigos com raios
+
+[en #8da6ecdddcb7d382]
+[pt]
+Canhão improvisado
+
+[en #71ea6bfb0d222c82]
+[pt]
+Lança Ceodore e Ursula para causar dano a todos os
+inimigos
+
+[en #bbdf87c2bd2dba65]
+[pt]
+Final Fantasy
+
+[en #44d4437ce81ec8b4]
+[pt]
+Ataque e defesa que unem o poder dos cinco lutadores
+
+[en #b5aa611bd2a19d3f]
+[pt]
+Gelo triturador
+
+[en #232ac4ce215b07ef]
+[pt]
+Congela e estilhaça todos os inimigos
+
+[en #c28e560761af858c]
+[pt]
+Golpe Oboro
+
+[en #183b7f8b1c0e9ec7]
+[pt]
+Golpe combinado contra um inimigo
+
+[en #fa44daf661d49e8f]
+[pt]
+Dois lutadores se unem para lançar uma magia poderosa
+
+[en #0c0230002435da99]
+[pt]
+Infinito
+
+[en #04a09a61e4348f13]
+[pt]
+Cinco lutadores se unem para lançar uma magia
+poderosa
+
+[en #18e5c3cf92adb252]
+[pt]
+Tridesastre
+
+[en #9d2ceb658b62435f]
+[pt]
+Lança uma série de poderosas magias negras
+
+[en #0bff0f65c4f348f7]
+[pt]
+Canto da miragem
+
+[en #39209f9d189d2aaf]
+[pt]
+Usa a névoa do dragão para criar ilusões
+
+[en #f4d3a1ee385a4f51]
+[pt]
+Fúria das fadas
+
+[en #8fdeafd50b9e2ba3]
+[pt]
+Dano mágico sagrado a um inimigo
+
+[en #c7104b337fd6b95f]
+[pt]
+Quarteto de reis
+
+[en #7141756f915a043f]
+[pt]
+Quatro reis se unem para atacar juntos
+
+[en #331e77470cf6dd1a]
+[pt]
+Chute explosivo
+
+[en #af7ce5d9aa4e2ee5]
+[pt]
+Dano de fogo a todos os inimigos
+
+[en #be1853e5f45fdfa3]
+[pt]
+Cruzada da trindade
+
+[en #1897f8172621f6a9]
+[pt]
+Três lutadores se unem para atacar um inimigo
+
+[en #5597cdd321c6a7dc]
+[pt]
+Quebra-pedra
+
+[en #64ebeec628633e98]
+[pt]
+Petrifica e estilhaça todos os inimigos
+
+[en #69f76c56bb92c6e4]
+[pt]
+Golpe em espiral
+
+[en #55d0bfbf8a2a023f]
+[pt]
+Dois lutadores atacam um inimigo
+
+[en #95ffde8bfdf267bb]
+[pt]
+Duplo impulso
+
+[en #1df8e4fd3dffd98a]
+[pt]
+Proteção das sílfides
+
+[en #c8ab4cc420e3bf25]
+[pt]
+Yang recebe as bênçãos das sílfides
+
+[en #6e1f558bf5608dd5]
+[pt]
+Dança da espada
+
+[en #03a2d2dad948829c]
+[pt]
+Ataca um inimigo no ritmo da música
+
+[en #1a53b432314bdc2c]
+[pt]
+Dança do punho
+
+[en #b6d684a9356bb871]
+[pt]
+Vento curativo
+
+[en #bc5d486ffd79564b]
+[pt]
+Recupera os PV de todos os aliados
+
+[en #41f636a72ded37dd]
+[pt]
+Lâmina avançada
+
+[en #da9382c9a18c91a3]
+[pt]
+Dá magia à espada e ataca um inimigo
+
+[en #d5fbba7cf28f3307]
+[pt]
+Fogo rápido
+
+[en #086c95eeb7b6c437]
+[pt]
+Ataca um inimigo com uma rajada de bolas de fogo
+
+[en #685cb103b3d86685]
+[pt]
+Turbilhão de pétalas
+
+[en #98b10e5c738dc009]
+[pt]
+Concentra a magia no ponto vital de um inimigo
+
+[en #7f46a377f53830a0]
+[pt]
+Fio vibrante supremo
+
+[en #5d4c77cc9900d2eb]
+[pt]
+Cinco lutadores cortam todos os inimigos
+
+[en #527cd9294e9a9732]
+[pt]
+Tentação
+
+[en #31b98c1ea804c677]
+[pt]
+Surpreende um inimigo com um ataque
+
+[en #1f53b673beb47543]
+[pt]
+Arma em construção
+
+[en #ca1aed1c677c8193]
+[pt]
+Cria um item novo que faz... alguma coisa
+
+[en #88303ee390af5b04]
+[pt]
+Salto duplo
+
+[en #0089ce7e4daf95df]
+[pt]
+Dois lutadores atacam um inimigo do ar ao mesmo
+tempo

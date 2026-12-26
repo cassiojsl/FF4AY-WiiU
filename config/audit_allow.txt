@@ -1,0 +1,45 @@
+# Findings of tools/audit.py that are fine:  kind function [value]  # reason
+# Table of Shift-JIS to Unicode: numbers that look like addresses
+data-address lbl_801BCC98 8001807E
+data-address lbl_801BCC98 800380AF
+data-address lbl_801BCC98 800B8012
+data-address lbl_801BCC98 800C8033
+data-address lbl_801BCC98 80105CB1
+data-address lbl_801BCC98 80178499
+data-address lbl_801BCC98 80188019
+# Exception tables: the name of the type caught, always std::bad_alloc, or flags (80080000, 80180000). Read only if an
+# exception is thrown, which here means that memory ran out.
+data-address @etb_800070F4 80080000
+data-address @etb_8000797C 80080000
+data-address @etb_80007D84 801BB600
+data-address @etb_80007DC0 801BB600
+data-address @etb_80008598 801F0C98
+data-address @etb_800087B4 801F0C98
+data-address @etb_80008818 801F0C98
+data-address @etb_8000885C 801F0C98
+data-address @etb_80009500 80180000
+data-address @etb_80009500 801F22A0
+data-address @etb_80009564 801F22A0
+data-address @etb_80009638 801F2974
+data-address @etb_8000997C 801F2974
+data-address @etb_80009B98 801F3330
+data-address @etb_80009EDC 801F37AD
+data-address @etb_8000B38C 801F5B9E
+data-address @etb_8000B8C8 801F65DB
+data-address @etb_8000B90C 801F6DB4
+data-address @etb_8000B948 801F6DB4
+data-address @etb_8000B984 801F6DB4
+data-address @etb_8000B9C0 801F6DB4
+data-address @etb_8000BA0C 801F6DB4
+data-address @etb_8000BA48 801F6DB4
+data-address @etb_8000BAD0 801F6DB4
+data-address @etb_8000BD00 801F78F8
+data-address @etb_8000BD90 801F7DA0
+data-address @etb_8000BDF4 801F7DA0
+data-address @etb_8000C070 801F8BB5
+data-address @etb_8000C10C 801F8D80
+# Arithmetic on the sign bit
+conversion __cvt_fp2unsigned
+conversion fn_800E30F0
+# A table of bytes used by the C runtime's neighbours in 800E64A4, not addresses
+data-address lbl_801C1608

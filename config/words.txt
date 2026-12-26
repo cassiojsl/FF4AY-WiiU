@@ -1,0 +1,206 @@
+# What the menu Options says, in each language of the game: tools/words.py makes a table of it. The words of the game itself are used where it has them.
+# English | French | Japanese | Spanish | Portuguese
+Options | Options | オプション | Opciones | Opções
+Picture, sound and what this version adds. | Image, son et nouveautés de cette version. | 画面、音、この版で加わったもの。 | Imagen, sonido y lo que añade esta versión. | Imagem, som e as novidades desta versão.
+Back | Retour | もどる | Volver | Voltar
+Done | Terminé | おわる | Listo | Pronto
+Picture | Image | 画面 | Imagen | Imagem
+Shape, filter and letters. | Format, filtre et lettres. | 画面の形、フィルター、文字。 | Formato, filtro y letras. | Formato, filtro e letras.
+Sound | Son | 音 | Sonido | Som
+The volume. | Le volume. | 音量。 | El volumen. | O volume.
+Controls | Commandes | ボタン | Controles | Controles
+Which button does what. | Le rôle de chaque bouton. | ボタンの役割を変える。 | Qué hace cada botón. | O que cada botão faz.
+Gameplay | Jeu | ゲーム | Juego | Jogo
+Walking, random battles, the Quicksave and more. | Marche, combats aléatoires, sauvegarde rapide, etc. | 移動、敵の出現、ちゅうだんなど。 | Paso, batallas al azar, guardado rápido y más. | Passo, batalhas aleatórias, salvamento rápido e mais.
+Battle | Combat | バトル | Batalla | Batalha
+Changes to the battles. All are off in the original. | Changements aux combats. L'original n'en a aucun. | バトルの変更。元のゲームではすべてオフ。 | Cambios en las batallas. El original no tiene ninguno. | Mudanças nas batalhas. O original não tem nenhuma.
+Party and places | Équipe et lieux | パーティと場所 | Grupo y lugares | Grupo e lugares
+The party setup, dungeons and music. | Formation de l'équipe, donjons et musique. | パーティ編成、ダンジョン、音楽。 | Elección del grupo, mazmorras y música. | Escolha do grupo, masmorras e música.
+Extras | Extras | おまけ | Extras | Extras
+The bestiary, the Bands and the music. | Le bestiaire, les Coop. et la musique. | モンスター図鑑、バンド、音楽。 | El bestiario, los combos y la música. | O bestiário, os combos e as músicas.
+Language | Langue | 言語 | Idioma | Idioma
+Of the game and of this menu. | Du jeu et de ce menu. | ゲームとこのメニューの言語。 | Del juego y de este menú. | Do jogo e deste menu.
+Adjust Screen | Taille de l'écran | 画面サイズの調整 | Ajustar pantalla | Ajustar tela
+The size and place of the picture, for a TV that cuts it. | Taille et position de l'image, si la télé la coupe. | テレビで画面の端が切れるときに。 | Tamaño y posición de la imagen, si la tele la corta. | Tamanho e posição da imagem, se a TV a corta.
+Reset | Réinitialiser | 元にもどす | Restablecer | Restaurar
+Every button as in the original. | Tous les boutons comme dans l'original. | すべてのボタンを元のゲームと同じに。 | Todos los botones como en el original. | Todos os botões como no original.
+Bestiary | Bestiaire | モンスター図鑑 | Bestiario | Bestiário
+The enemies you have beaten. | Les ennemis que vous avez vaincus. | 倒した敵の一覧。 | Los enemigos que has vencido. | Os inimigos que você venceu.
+Bands | Coop. | バンド | Combos | Combos
+Those your characters have learned. | Celles que vos personnages connaissent. | おぼえたバンドの一覧。 | Los que han aprendido tus personajes. | Os que seus personagens aprenderam.
+Music | Musique | 音楽 | Música | Músicas
+Listen to the music of the game. | Écouter la musique du jeu. | ゲームの音楽を聞く。 | Escucha la música del juego. | Ouça as músicas do jogo.
+Chosen | Choisi | 選択中 | Elegido | Escolhido
+Press A to choose it. | Appuyez sur A pour la choisir. | Ａボタンで選ぶ。 | Pulsa A para elegirlo. | Aperte A para escolher.
+The game is in it. | Le jeu est dans cette langue. | いまの言語。 | El juego está en este idioma. | O jogo está neste idioma.
+Its files are not all there. | Il manque des fichiers. | ファイルが足りません。 | Faltan archivos. | Faltam arquivos.
+Press the button for it. | Appuyez sur le bouton voulu. | 使うボタンを押す。 | Pulsa el botón que quieras. | Aperte o botão que quiser.
+The button that does what %s did in the original. | Le bouton qui fait ce que faisait %s dans l'original. | 元のゲームの%sの役割をするボタン。 | El botón que hace lo que hacía %s en el original. | O botão que faz o que %s fazia no original.
+Plus | Plus | ＋ | Más | Mais
+Minus | Moins | － | Menos | Menos
+
+# The choices (src/mods/choices.c).
+Off | Non | オフ | No | Não
+On | Oui | オン | Sí | Sim
+None | Aucun | なし | Ninguna | Nenhuma
+Normal | Normal | ふつう | Normal | Normal
+High | Élevé | 多い | Alta | Alta
+Sharp | Net | くっきり | Nítido | Nítido
+Bilinear | Bilinéaire | バイリニア | Bilineal | Bilinear
+Soft | Doux | ソフト | Suave | Suave
+Scanlines | Lignes | 走査線 | Líneas | Linhas
+CRT | CRT | ブラウン管 | CRT | CRT
+Widescreen | Écran large | ワイド画面 | Pantalla ancha | Tela larga
+Fill the screen, or show the original 4:3. | Remplir l'écran, ou garder le 4:3 d'origine. | 画面いっぱいに、または元の４：３で。 | Llena la pantalla o muestra el 4:3 original. | Preenche a tela ou mostra o 4:3 original.
+Filter | Filtre | フィルター | Filtro | Filtro
+How the picture is enlarged. | Comment l'image est agrandie. | 画面の拡大のしかた。 | Cómo se agranda la imagen. | Como a imagem é ampliada.
+Saturation | Saturation | 色のこさ | Saturación | Saturação
+How strong the colors are. 100 is the original. | Intensité des couleurs. 100 pour l'original. | 色の強さ。１００が元の色。 | Intensidad de los colores. 100 es el original. | Força das cores. 100 é o original.
+Font | Police | 文字 | Letra | Fonte
+The letters of all that is written. | Les lettres de tous les textes. | すべての文字の形。 | Las letras de todos los textos. | As letras de todos os textos.
+Smooth | Lisse | なめらか | Lisa | Lisa
+Pixel | Pixel | ドット | Píxel | Pixel
+Classic | Classique | クラシック | Clásica | Clássica
+Battle bar | Barre de combat | バトルの下の画面 | Barra de batalla | Barra da batalha
+To the edges of the screen, or with the margin of the original. | Jusqu'aux bords de l'écran, ou avec la marge d'origine. | 画面の端まで、または元のゲームの余白で。 | Hasta los bordes de la pantalla, o con el margen original. | Até as bordas da tela, ou com a margem do original.
+Only in widescreen. | Seulement en écran large. | ワイド画面のときだけ。 | Solo en pantalla ancha. | Só em tela larga.
+Original | D'origine | 元のまま | Original | Original
+Extended | Étendue | 端まで | Extendida | Estendida
+Volume | Volume | 音量 | Volumen | Volume
+How loud the music and the effects are. | Volume de la musique et des effets. | 音楽と効果音の大きさ。 | Volumen de la música y los efectos. | Volume da música e dos efeitos.
+Faster walking | Marche rapide | 早く歩く | Paso rápido | Passo rápido
+Always run in towns and caves. Hold B to walk. Pressing the left stick changes it too. | Toujours courir en ville et sous terre. B : marcher. Aussi : appuyer sur le stick L. | 町やダンジョンでいつも走る。Ｂで歩く。Ｌスティック押しこみでも変わる。 | Corre siempre en pueblos y cuevas. B: caminar. También: pulsa el stick L. | Sempre corre em cidades e cavernas. Segure B para andar. Também: aperte o analógico L.
+Random battles | Combats aléatoires | 敵の出現 | Batallas al azar | Batalhas aleatórias
+How often enemies appear. Those of the story always do. Pressing the right stick turns them off and on. | Leur fréquence. Ceux de l'histoire restent. Aussi : appuyer sur le stick R. | 敵の出やすさ。物語の敵はいつも出る。Ｒスティック押しこみでも変わる。 | Su frecuencia. Las de la historia no cambian. También: pulsa el stick R. | A frequência. As da história não mudam. Também: aperte o analógico R.
+Keep the Quicksave | Garder la sauv. rapide | ちゅうだんを残す | Conservar guardado ráp. | Manter salvamento ráp.
+It stays after you load it. | Elle reste après le chargement. | ロードしても消えない。 | Sigue ahí después de cargarlo. | Ele continua lá depois de carregado.
+Hidden Bands | Coop. cachées | かくしバンド | Combos ocultos | Combos ocultos
+Two Bands no one could learn can be learned in battle. | Deux Coop. impossibles à apprendre le deviennent. | おぼえられなかった２つをバトルでおぼえる。 | Dos combos que nadie podía aprender, ahora sí. | Dois combos que ninguém podia aprender, agora podem.
+Skip the logos | Passer les logos | ロゴを飛ばす | Saltar los logos | Pular os logos
+Start straight at the title. | Commencer directement à l'écran-titre. | すぐにタイトルから始める。 | Empieza directamente en el título. | Começa direto no título.
+Balanced turns | Tours équilibrés | ターンの調整 | Turnos equilibrados | Turnos equilibrados
+Slow characters wait less for a turn, and fast ones more. | Les lents attendent moins, les rapides plus. | おそい者は早く、速い者はおそく順番が来る。 | Los lentos esperan menos y los rápidos, más. | Os lentos esperam menos, e os rápidos, mais.
+Time stops | Temps arrêté | 時間停止 | El tiempo se detiene | O tempo para
+The gauges wait while you choose a command. | Les jauges attendent pendant votre choix. | コマンドを選ぶ間、ゲージが止まる。 | Las barras esperan mientras eliges un comando. | As barras esperam enquanto você escolhe um comando.
+Full EXP | EXP entière | 経験値まるごと | EXP completa | EXP completa
+Everyone standing gets all the EXP, not a share. | Chacun debout reçoit toute l'EXP, sans partage. | 立っている全員が経験値を分けずにもらう。 | Todos los que sigan en pie reciben toda la EXP. | Todos os que estiverem de pé recebem a EXP toda.
+Piercing Sight | Vision perçante | みやぶる | Vista aguda | Olhar penetrante
+It works on bosses. | Marche sur les boss. | ボスにもきく。 | Funciona con los jefes. | Funciona nos chefes.
+Analyze | Examiner | しらべる | Analizar | Analisar
+It works on bosses, and shows their HP. | Marche sur les boss, et montre leurs PV. | ボスにもきき、ＨＰがわかる。 | Funciona con los jefes y muestra sus PV. | Funciona nos chefes e mostra os PV deles.
+Bluff | Bluffer | はったり | Farol | Blefe
+It works on bosses, and gives more Intellect. | Marche sur les boss, et donne plus de Magie. | ボスにもきき、知性がより上がる。 | Funciona con los jefes y da más Intelecto. | Funciona nos chefes e dá mais Intelecto.
+Payback Wave | Vague vengeresse | ペイバックウェーブ | Onda vengativa | Onda de revanche
+Pressure | Pression | いあつ | Presión | Pressão
+It can be used on all the enemies. | Peut viser tous les ennemis. | 敵全体に使える。 | Se puede usar con todos los enemigos. | Pode ser usado em todos os inimigos.
+Illusions | Illusions | げんわく | Ilusiones | Ilusões
+Optimize takes off | Optimiser retire tout | さいきょうではずす | Optimizar quita todo | Otimizar tira tudo
+Optimize takes everything off, and puts nothing on. | Optimiser retire tout, et n'équipe rien. | さいきょうですべてはずし、何もつけない。 | Optimizar quita todo y no equipa nada. | Otimizar tira tudo e não equipa nada.
+Auto battle | Combat auto | オートバトル | Batalla automática | Batalha automática
+Minus in a battle: everyone attacks by themselves, faster. | Moins en combat : tous attaquent seuls, plus vite. | バトル中に－：全員が自動で早く攻撃する。 | Menos en batalla: todos atacan solos y más rápido. | Menos na batalha: todos atacam sozinhos e mais rápido.
+Party with Minus | Équipe avec Moins | －でパーティ編成 | Grupo con Menos | Grupo com Menos
+Minus in towns and caves opens the party setup. | Moins en ville et sous terre ouvre l'équipe. | 町やダンジョンで－を押すとパーティ編成。 | Menos en pueblos y cuevas abre el grupo. | Menos em cidades e cavernas abre a escolha do grupo.
+Status in the setup | État dans l'équipe | 編成でステータス | Estado en el grupo | Status no grupo
+Minus in the party setup shows the status. | Moins, dans l'équipe, montre l'état. | パーティ編成で－を押すとステータス。 | Menos, al elegir el grupo, muestra el estado. | Menos, na escolha do grupo, mostra o status.
+Party on the Falcon | Équipe sur le Faucon | ファルコンで編成 | Grupo en el Falcon | Grupo no Falcon
+Its crew opens the party setup, in The Crystals. | Son équipage ouvre l'équipe, dans Les cristaux. | 真月編で、乗組員がパーティ編成を開く。 | Su tripulación abre el grupo, en Los cristales. | A tripulação abre a escolha do grupo, em Os cristais.
+Challenge party | Équipe des épreuves | チャレンジの編成 | Grupo del desafío | Grupo do desafio
+Choose the party before a Challenge Dungeon. | Choisir l'équipe avant un donjon des épreuves. | チャレンジダンジョンの前に仲間を選ぶ。 | Elige el grupo antes de una mazmorra de desafío. | Escolha o grupo antes de uma masmorra de desafio.
+Ceodore's dungeon | Donjon de Ceodore | セオドアのダンジョン | Mazmorra de Ceodore | Masmorra do Ceodore
+His Challenge Dungeon, by a door in the Mist Cave. | Ses épreuves, par une porte de la grotte de Mist. | ミストの洞窟の扉から入るダンジョン。 | Su desafío, por una puerta de la Cueva de la Niebla. | O desafio dele, por uma porta na Caverna da Névoa.
+New dungeon | Nouveau donjon | 新ダンジョン | Mazmorra nueva | Masmorra nova
+In The Depths, B29. Choose it before you open the tale. | Au 29e sous-sol. À choisir avant d'ouvrir l'histoire. | 深層のＢ２９Ｆ。話を始める前に選ぶ。 | En el sótano 29. Elígelo antes de abrir la historia. | No subsolo 29. Escolha antes de abrir a história.
+Music everywhere | Musique partout | どこでも音楽 | Música en todas partes | Música em todo lugar
+Places that are silent at times have music. | Des lieux parfois silencieux ont de la musique. | 静かになる場所でも音楽が流れる。 | Los lugares a veces silenciosos tienen música. | Lugares às vezes silenciosos passam a ter música.
+Minimap | Mini-carte | ミニマップ | Minimapa | Minimapa
+In towns and caves, with how many chests are open. | Dans les villes et les grottes, avec le nombre de coffres ouverts. | 町や洞窟で表示。開けた宝箱の数もわかる。 | En pueblos y cuevas, con cuántos cofres están abiertos. | Em cidades e cavernas, com quantos baús já foram abertos.
+Music goes on | Musique continue | 音楽の続き | La música sigue | Música continua
+After a battle, from where it was. | Après un combat, là où elle en était. | 戦闘のあと、続きから流れる。 | Tras un combate, desde donde estaba. | Depois de uma batalha, de onde tinha parado.
+Cover after a Band | Couvrir après Band | バンド後もかばう | Cubrir tras un Band | Proteger após Band
+Those who cover an ally still do after a Band. | Ceux qui couvrent un allié continuent après un Band. | かばっている仲間は、バンドのあともかばい続ける。 | Quien cubre a un aliado lo sigue haciendo tras un Band. | Quem protege um aliado continua a protegê-lo após um Band.
+Back to the planet | Retour à la planète | 青き星へ戻る | Volver al planeta | Volta ao planeta
+The Crystal of the Lunar Whale leads there. Choose it before you open The Crystals. | Le Cristal de la Baleine lunaire y mène. À choisir avant d'ouvrir le dernier chapitre. | 魔導船のクリスタルから行ける。月の帰還を開く前に選ぶ。 | El Cristal de la Ballena Lunar lleva allí. Elígelo antes de abrir The Crystals. | O Cristal da Baleia Lunar leva até lá. Escolha antes de abrir The Crystals.
+Erase this saved game? | Effacer cette partie ? | このデータを消しますか？ | ¿Borrar esta partida? | Apagar este jogo salvo?
+Yes | Oui | はい | Sí | Sim
+No | Non | いいえ | No | Não
+Minus: erase | Moins : effacer | −：消す | Menos: borrar | Menos: apagar
+New descriptions | Nouvelles descriptions | 新しい説明 | Descripciones nuevas | Descrições novas
+What Bands and spells really do. Only in English. | Le vrai effet des Coop. et des sorts. En anglais. | バンドや魔法の本当の効果。英語のみ。 | Lo que de verdad hacen combos y magias. En inglés. | O que combos e magias fazem de verdade. Em inglês.
+
+# The bestiary, the Bands and the music (src/mods/catalog.c).
+%d of %d | %d sur %d | %d／%d | %d de %d | %d de %d
+HP %d | PV %d | ＨＰ %d | PV %d | PV %d
+MP %d | PM %d | ＭＰ %d | PM %d | PM %d
+Playing | En cours | 再生中 | Sonando | Tocando
+The game has not read them. | Le jeu ne les a pas lus. | まだ読みこまれていません。 | El juego no los ha leído. | O jogo ainda não os leu.
+The enemies you have beaten in each tale. | Les ennemis vaincus dans chaque histoire. | それぞれの話で倒した敵。 | Los enemigos vencidos en cada historia. | Os inimigos vencidos em cada história.
+A: See it. Left and right: a page. | A : voir. Gauche et droite : une page. | Ａ：見る　左右：ページ | A: ver. Izquierda y derecha: una página. | A: ver. Esquerda e direita: uma página.
+You have not beaten it in this tale. | Pas encore vaincu dans cette histoire. | この話ではまだ倒していない。 | Aún no lo has vencido en esta historia. | Você ainda não o venceu nesta história.
+No one has learned it yet. | Personne ne la connaît encore. | まだだれもおぼえていない。 | Nadie lo ha aprendido todavía. | Ninguém o aprendeu ainda.
+A: Stop it. Left and right: a page. | A : arrêter. Gauche et droite : une page. | Ａ：止める　左右：ページ | A: parar. Izquierda y derecha: una página. | A: parar. Esquerda e direita: uma página.
+A: Play it. Left and right: a page. | A : écouter. Gauche et droite : une page. | Ａ：聞く　左右：ページ | A: escuchar. Izquierda y derecha: una página. | A: ouvir. Esquerda e direita: uma página.
+Fire | Feu | 炎 | Fuego | Fogo
+Ice | Glace | 冷気 | Hielo | Gelo
+Lightning | Foudre | 雷 | Rayo | Raio
+Dark | Ténèbres | 暗黒 | Oscuridad | Trevas
+Holy | Sacré | 聖 | Sagrado | Sagrado
+Projectiles | Projectiles | 飛び道具 | Proyectiles | Projéteis
+Dragon | Dragon | 竜 | Dragón | Dragão
+Machine | Machine | 機械 | Máquina | Máquina
+Demon | Démon | 悪魔 | Demonio | Demônio
+Ghost | Fantôme | 霊 | Fantasma | Fantasma
+Giant | Géant | 巨人 | Gigante | Gigante
+Slime | Gelée | スライム | Limo | Gosma
+Mage | Mage | 魔道士 | Mago | Mago
+Undead | Mort-vivant | アンデッド | No muerto | Morto-vivo
+Boss | Boss | ボス | Jefe | Chefe
+Level | Niveau | レベル | Nivel | Nível
+HP | PV | ＨＰ | PV | PV
+EXP | EXP | 経験値 | EXP | EXP
+Gil | Gil | ギル | Gil | Gil
+Attack | Attaque | 攻撃 | Ataque | Ataque
+Defense | Défense | 防御 | Defensa | Defesa
+Magic | Magie | 魔力 | Magia | Magia
+Magic Def. | Déf. mag. | 魔法防御 | Def. mág. | Def. mág.
+Speed | Rapidité | 速さ | Velocidad | Velocidade
+Race | Race | 種族 | Raza | Raça
+Weak to | Faible à | 弱点 | Débil a | Fraco a
+Very weak to | Très faible à | 大弱点 | Muy débil a | Muito fraco a
+Resists | Résiste à | 耐性 | Resiste | Resiste a
+Absorbs | Absorbe | 吸収 | Absorbe | Absorve
+Immune to | Insensible à | 無効 | Inmune a | Imune a
+Steal | Vol | ぬすむ | Robar | Roubar
+Drops | Laisse | 落とす | Suelta | Deixa
+Drops (%d %%) | Laisse (%d %%) | 落とす（%d%%） | Suelta (%d %%) | Deixa (%d %%)
+Rarer | Plus rare | まれに | Más raro | Mais raro
+Beaten: %d. Left and right: others. | Vaincus : %d. Gauche et droite : les autres. | 倒した数：%d　左右：ほかの敵 | Vencidos: %d. Izquierda y derecha: otros. | Vencidos: %d. Esquerda e direita: outros.
+Ultimate | Ultime | 究極 | Supremo | Supremo
+From the story | De l'histoire | 物語 | De la historia | Da história
+MP | PM | MP | PM | PM
+%d each | %d chacun | 各%d | %d cada uno | %d cada
+Charge | Attente | ため | Carga | Carga
+Target | Cible | 対象 | Objetivo | Alvo
+All allies | Tous les alliés | 味方全体 | Todos los aliados | Todos os aliados
+One enemy | Un ennemi | 敵ひとり | Un enemigo | Um inimigo
+All enemies | Tous les ennemis | 敵全体 | Los enemigos | Todos os inimigos
+Automatic | Automatique | 自動 | Automático | Automático
+Ceodore's Tale | L'histoire de Ceodore | セオドア編 | Historia de Ceodore | História do Ceodore
+Rydia's Tale | L'histoire de Rydia | リディア編 | Historia de Rydia | História da Rydia
+Yang's Tale | L'histoire de Yang | ヤン編 | Historia de Yang | História do Yang
+Palom's Tale | L'histoire de Palom | パロム編 | Historia de Palom | História do Palom
+Edge's Tale | L'histoire d'Edge | エッジ編 | Historia de Edge | História do Edge
+Porom's Tale | L'histoire de Porom | ポロム編 | Historia de Porom | História da Porom
+Edward's Tale | L'histoire d'Edward | ギルバート編 | Historia de Edward | História do Edward
+Kain's Tale | L'histoire de Kain | カイン編 | Historia de Kain | História do Kain
+The Lunarians' Tale | L'histoire des Sélénites | 月の民編 | Historia de los lunarios | História dos lunarianos
+The Crystals, Part 1 | Les cristaux, partie 1 | 真月編　その１ | Los cristales, parte 1 | Os cristais, parte 1
+The Crystals, Part 2 | Les cristaux, partie 2 | 真月編　その２ | Los cristales, parte 2 | Os cristais, parte 2
+The Crystals, Part 3 | Les cristaux, partie 3 | 真月編　その３ | Los cristales, parte 3 | Os cristais, parte 3
+The Crystals, Part 4 | Les cristaux, partie 4 | 真月編　その４ | Los cristales, parte 4 | Os cristais, parte 4
+
+# The page Language. Each language is named in itself, but where the letters are not there.
+English | English | 英語 | English | English
+French | Français | フランス語 | Français | Français
+Japanese | Japonais | 日本語 | Japonés | Japonês
+Spanish | Español | スペイン語 | Español | Español
+Portuguese | Português | ポルトガル語 | Português | Português

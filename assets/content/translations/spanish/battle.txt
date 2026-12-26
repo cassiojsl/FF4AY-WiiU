@@ -1,0 +1,363 @@
+# Short messages of the battles.
+# Each text of the game is after [en], and the Spanish one after [es], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #706d8041da75a171]
+[es]
+Veneno
+
+[en #18fb910d1c6ccc34]
+[es]
+Ceguera
+
+[en #68395a4c26a9e8ac]
+[es]
+Silencio
+
+[en #8db88f19f4190bcf]
+[es]
+Cerdo
+
+[en #04dc22aea8ff66da]
+[es]
+Mini
+
+[en #5a5dfdfb3a023201]
+[es]
+Sapo
+
+[en #a48481af282858ae]
+[es]
+Piedra
+
+[en #092a5907b5bdc15f]
+[es]
+KO
+
+[en #86108f99ce902a60]
+[es]
+Petrificación
+
+[en #5c693a8ba90502ed]
+[es]
+Furia
+
+[en #c63de4dbd417fc7e]
+[es]
+Confusión
+
+[en #503cbccd6a5cdea8]
+[es]
+Sueño
+
+[en #63c08d2e30fa1dfd]
+[es]
+Parálisis
+
+[en #b64f4a0accc8a8c5]
+[es]
+Levitar
+
+[en #c34b493c355f12d5]
+[es]
+Maldición
+
+[en #037cf073608cdae4]
+[es]
+Condena
+
+[en #d9ad53251f2330a5]
+[es]
+Paro
+
+[en #1bf052fd3f8100e0]
+[es]
+Barrera
+
+[en #11cd6f152881edaa]
+[es]
+Espejo
+
+[en #fa80de664a4fec6b]
+[es]
+¡Envenenado!
+
+[en #1159615390e391cc]
+[es]
+¡Cegado!
+
+[en #adf11aceac2fd81b]
+[es]
+¡Silenciado!
+
+[en #0d9d6118857322d9]
+[es]
+¡Convertido en cerdo!
+
+[en #156c290a3053dccf]
+[es]
+¡Encogido!
+
+[en #a332bd787418ad09]
+[es]
+¡Convertido en sapo!
+
+[en #21e7c71b4dd4c03a]
+[es]
+¡Petrificado!
+
+[en #3b5ef4b81df373bf]
+[es]
+¡KO!
+
+[en #bd9a19f365404c1b]
+[es]
+¡Petrificándose!
+
+[en #acbc94cff26f64f0]
+[es]
+¡Enfurecido!
+
+[en #ee5079763496397d]
+[es]
+¡Confundido!
+
+[en #edfcac664b876c13]
+[es]
+¡Dormido!
+
+[en #d1f8c8c7db7f306e]
+[es]
+¡Paralizado!
+
+[en #b4fd2db5ff2f2606]
+[es]
+¡Maldito!
+
+[en #c6c6163a3fa8355c]
+[es]
+¡Victoria!
+
+[en #05b81021a981f110]
+[es]
+El grupo ha caído.
+
+[en #69d6bfb6bf9372e5]
+[es]
+¡Has escapado!
+
+[en #b5a62b52e69cecdc]
+[es]
+¡No puedes escapar!
+
+[en #6a2665e5136f9a80]
+[es]
+gil perdidos.
+
+[en #6c3a45da74cafb49]
+[es]
+gil obtenidos.
+
+[en #f016ba973149b12f]
+[es]
+EXP obtenidos.
+
+[en #0badb13f3bc68509]
+[es]
+sube de nivel.
+
+[en #b1c05eee77455547]
+[es]
+aprendido.
+
+[en #64c8965e9a7c609d]
+[es]
+Has encontrado un tesoro.
+
+[en #3c55645de29ccf86]
+[es]
+Buscar combos
+
+[en #da913a33267b7fc6]
+[es]
+¡El combo ha fallado!
+
+[en #43fcb474a351712b]
+[es]
+¡Atacas primero!
+
+[en #6c2ffe51c07949e1]
+[es]
+¡Emboscada!
+
+[en #d529885a3454af69]
+[es]
+¡Ataque trasero!
+
+[en #b47c8b88eaae7377]
+[es]
+No tiene efecto.
+
+[en #597317e4da717962]
+[es]
+¡Faltan PM!
+
+[en #1b61db587d3e3f26]
+[es]
+Huir
+
+[en #b3848440dbfb823f]
+[es]
+Volver
+
+[en #3b78b7c01589b0da]
+[es]
+¡Energía concentrada, doble ataque!
+
+[en #3bfd5b47fa4fb822]
+[es]
+¡La defensa aumenta!
+
+[en #630ac049a0b8aaaa]
+[es]
+¡El veneno causa daño!
+
+[en #3b36edb14c5e0991]
+[es]
+Se ha agotado toda su energía.
+
+[en #acb4e7c26115e48f]
+[es]
+Recupera PV/PM poco a poco
+
+[en #b1ee271fc59cc065]
+[es]
+robado.
+
+[en #0e445331d81bceaf]
+[es]
+¡Robo fallido!
+
+[en #00aa638c6c3417d9]
+[es]
+¡Te han descubierto!
+
+[en #f58a170b1c44fdfc]
+[es]
+¡El monstruo retrocede!
+
+[en #7e69ba42bc0972f0]
+[es]
+aumenta su poder mágico.
+
+[en #328fc83d5e4cf672]
+[es]
+No puede hablar.
+
+[en #bb0f0adce1e67f18]
+[es]
+Canción del sapo
+
+[en #365a6df9fa999cb3]
+[es]
+Armonía curativa
+
+[en #41d82460bb3b4578]
+[es]
+Balada del guardián
+
+[en #56911c72401784e3]
+[es]
+Marcha veloz
+
+[en #0a6d662b0d6de730]
+[es]
+Canción de cuna
+
+[en #38c0369db82a2891]
+[es]
+Aire seductor
+
+[en #64061579f364e2e1]
+[es]
+Verso silencioso
+
+[en #7d9e6d9bb4f2a4c4]
+[es]
+Faltan medicinas.
+
+[en #e9d4c7e226ac7888]
+[es]
+La plegaria no fue escuchada.
+
+[en #d8356b9dc450cf95]
+[es]
+La magia doble ha fallado.
+
+[en #3567a006f76bfa79]
+[es]
+¡Cargando!
+
+[en #d484a1669dcb0720]
+[es]
+¡Punto débil alcanzado!
+
+[en #60864b86b2037ce2]
+[es]
+¡No quedan gil!
+
+[en #31a58ce8b0f01bc4]
+[es]
+Al monstruo no le interesa.
+
+[en #811c03f67dfb9c96]
+[es]
+Mano derecha
+
+[en #ce0aee4d5451d741]
+[es]
+Mano izquierda
+
+[en #553e6ac098c19869]
+[es]
+Sin debilidades
+
+[en #cda395d85194aa24]
+[es]
+Débil al fuego.
+
+[en #b2fb89f0f6954ef2]
+[es]
+Débil al hielo.
+
+[en #03d3eb12a7934a2e]
+[es]
+Débil al rayo.
+
+[en #de80ae84658d2f04]
+[es]
+Débil a la oscuridad.
+
+[en #fad55e9944521024]
+[es]
+Débil a la luz.
+
+[en #603e49d8757ae7f1]
+[es]
+Débil a armas arrojadizas.
+
+[en #1da5cff3d29028d6]
+[es]
+Baile: %s
+
+[en #2629a57785dec72a]
+[es]
+Himno de la vida
+
+[en #85c58adb0f4b5566]
+[es]
+¡Debilidad añadida!
+
+[en #233d733ea8ad90f2]
+[es]
+¡Elemento débil alcanzado!

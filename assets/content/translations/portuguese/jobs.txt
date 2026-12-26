@@ -1,0 +1,103 @@
+# Jobs.
+# Each text of the game is after [en], and the Portuguese one after [pt], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #669b18c6d2d9c95b]
+[pt]
+Nenhum
+
+[en #c3517c4ac8ebe97c]
+[pt]
+Paladino
+
+[en #997fd933ccaf562d]
+[pt]
+Dragontino
+
+[en #3c571f9ac9733a85]
+[pt]
+Drag. sagrado
+
+[en #37edeeaec5ab0b5e]
+[pt]
+Monge
+
+[en #bfbe0fa78fcf5d2b]
+[pt]
+Ninja
+
+[en #d15e4513bbba4b09]
+[pt]
+Kunoichi
+
+[en #b952cd26cd0b3658]
+[pt]
+Engenheiro
+
+[en #e79a3e25cc845ae2]
+[pt]
+Aprendiz
+
+[en #6af61a4effeb5a4d]
+[pt]
+Invocadora
+
+[en #07fe25fa19c67254]
+[pt]
+Mago branco
+
+[en #8378a0ed044ec272]
+[pt]
+Mago negro
+
+[en #d901f1b83bb1458d]
+[pt]
+Noviça
+
+[en #23a651a8149b8cd0]
+[pt]
+Realeza
+
+[en #4c21542e9047f8c8]
+[pt]
+Príncipe
+
+[en #a252ed5abedd0425]
+[pt]
+Lunariano
+
+[en #7dca5efcfd4ff22d]
+[pt]
+Secretária
+
+[en #a4a37b780c96543c]
+[pt]
+Asas Vermelhas
+
+[en #de6036147a0ca517]
+[pt]
+Ancião
+
+[en #0372ef73608484ac]
+[pt]
+Boneca
+
+[en #79a2341835c376d4]
+[pt]
+???
+
+[en #291032483e978155]
+[pt]
+Soldado
+
+[en #1ac82d536762c882]
+[pt]
+Cav. das trevas
+
+[en #fea458f4de8a8d76]
+[pt]
+Princesa
+
+[en #130e8d32a3b08469]
+[pt]
+Sacerdotisa

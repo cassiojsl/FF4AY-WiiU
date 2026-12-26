@@ -1,0 +1,2931 @@
+# Names of places: in two lines, and in one.
+# Each text of the game is after [en], and the Spanish one after [es], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #49cba0119f9dd8f3]
+[es]
+Subt. de Agart
+Sótano 1
+
+[en #3b5794ab8b4f4f15]
+[es]
+Subt. de Agart - Sótano 1
+
+[en #49cba1119f9ddaa6]
+[es]
+Subt. de Agart
+Sótano 2
+
+[en #3b5791ab8b4f49fc]
+[es]
+Subt. de Agart - Sótano 2
+
+[en #abca5ae968372110]
+[es]
+Mina de Agart
+Sótano 1
+
+[en #d672ffa2aeae93b7]
+[es]
+Mina de Agart - Sótano 1
+
+[en #abca5de968372629]
+[es]
+Mina de Agart
+Sótano 2
+
+[en #d67300a2aeae956a]
+[es]
+Mina de Agart - Sótano 2
+
+[en #abca5ce968372476]
+[es]
+Mina de Agart
+Sótano 3
+
+[en #d67301a2aeae971d]
+[es]
+Mina de Agart - Sótano 3
+
+[en #abca5fe96837298f]
+[es]
+Mina de Agart
+Sótano 4
+
+[en #d672faa2aeae8b38]
+[es]
+Mina de Agart - Sótano 4
+
+[en #70dac525e8345116]
+[es]
+Agart
+
+[en #95aff00040c50a0e]
+[es]
+Pozo de Agart
+
+[en #04e65eee8a154a27]
+[es]
+Islas Adamantinas
+
+[en #d228d46869540c42]
+[es]
+Islas Adamantinas
+Bosque
+
+[en #a8d82a339506f4b1]
+[es]
+Islas Adamantinas - Bosque
+
+[en #3c6cfe59cc57b071]
+[es]
+Isla Adamantina
+Llanura
+
+[en #5b4f6ae5f99c146e]
+[es]
+Isla Adamantina - Llanura
+
+[en #2cacf380d168dcb7]
+[es]
+Gruta Adamantina
+Piso 1
+
+[en #90a376193295835d]
+[es]
+Gruta Adamantina - Piso 1
+
+[en #2d532880d1f5cded]
+[es]
+Gruta Adamantina
+Sótano 1
+
+[en #8f1d0f19314a2dc3]
+[es]
+Gruta Adamantina - Sótano 1
+
+[en #2d532580d1f5c8d4]
+[es]
+Gruta Adamantina
+Sótano 2
+
+[en #8f1d1019314a2f76]
+[es]
+Gruta Adamantina - Sótano 2
+
+[en #2d532680d1f5ca87]
+[es]
+Gruta Adamantina
+Sótano 3
+
+[en #8f1d1119314a3129]
+[es]
+Gruta Adamantina - Sótano 3
+
+[en #2d532380d1f5c56e]
+[es]
+Gruta Adamantina
+Sótano 4
+
+[en #8f1d1219314a32dc]
+[es]
+Gruta Adamantina - Sótano 4
+
+[en #7cf04d74f81cdbe8]
+[es]
+Nido hormiga león
+
+[en #2aee09bebda1ad94]
+[es]
+Nido hormiga león
+Sótano 1
+
+[en #ae5dbc8c329c3003]
+[es]
+Nido hormiga león - Sótano 1
+
+[en #2aee0cbebda1b2ad]
+[es]
+Nido hormiga león
+Sótano 2
+
+[en #ae5dbd8c329c31b6]
+[es]
+Nido hormiga león - Sótano 2
+
+[en #008162bba08af684]
+[es]
+Cuarto de Edge
+
+[en #920b08259a4d1dc6]
+[es]
+Cueva de Eblan
+Sótano 1
+
+[en #1605aaf7eb5b7521]
+[es]
+Cueva de Eblan - Sótano 1
+
+[en #920b07259a4d1c13]
+[es]
+Cueva de Eblan
+Sótano 2
+
+[en #1605a7f7eb5b7008]
+[es]
+Cueva de Eblan - Sótano 2
+
+[en #69c9b1ddb2edd4b7]
+[es]
+Castillo de Eblan
+
+[en #5bcdbd8c684a212c]
+[es]
+Castillo de Eblan
+Piso 1
+
+[en #2be6dfee2e2334b7]
+[es]
+Castillo de Eblan - Piso 1
+
+[en #5bcacf8c684809eb]
+[es]
+Castillo de Eblan
+Piso 2
+
+[en #2be9bdee2e2530c8]
+[es]
+Castillo de Eblan - Piso 2
+
+[en #429aabd382228554]
+[es]
+Castillo de Eblan
+Sala del trono
+
+[en #c0a32939153da7e5]
+[es]
+Castillo de Eblan - Sala del trono
+
+[en #7be2df39f727faa2]
+[es]
+Enterprise
+
+[en #b6c43785573da73f]
+[es]
+Enterprise
+Cubierta
+
+[en 31 #b6c43785573da73f]
+[es]
+Enterprise Cubierta
+
+[en #f87dda6d1f0deb5c]
+[es]
+Final
+Descarga
+
+[en #5e4b1e46e04fb4f2]
+[es]
+Final Descarga
+
+[en #548435dd43245eac]
+[es]
+Mapa del final
+
+[en #b4cf2e6cde655559]
+[es]
+Planta de entrada
+
+[en #77e33bdfa37acee5]
+[es]
+Kaipo
+
+[en #71943eb8189d8e77]
+[es]
+Comienzo
+
+[en #01e6af3fa1d37749]
+[es]
+Muelles de Kaipo
+
+[en #4faf8b236a14de11]
+[es]
+Aposentos
+de Edward
+
+[en #24243b4ad85385e3]
+[es]
+Aposentos de Edward
+
+[en #ce472c5ce09fedd3]
+[es]
+Cuarto de Edward
+
+[en #ed9d490c25dc2fc7]
+[es]
+Forja de Kokkol
+
+[en #a296ae1c17a739fc]
+[es]
+Forja de Kokkol
+Piso 1
+
+[en #1fa697bf902b3047]
+[es]
+Forja de Kokkol - Piso 1
+
+[en #a293c01c17a522bb]
+[es]
+Forja de Kokkol
+Piso 2
+
+[en #1faa75bf902edf58]
+[es]
+Forja de Kokkol - Piso 2
+
+[en #250d62b8912646af]
+[es]
+Sala del Cristal
+
+[en #c6504131e8182597]
+[es]
+Casa de Kluya
+Recuerdo
+
+[en #210d4155bc4bdf66]
+[es]
+Casa de Kluya - Recuerdo
+
+[en #0f2f4c504c639dad]
+[es]
+Casa de Cid
+
+[en #c7c3fb5d82f30070]
+[es]
+Casa de las
+sílfides
+
+[en 56 #c7c3fb5d82f30070]
+[es]
+Casa de las sílfides
+
+[en #0d1dd4aae9659836]
+[es]
+Casa de las
+sílfides - Piso 2
+
+[en #c36ec008a25ddce9]
+[es]
+Casa de las sílfides - Piso 2
+
+[en #65e64eb5f2a249c7]
+[es]
+Cueva de las Sílfides
+Sótano 1
+
+[en #5cc3fddf0e99dd34]
+[es]
+Cueva de las Sílfides - Sótano 1
+
+[en #65e64fb5f2a24b7a]
+[es]
+Cueva de las Sílfides
+Sótano 2
+
+[en #5cc400df0e99e24d]
+[es]
+Cueva de las Sílfides - Sótano 2
+
+[en #65e650b5f2a24d2d]
+[es]
+Cueva de las Sílfides
+Sótano 3
+
+[en #5cc3ffdf0e99e09a]
+[es]
+Cueva de las Sílfides - Sótano 3
+
+[en #7a391ae3182a86b5]
+[es]
+Créditos
+
+[en #08ce982dc81adb65]
+[es]
+Cámara del sueño
+
+[en #c63f5b2095f2cfca]
+[es]
+Aposentos
+de Cecil
+
+[en #992cfe84f927893c]
+[es]
+Aposentos de Cecil
+
+[en #64521da6d933cea5]
+[es]
+Torre de Zot
+Recuerdo
+
+[en #36281e59b5dbb660]
+[es]
+Torre de Zot - Recuerdo
+
+[en #e683024f7ecc440e]
+[es]
+Castillo de Damcyan
+
+[en #757c3249ce166a93]
+[es]
+Castillo de Damcyan
+Piso 1
+
+[en #6330fdf9b684e864]
+[es]
+Castillo de Damcyan - Piso 1
+
+[en #75802049ce1a34d4]
+[es]
+Castillo de Damcyan
+Piso 2
+
+[en #632e0ff9b682d123]
+[es]
+Castillo de Damcyan - Piso 2
+
+[en #e4c9090282704391]
+[es]
+Castillo de Damcyan
+Tesoro - Piso 1
+
+[en #c533fbb2dd6d5ad3]
+[es]
+Castillo de Damcyan - Tesoro - Piso 1
+
+[en #e41c2a0281ddc5cf]
+[es]
+Castillo de Damcyan
+Tesoro - Sótano 1
+
+[en #c56db8b2dd9e6141]
+[es]
+Castillo de Damcyan - Tesoro - Sótano 1
+
+[en #585003895e89aeee]
+[es]
+Mazmorra
+de Desafío
+
+[en #f61602a34b317cc8]
+[es]
+Mazmorra de Desafío
+
+[en #07165ee797a9f728]
+[es]
+Mazmorra
+de Desafío 2
+
+[en #21a01036e67e6afe]
+[es]
+Mazmorra de Desafío 2
+
+[en #b85916da7a73d704]
+[es]
+Mazm. Desafío
+Piso 1
+
+[en #dc2b0976fe8daf06]
+[es]
+Mazm. Desafío - Piso 1
+
+[en #b85528da7a700cc3]
+[es]
+Mazm. Desafío
+Piso 2
+
+[en #dc353b76fe965881]
+[es]
+Mazm. Desafío - Piso 2
+
+[en #b851c6da7a6d3066]
+[es]
+Mazm. Desafío
+Piso 3
+
+[en #dc31d976fe937c24]
+[es]
+Mazm. Desafío - Piso 3
+
+[en #b84ee8da7a6b3455]
+[es]
+Mazm. Desafío
+Piso 4
+
+[en #dc20db76fe850c57]
+[es]
+Mazm. Desafío - Piso 4
+
+[en #b8f8bdda7afb6b42]
+[es]
+Mazm. Desafío
+Sótano 1
+
+[en #dbfecc76fe680c74]
+[es]
+Mazm. Desafío - Sótano 1
+
+[en #b8f8bcda7afb698f]
+[es]
+Mazm. Desafío
+Sótano 2
+
+[en #dbfecf76fe68118d]
+[es]
+Mazm. Desafío - Sótano 2
+
+[en #b8f8bbda7afb67dc]
+[es]
+Mazm. Desafío
+Sótano 3
+
+[en #dbfece76fe680fda]
+[es]
+Mazm. Desafío - Sótano 3
+
+[en #b8f8bada7afb6629]
+[es]
+Mazm. Desafío
+Sótano 4
+
+[en #dbfec976fe68075b]
+[es]
+Mazm. Desafío - Sótano 4
+
+[en #debea04fb1ff07c7]
+[es]
+Cámara Chocobo
+Piso 3
+
+[en #87263a4fbef842d8]
+[es]
+Cámara Chocobo - Piso 3
+
+[en #c0edf6533260772b]
+[es]
+Bosque Chocobo
+
+[en #aba8a563e8f5ffd6]
+[es]
+Aldea Chocobo
+
+[en #778b228dee011887]
+[es]
+Senda del Diablo
+
+[en #b03ec9e3a363e7ae]
+[es]
+Tomra
+
+[en #383f5b313d61a2b6]
+[es]
+Aula de
+Entrenamiento
+
+[en #a1d78ceff1afdda8]
+[es]
+Aula de Entrenamiento
+
+[en #f546140d682d59a2]
+[es]
+Troia
+
+[en #39c983b4265d3422]
+[es]
+Castillo de Troia
+
+[en #a8147f50c966d60d]
+[es]
+Castillo de Troia
+Sótano 1
+
+[en #d2c16c27c03a5586]
+[es]
+Castillo de Troia - Sótano 1
+
+[en #a8147c50c966d0f4]
+[es]
+Castillo de Troia
+Sótano 2
+
+[en #d2c16b27c03a53d3]
+[es]
+Castillo de Troia - Sótano 2
+
+[en #eccafa508612fea7]
+[es]
+Castillo de Troia
+Enfermería
+
+[en #557a8c97739825c2]
+[es]
+Castillo de Troia - Enfermería
+
+[en #a8478a50c9924257]
+[es]
+Castillo de Troia
+Piso 1
+
+[en #d1b51d27bf5684f0]
+[es]
+Castillo de Troia - Piso 1
+
+[en #a84ae850c99517e8]
+[es]
+Castillo de Troia
+Piso 2
+
+[en #d1b13f27bf52d5df]
+[es]
+Castillo de Troia - Piso 2
+
+[en #957058ce4d849e9e]
+[es]
+Castillo de Troia
+Canal
+
+[en #3f3c6ec946ea1b49]
+[es]
+Castillo de Troia - Canal
+
+[en #dbda77ccb69217b1]
+[es]
+Base enana
+
+[en #8ea8e7d5e246ed10]
+[es]
+Castillo enano
+
+[en #d4441e14deeb4651]
+[es]
+Castillo enano
+Piso 1
+
+[en #9a097c720bb53d4e]
+[es]
+Castillo enano - Piso 1
+
+[en #d439ec14dee29cd6]
+[es]
+Castillo enano
+Piso 2
+
+[en #9a132e720bbd0d49]
+[es]
+Castillo enano - Piso 2
+
+[en #d549bf14dfc9838f]
+[es]
+Castillo enano
+Sótano 1
+
+[en #99707f720b33359c]
+[es]
+Castillo enano - Sótano 1
+
+[en #d549c014dfc98542]
+[es]
+Castillo enano
+Sótano 2
+
+[en #997082720b333ab5]
+[es]
+Castillo enano - Sótano 2
+
+[en #5f509aea94c63397]
+[es]
+Castillo enano
+Sala del trono
+
+[en #47cec13d639063b6]
+[es]
+Castillo enano - Sala del trono
+
+[en #e87e1d8651f29c01]
+[es]
+Castillo enano
+Enfermería
+
+[en #2c67232f5274bbd0]
+[es]
+Castillo enano - Enfermería
+
+[en #b0bdf106843789e0]
+[es]
+Mina enana
+Camino
+
+[en #7b2ea9c03eaf1656]
+[es]
+Mina enana Camino
+
+[en #c3942d5e447b19fe]
+[es]
+Taberna Lali-ho
+
+[en #3556549d59c56be8]
+[es]
+La Gracia del Rey
+
+[en #179cf46231380250]
+[es]
+El Emperador
+
+[en #7636732467475f4f]
+[es]
+La Gracia
+de la Reina
+
+[en #cd75cde839612715]
+[es]
+La Gracia de la Reina
+
+[en #b44247fa0455f661]
+[es]
+Camino a la Torre
+de Babil
+
+[en #faf13443c951c8cf]
+[es]
+Camino a la Torre de Babil
+
+[en #307af3b4123d5b54]
+[es]
+Gigante de Babil
+Recuerdo
+
+[en #c4b91c9f46259a6d]
+[es]
+Gigante de Babil - Recuerdo
+
+[en #5debff221016ab52]
+[es]
+Torre de Babil
+Sótano 1
+
+[en #f42517c3899b69b5]
+[es]
+Torre de Babil - Sótano 1
+
+[en #5debfe221016a99f]
+[es]
+Torre de Babil
+Sótano 2
+
+[en #f42514c3899b649c]
+[es]
+Torre de Babil - Sótano 2
+
+[en #5debfd221016a7ec]
+[es]
+Torre de Babil
+Sótano 3
+
+[en #f42515c3899b664f]
+[es]
+Torre de Babil - Sótano 3
+
+[en #5debfc221016a639]
+[es]
+Torre de Babil
+Sótano 4
+
+[en #f42512c3899b6136]
+[es]
+Torre de Babil - Sótano 4
+
+[en #5debfb221016a486]
+[es]
+Torre de Babil
+Sótano 5
+
+[en #f42513c3899b62e9]
+[es]
+Torre de Babil - Sótano 5
+
+[en #5debfa221016a2d3]
+[es]
+Torre de Babil
+Sótano 6
+
+[en #f42510c3899b5dd0]
+[es]
+Torre de Babil - Sótano 6
+
+[en #5debf9221016a120]
+[es]
+Torre de Babil
+Sótano 7
+
+[en #f42511c3899b5f83]
+[es]
+Torre de Babil - Sótano 7
+
+[en #5dec08221016ba9d]
+[es]
+Torre de Babil
+Sótano 8
+
+[en #f4251ec3899b759a]
+[es]
+Torre de Babil - Sótano 8
+
+[en #15e5c23e2b6bc01e]
+[es]
+Morada de
+los Hummingway
+
+[en #2a5c56b0b9afec90]
+[es]
+Morada de los Hummingway
+
+[en #3b136e17655697eb]
+[es]
+Cuarto de Harley
+
+[en #aa8a068d4070dd5f]
+[es]
+Puerto de Baron
+
+[en #e2de11e3f1c337f3]
+[es]
+Baron
+
+[en #1b0f9774a078fbb5]
+[es]
+Castillo de Baron
+
+[en #5319d0396077eef6]
+[es]
+Castillo de Baron
+Piso 1
+
+[en #fc6b48b3c5f5eaad]
+[es]
+Castillo de Baron - Piso 1
+
+[en #53248239608171f1]
+[es]
+Castillo de Baron
+Piso 2
+
+[en #fc6116b3c5ed4132]
+[es]
+Castillo de Baron - Piso 2
+
+[en #535a733960aee7e4]
+[es]
+Castillo de Baron
+Sótano 1
+
+[en #fc2b01b3c5bf8e13]
+[es]
+Castillo de Baron - Sótano 1
+
+[en #64321365365665a0]
+[es]
+Fabul
+Recuerdo
+
+[en #454fb3eaf9a3e771]
+[es]
+Fabul - Recuerdo
+
+[en #f417ce3a29e6bb19]
+[es]
+Castillo de Fabul
+
+[en #9db4818c056821aa]
+[es]
+Castillo de Fabul
+Piso 1
+
+[en #a4e3f8b20e8f9de9]
+[es]
+Castillo de Fabul - Piso 1
+
+[en #9dbf338c0571a4a5]
+[es]
+Castillo de Fabul
+Piso 2
+
+[en #a4d9c6b20e86f46e]
+[es]
+Castillo de Fabul - Piso 2
+
+[en #2497a772289d4968]
+[es]
+Falcon
+
+[en #a5cd5168e3d5f267]
+[es]
+Falcon
+Paso
+
+[en #6edde931b9e7885d]
+[es]
+Falcon Paso
+
+[en #9cc7dcb08d98ab42]
+[es]
+Planta de flanes
+
+[en #a734202a49d47c36]
+[es]
+Sala del jefe
+Piso 3
+
+[en #0521eb508e8a937d]
+[es]
+Sala del jefe - Piso 3
+
+[en #a730c22a49d1a6a5]
+[es]
+Sala del jefe
+Piso 4
+
+[en #052549508e8d690e]
+[es]
+Sala del jefe - Piso 4
+
+[en #a5bab72a4893ad92]
+[es]
+Sala del jefe
+Sótano 1
+
+[en #062ed0508f6f62f5]
+[es]
+Sala del jefe - Sótano 1
+
+[en #b2b5e57877709edc]
+[es]
+Monte Hobs
+Mirador oeste
+
+[en #9af418e9e1dc5f57]
+[es]
+Monte Hobs - Mirador oeste
+
+[en #201a23b56af06edf]
+[es]
+Monte Hobs
+Paso oeste
+
+[en #b04cd56445947b82]
+[es]
+Monte Hobs - Paso oeste
+
+[en #2a1a007e261ef1df]
+[es]
+Monte Hobs
+Sendero este
+
+[en #fc0536effe64461c]
+[es]
+Monte Hobs - Sendero este
+
+[en #a50d6634b5c3f9be]
+[es]
+Monte Hobs
+Mirador este
+
+[en #28d7e61106bf0065]
+[es]
+Monte Hobs - Mirador este
+
+[en #0b99f8eea3381f95]
+[es]
+Monte Hobs
+Cima
+
+[en #33d7bbe73273d0b6]
+[es]
+Monte Hobs - Cima
+
+[en #24e5243c28ee1dc2]
+[es]
+Monte Hobs
+Ladera oeste
+
+[en #b9a9911a085094f1]
+[es]
+Monte Hobs - Ladera oeste
+
+[en #e51ffe465468b93c]
+[es]
+Monte Hobs
+Ladera este
+
+[en #a5347e38e718960f]
+[es]
+Monte Hobs - Ladera este
+
+[en #aa5e0f65cb45cc47]
+[es]
+Mysidia
+
+[en #04e601aea907834c]
+[es]
+Mist
+
+[en #ccede399d1860413]
+[es]
+Mist
+Recuerdo
+
+[en #b5ea1873619540ea]
+[es]
+Mist - Recuerdo
+
+[en #cc52dac1be30d072]
+[es]
+Precipicio de Mist
+
+[en #487786f65263160a]
+[es]
+Precipicio de Mist
+Borde
+
+[en #61feca7e0fbe9b6b]
+[es]
+Precipicio de Mist - Borde
+
+[en #cab90b0e5f2e2aec]
+[es]
+Precipicio de Mist 2
+
+[en #cab9090e5f2e2786]
+[es]
+Precipicio de Mist 4
+
+[en #8f29d7ce59a3e358]
+[es]
+Cueva de la Niebla
+Sótano 1
+
+[en #f73511e2e97e8a7f]
+[es]
+Cueva de la Niebla - Sótano 1
+
+[en #8f29dace59a3e871]
+[es]
+Cueva de la Niebla
+Sótano 2
+
+[en #f73512e2e97e8c32]
+[es]
+Cueva de la Niebla - Sótano 2
+
+[en #8f29d9ce59a3e6be]
+[es]
+Cueva de la Niebla
+Sótano 3
+
+[en #f73513e2e97e8de5]
+[es]
+Cueva de la Niebla - Sótano 3
+
+[en #af636524e73e64d7]
+[es]
+Cueva de la Niebla
+Entrada
+
+[en #a1719f6922c8f714]
+[es]
+Cueva de la Niebla - Entrada
+
+[en #2a438c497e2960ea]
+[es]
+Mitril
+
+[en #5f1bfd8cd1941dee]
+[es]
+Planta principal
+
+[en #0bfefbda9a8ac507]
+[es]
+Última planta
+
+[en #584ed662ce5919e0]
+[es]
+Casa de Rosa
+
+[en #f68ba32a87c0ade8]
+[es]
+Vestíbulo
+Piso 1
+
+[en #4c56bc653974370b]
+[es]
+Vestíbulo - Piso 1
+
+[en #f688452a87bdd857]
+[es]
+Vestíbulo
+Piso 2
+
+[en #4c59aa6539764e4c]
+[es]
+Vestíbulo - Piso 2
+
+[en #bdb1c54be9368cd8]
+[es]
+Gruta de la cascada
+
+[en #710739b8ac24819a]
+[es]
+Torre este
+Piso 1
+
+[en #f5f77c1c1699d3d9]
+[es]
+Torre este - Piso 1
+
+[en #7110ebb8ac2c5195]
+[es]
+Torre este
+Piso 2
+
+[en #f5ecca1c169050de]
+[es]
+Torre este - Piso 2
+
+[en #710df9b8ac2a3388]
+[es]
+Torre este
+Piso 3
+
+[en #f5f0ac1c169406bb]
+[es]
+Torre este - Piso 3
+
+[en #700134b8ab459a70]
+[es]
+Torre este
+Sótano 1
+
+[en #f4dcfd1c15a97457]
+[es]
+Torre este - Sótano 1
+
+[en #700137b8ab459f89]
+[es]
+Torre este
+Sótano 2
+
+[en #f4dcfe1c15a9760a]
+[es]
+Torre este - Sótano 2
+
+[en #009b5b62cb70dd15]
+[es]
+Pasaje este
+Piso 1
+
+[en #6efcd92d1f622b5a]
+[es]
+Pasaje este - Piso 1
+
+[en #0091a962cb690d1a]
+[es]
+Pasaje este
+Piso 2
+
+[en #6f078b2d1f6bae55]
+[es]
+Pasaje este - Piso 2
+
+[en #0e57a1a905705476]
+[es]
+Sala del trono
+
+[en #f5095ad0b3dac6a7]
+[es]
+Sala de música
+
+[en #5ae2f1dfc8dcd03b]
+[es]
+Sala de descanso
+
+[en #8f2c878c892b6206]
+[es]
+Recuerdo
+
+[en #89074706d0b6bdf1]
+[es]
+Recuerdo
+Damcyan
+
+[en #97c6b9c10fab15d4]
+[es]
+Recuerdo - Damcyan
+
+[en #cfdb9381f678d22e]
+[es]
+Recuerdo
+Torre de Babil
+
+[en #46ed9e54d6df7f7d]
+[es]
+Recuerdo - Torre de Babil
+
+[en #3fb03c8d29a6584d]
+[es]
+Recuerdo
+Bosque
+
+[en #e44231907a1cddc2]
+[es]
+Recuerdo - Bosque
+
+[en #42876dd6dce67b7f]
+[es]
+Recuerdo
+Bosque 2
+
+[en #bdbc3aa4e3233d5c]
+[es]
+Recuerdo - Bosque 2
+
+[en #f672d21c29d9c3bc]
+[es]
+Planta del recuerdo
+
+[en #dbf3bfd8c730ca91]
+[es]
+Oficina de
+desarrolladores
+
+[en 186 #dbf3bfd8c730ca91]
+[es]
+Oficina de desarrolladores
+
+[en #f8ed9d426f53c3ad]
+[es]
+Escalera
+
+[en #3f3044fb086cc120]
+[es]
+Sala de observación
+
+[en #0adde9bb428bb06a]
+[es]
+Sala de Oración
+
+[en #5c1a14700e6f96bd]
+[es]
+Altar de Oración
+
+[en #1a521678269aa510]
+[es]
+Enfermería
+
+[en #18eca570a2f651c4]
+[es]
+Antigua oficina
+de desarrolladores
+
+[en #00014522ce85f1e2]
+[es]
+Antigua oficina de desarrolladores
+
+[en #874245a61453b3e6]
+[es]
+Planta del puente
+
+[en #1e5ff0f50c741122]
+[es]
+Espejo
+
+[en #20a43e9cc43801f0]
+[es]
+Sala de los espejos
+
+[en #71e1476768c12d51]
+[es]
+Campo de
+entrenamiento
+
+[en #5e461a541f784a07]
+[es]
+Campo de entrenamiento
+
+[en #244c3c350ac00d24]
+[es]
+Superficie lunar
+
+[en #f8915d523ee2892c]
+[es]
+Pasaje lunar
+oculto 1
+
+[en #f8ac0e5aae34eece]
+[es]
+Pasaje lunar oculto 1
+
+[en #f8915a523ee28413]
+[es]
+Pasaje lunar
+oculto 4
+
+[en #f8ac135aae34f74d]
+[es]
+Pasaje lunar oculto 4
+
+[en #f89159523ee28260]
+[es]
+Pasaje lunar
+oculto 5
+
+[en #f8ac125aae34f59a]
+[es]
+Pasaje lunar oculto 5
+
+[en #f8915c523ee28779]
+[es]
+Pasaje lunar
+oculto 6
+
+[en #f8ac115aae34f3e7]
+[es]
+Pasaje lunar oculto 6
+
+[en #f8915b523ee285c6]
+[es]
+Pasaje lunar
+oculto 7
+
+[en #f8ac105aae34f234]
+[es]
+Pasaje lunar oculto 7
+
+[en #f89166523ee29877]
+[es]
+Pasaje lunar
+oculto 8
+
+[en #f8ac075aae34e2e9]
+[es]
+Pasaje lunar oculto 8
+
+[en #f89165523ee296c4]
+[es]
+Pasaje lunar
+oculto 9
+
+[en #f8ac065aae34e136]
+[es]
+Pasaje lunar oculto 9
+
+[en #fbe721b7999bfe21]
+[es]
+Subsuelo lunar
+Sótano 10
+
+[en #97d71f310742ae50]
+[es]
+Subsuelo lunar - Sótano 10
+
+[en #fbe720b7999bfc6e]
+[es]
+Subsuelo lunar
+Sótano 11
+
+[en #97d720310742b003]
+[es]
+Subsuelo lunar - Sótano 11
+
+[en #fbe71fb7999bfabb]
+[es]
+Subsuelo lunar
+Sótano 12
+
+[en #97d721310742b1b6]
+[es]
+Subsuelo lunar - Sótano 12
+
+[en #dfdffb745b924eeb]
+[es]
+Subsuelo lunar
+Sótano 1
+
+[en #779952347d5e5040]
+[es]
+Subsuelo lunar - Sótano 1
+
+[en #dfdffc745b92509e]
+[es]
+Subsuelo lunar
+Sótano 2
+
+[en #779955347d5e5559]
+[es]
+Subsuelo lunar - Sótano 2
+
+[en #dfdffd745b925251]
+[es]
+Subsuelo lunar
+Sótano 3
+
+[en #779954347d5e53a6]
+[es]
+Subsuelo lunar - Sótano 3
+
+[en #dfdffe745b925404]
+[es]
+Subsuelo lunar
+Sótano 4
+
+[en #779957347d5e58bf]
+[es]
+Subsuelo lunar - Sótano 4
+
+[en #dfdfff745b9255b7]
+[es]
+Subsuelo lunar
+Sótano 5
+
+[en #779956347d5e570c]
+[es]
+Subsuelo lunar - Sótano 5
+
+[en #dfe000745b92576a]
+[es]
+Subsuelo lunar
+Sótano 6
+
+[en #779959347d5e5c25]
+[es]
+Subsuelo lunar - Sótano 6
+
+[en #dfe001745b92591d]
+[es]
+Subsuelo lunar
+Sótano 7
+
+[en #779958347d5e5a72]
+[es]
+Subsuelo lunar - Sótano 7
+
+[en #dfdff2745b923fa0]
+[es]
+Subsuelo lunar
+Sótano 8
+
+[en #77995b347d5e5f8b]
+[es]
+Subsuelo lunar - Sótano 8
+
+[en #dfdff3745b924153]
+[es]
+Subsuelo lunar
+Sótano 9
+
+[en #77995a347d5e5dd8]
+[es]
+Subsuelo lunar - Sótano 9
+
+[en #9672163b34d473df]
+[es]
+Túnel lunar
+
+[en #591ed39ee8a63c4d]
+[es]
+Túnel lunar
+Paso 1
+
+[en #e18b5a61aed233a8]
+[es]
+Túnel lunar - Paso 1
+
+[en #591ed09ee8a63734]
+[es]
+Túnel lunar
+Paso 2
+
+[en #e18b5d61aed238c1]
+[es]
+Túnel lunar - Paso 2
+
+[en #42ae0a79f0c025e3]
+[es]
+Palacio de Cristal
+
+[en #353c434c4f01f7e7]
+[es]
+Palacio de Cristal
+Piso 2
+
+[en #4362b6733c43d65c]
+[es]
+Palacio de Cristal - Piso 2
+
+[en #4be3fde3236115e2]
+[es]
+Cráter
+Fondo
+
+[en #0e770d7cd972622b]
+[es]
+Cráter - Fondo
+
+[en #c95c2730bd25b64f]
+[es]
+Cráter
+Borde oeste
+
+[en #92c667c5a0bf78f0]
+[es]
+Cráter - Borde oeste
+
+[en #dda61e847da079c9]
+[es]
+Cráter
+Borde este
+
+[en #7c13ecdad80baff6]
+[es]
+Cráter - Borde este
+
+[en #2904572dadf1d0d6]
+[es]
+Feymarch
+
+[en #b8c5c0be6206d193]
+[es]
+Feymarch
+Nivel medio
+
+[en #ab1460fd858bfbbc]
+[es]
+Feymarch - Nivel medio
+
+[en #53da4124b82b6923]
+[es]
+Feymarch
+Nivel inferior
+
+[en #54002717c494409a]
+[es]
+Feymarch - Nivel inferior
+
+[en #c8c51c28592475ee]
+[es]
+Feymarch
+Nivel superior
+
+[en #d42d5f520ce6ffd3]
+[es]
+Feymarch - Nivel superior
+
+[en #2919e068bbe46a12]
+[es]
+Paso de los
+Eidolones - Sótano 1
+
+[en #a54d14b2dadedb28]
+[es]
+Paso de los Eidolones - Sótano 1
+
+[en #2919df68bbe4685f]
+[es]
+Paso de los
+Eidolones - Sótano 2
+
+[en #a54d17b2dadee041]
+[es]
+Paso de los Eidolones - Sótano 2
+
+[en #2919de68bbe466ac]
+[es]
+Paso de los
+Eidolones - Sótano 3
+
+[en #a54d16b2dadede8e]
+[es]
+Paso de los Eidolones - Sótano 3
+
+[en #6b99211296f5fdf2]
+[es]
+Cámara del rey
+de los eidolones
+
+[en #7ff4982cbbd18e24]
+[es]
+Cámara del rey de los eidolones
+
+[en #6cfe755a58331ddc]
+[es]
+Guarida del Padre
+Sótano 1
+
+[en #8fc0f148c6e4a2ab]
+[es]
+Guarida del Padre - Sótano 1
+
+[en #6cfe785a583322f5]
+[es]
+Guarida del Padre
+Sótano 2
+
+[en #8fc0f248c6e4a45e]
+[es]
+Guarida del Padre - Sótano 2
+
+[en #6cfe775a58332142]
+[es]
+Guarida del Padre
+Sótano 3
+
+[en #8fc0f348c6e4a611]
+[es]
+Guarida del Padre - Sótano 3
+
+[en #f938c6ccd59b0651]
+[es]
+Castillo antiguo
+
+[en #ea3e6abea6c7ea02]
+[es]
+Castillo antiguo
+Piso 1
+
+[en #39079994d2fcd381]
+[es]
+Castillo antiguo - Piso 1
+
+[en #ea481cbea6cfb9fd]
+[es]
+Castillo antiguo
+Piso 2
+
+[en #38fd6794d2f42a06]
+[es]
+Castillo antiguo - Piso 2
+
+[en #3b0ab4b52326316f]
+[es]
+Luz
+
+[en #2a182bce7d3059a9]
+[es]
+Sala de reuniones
+
+[en #d043187343bfcfe8]
+[es]
+Cubierta
+
+[en #0dd7da5239fac002]
+[es]
+Planta de la fuerza
+
+[en #19ffa1d5a3324a53]
+[es]
+Criadero de
+chocobos negros
+
+[en #2a7a5b58f7606029]
+[es]
+Criadero de chocobos negros
+
+[en #7a0ac5ba364ba919]
+[es]
+Criadero de
+chocobos negros - S1
+
+[en #6aea95d34f2db6f7]
+[es]
+Criadero de chocobos negros - S1
+
+[en #a0fea55e71e044fb]
+[es]
+Planta del enigma
+
+[en #4f9daf97fdc87ab4]
+[es]
+Torre oeste
+Piso 1
+
+[en #86db41142da4cf7f]
+[es]
+Torre oeste - Piso 1
+
+[en #4f9a4197fdc589f3]
+[es]
+Torre oeste
+Piso 2
+
+[en #86de9f142da7a510]
+[es]
+Torre oeste - Piso 2
+
+[en #4f965f97fdc1d416]
+[es]
+Torre oeste
+Piso 3
+
+[en #86e291142dab761d]
+[es]
+Torre oeste - Piso 3
+
+[en #a4c13875eac4541f]
+[es]
+Pasaje oeste
+Piso 1
+
+[en #a1a191067e92abb8]
+[es]
+Pasaje oeste - Piso 1
+
+[en #a4c41675eac65030]
+[es]
+Pasaje oeste
+Piso 2
+
+[en #a19db3067e8efca7]
+[es]
+Pasaje oeste - Piso 2
+
+[en #85777aba2e9a4a18]
+[es]
+Planta de montaña
+
+[en #cf2a657ec4d16aa7]
+[es]
+Primera cámara
+
+[en #9cded5fb4475f647]
+[es]
+Cuarto de los niños
+
+[en #cfe6852b45a35aaa]
+[es]
+Monte Pruebas
+
+[en #352667a0e3af602c]
+[es]
+Monte Pruebas
+Sendero
+
+[en #88200d3a571a6f21]
+[es]
+Monte Pruebas - Sendero
+
+[en #fda3194f4b96f8a0]
+[es]
+Monte Pruebas
+Paso
+
+[en #6c3c3baa467c7727]
+[es]
+Monte Pruebas - Paso
+
+[en #35291d563ad3949f]
+[es]
+Monte Pruebas
+Cima
+
+[en #db8a12910c15e15c]
+[es]
+Monte Pruebas - Cima
+
+[en #9502cf2b76febd8e]
+[es]
+Monte Pruebas
+Entrada
+
+[en #83b7a28d6368fc41]
+[es]
+Monte Pruebas - Entrada
+
+[en #376e70be6282fee4]
+[es]
+Cueva Magnética
+Sótano 1
+
+[en #fe5f90484f1c3d13]
+[es]
+Cueva Magnética - Sótano 1
+
+[en #376e73be628303fd]
+[es]
+Cueva Magnética
+Sótano 2
+
+[en #fe5f91484f1c3ec6]
+[es]
+Cueva Magnética - Sótano 2
+
+[en #376e72be6283024a]
+[es]
+Cueva Magnética
+Sótano 3
+
+[en #fe5f92484f1c4079]
+[es]
+Cueva Magnética - Sótano 3
+
+[en #376e6dbe6282f9cb]
+[es]
+Cueva Magnética
+Sótano 4
+
+[en #fe5f93484f1c422c]
+[es]
+Cueva Magnética - Sótano 4
+
+[en #376e6cbe6282f818]
+[es]
+Cueva Magnética
+Sótano 5
+
+[en #fe5f94484f1c43df]
+[es]
+Cueva Magnética - Sótano 5
+
+[en #8a231f0e83a679bb]
+[es]
+Cueva Magnética
+Entrada
+
+[en #b312782a14dea150]
+[es]
+Cueva Magnética - Entrada
+
+[en #745e0380a5913a3b]
+[es]
+Choza desolada
+Recuerdo
+
+[en #c2e31da6a76afbf2]
+[es]
+Choza desolada - Recuerdo
+
+[en #8dfc8219f452c284]
+[es]
+Taberna
+
+[en #d1d1bd7816f747aa]
+[es]
+Taberna
+Piso 2
+
+[en #c8d72548cdbf80a5]
+[es]
+Taberna - Piso 2
+
+[en #fd59d85a1b6bdc30]
+[es]
+Torre de las
+Pruebas
+
+[en 271 #fd59d85a1b6bdc30]
+[es]
+Torre de las Pruebas
+
+[en #0729fb29f6718af1]
+[es]
+Torre de las Pruebas
+Piso 1
+
+[en #9d6e78f2344ed52e]
+[es]
+Torre de las Pruebas - Piso 1
+
+[en #071f4929f66807f6]
+[es]
+Torre de las Pruebas
+Piso 2
+
+[en #9d78aaf234577ea9]
+[es]
+Torre de las Pruebas - Piso 2
+
+[en #07232b29f66bbdd3]
+[es]
+Torre de las Pruebas
+Piso 3
+
+[en #9d7548f23454a24c]
+[es]
+Torre de las Pruebas - Piso 3
+
+[en #0718f929f6631458]
+[es]
+Torre de las Pruebas
+Piso 4
+
+[en #9d644af23446327f]
+[es]
+Torre de las Pruebas - Piso 4
+
+[en #071beb29f6653265]
+[es]
+Torre de las Pruebas
+Piso 5
+
+[en #9d6168f234442fa2]
+[es]
+Torre de las Pruebas - Piso 5
+
+[en #07123929f65d626a]
+[es]
+Torre de las Pruebas
+Piso 6
+
+[en #9d6b9af2344cd91d]
+[es]
+Torre de las Pruebas - Piso 6
+
+[en #07151b29f65f6547]
+[es]
+Torre de las Pruebas
+Piso 7
+
+[en #9d67a8f234490810]
+[es]
+Torre de las Pruebas - Piso 7
+
+[en #41a92519c98dded0]
+[es]
+Posada
+
+[en #d838f74c0b4cbdb3]
+[es]
+Prólogo
+Final
+
+[en #def6b67371dc5d8d]
+[es]
+Prólogo Final
+
+[en #e2d3eca991e138a3]
+[es]
+Plaza del mercado
+Piso 1
+
+[en #05e5eeb5f0cbdcb4]
+[es]
+Plaza del mercado - Piso 1
+
+[en #e2d6daa991e34fe4]
+[es]
+Plaza del mercado
+Piso 2
+
+[en #05e280b5f0c8ebf3]
+[es]
+Plaza del mercado - Piso 2
+
+[en #aade4ff1c01be43f]
+[es]
+Rincón
+Piso 2
+
+[en #a236517113373d54]
+[es]
+Rincón - Piso 2
+
+[en #a9613cf1bed7bee6]
+[es]
+Rincón
+Sótano 1
+
+[en #a0b9a07111f3be81]
+[es]
+Rincón - Sótano 1
+
+[en #f7198814fdad8252]
+[es]
+Restaurante
+Piso 4
+
+[en #8f755b0b9c519c3d]
+[es]
+Restaurante - Piso 4
+
+[en #52935c2104209d90]
+[es]
+Profundidades
+Sótano 16
+
+[en #ce4e74f347fc3bd5]
+[es]
+Profundidades - Sótano 16
+
+[en #52935d2104209f43]
+[es]
+Profundidades
+Sótano 17
+
+[en #ce4e73f347fc3a22]
+[es]
+Profundidades - Sótano 17
+
+[en #52936a210420b55a]
+[es]
+Profundidades
+Sótano 18
+
+[en #ce4e76f347fc3f3b]
+[es]
+Profundidades - Sótano 18
+
+[en #52936b210420b70d]
+[es]
+Profundidades
+Sótano 19
+
+[en #ce4e75f347fc3d88]
+[es]
+Profundidades - Sótano 19
+
+[en #528fdc21041d8e39]
+[es]
+Profundidades
+Sótano 20
+
+[en #ce447cf347f3f4e8]
+[es]
+Profundidades - Sótano 20
+
+[en #528fdb21041d8c86]
+[es]
+Profundidades
+Sótano 21
+
+[en #ce447df347f3f69b]
+[es]
+Profundidades - Sótano 21
+
+[en #528fda21041d8ad3]
+[es]
+Profundidades
+Sótano 22
+
+[en #ce447ef347f3f84e]
+[es]
+Profundidades - Sótano 22
+
+[en #528fd921041d8920]
+[es]
+Profundidades
+Sótano 23
+
+[en #ce447ff347f3fa01]
+[es]
+Profundidades - Sótano 23
+
+[en #692b05eed8823731]
+[es]
+Profundidades
+Espacio alterado
+
+[en #4fe9755f2b9b1718]
+[es]
+Profundidades - Espacio alterado
+
+[en #529362210420a7c2]
+[es]
+Profundidades
+Sótano 10
+
+[en #ce4e6ef347fc31a3]
+[es]
+Profundidades - Sótano 10
+
+[en #529363210420a975]
+[es]
+Profundidades
+Sótano 11
+
+[en #ce4e6df347fc2ff0]
+[es]
+Profundidades - Sótano 11
+
+[en #529360210420a45c]
+[es]
+Profundidades
+Sótano 12
+
+[en #ce4e70f347fc3509]
+[es]
+Profundidades - Sótano 12
+
+[en #529361210420a60f]
+[es]
+Profundidades
+Sótano 13
+
+[en #ce4e6ff347fc3356]
+[es]
+Profundidades - Sótano 13
+
+[en #52935e210420a0f6]
+[es]
+Profundidades
+Sótano 14
+
+[en #ce4e72f347fc386f]
+[es]
+Profundidades - Sótano 14
+
+[en #52935f210420a2a9]
+[es]
+Profundidades
+Sótano 15
+
+[en #ce4e71f347fc36bc]
+[es]
+Profundidades - Sótano 15
+
+[en #55ab4a40cfc08406]
+[es]
+Profundidades
+Sótano 1
+
+[en #37f948747eb1b861]
+[es]
+Profundidades - Sótano 1
+
+[en #528fe021041d9505]
+[es]
+Profundidades
+Sótano 24
+
+[en #ce4480f347f3fbb4]
+[es]
+Profundidades - Sótano 24
+
+[en #528fdf21041d9352]
+[es]
+Profundidades
+Sótano 25
+
+[en #ce4481f347f3fd67]
+[es]
+Profundidades - Sótano 25
+
+[en #528fde21041d919f]
+[es]
+Profundidades
+Sótano 26
+
+[en #ce4482f347f3ff1a]
+[es]
+Profundidades - Sótano 26
+
+[en #528fdd21041d8fec]
+[es]
+Profundidades
+Sótano 27
+
+[en #ce4483f347f400cd]
+[es]
+Profundidades - Sótano 27
+
+[en #528fe421041d9bd1]
+[es]
+Profundidades
+Sótano 28
+
+[en #ce4474f347f3e750]
+[es]
+Profundidades - Sótano 28
+
+[en #528fe321041d9a1e]
+[es]
+Profundidades
+Sótano 29
+
+[en #ce4475f347f3e903]
+[es]
+Profundidades - Sótano 29
+
+[en #55ab4940cfc08253]
+[es]
+Profundidades
+Sótano 2
+
+[en #37f945747eb1b348]
+[es]
+Profundidades - Sótano 2
+
+[en #55ab4840cfc080a0]
+[es]
+Profundidades
+Sótano 3
+
+[en #37f946747eb1b4fb]
+[es]
+Profundidades - Sótano 3
+
+[en #55ab4f40cfc08c85]
+[es]
+Profundidades
+Sótano 4
+
+[en #37f94b747eb1bd7a]
+[es]
+Profundidades - Sótano 4
+
+[en #55ab4e40cfc08ad2]
+[es]
+Profundidades
+Sótano 5
+
+[en #37f94c747eb1bf2d]
+[es]
+Profundidades - Sótano 5
+
+[en #55ab4d40cfc0891f]
+[es]
+Profundidades
+Sótano 6
+
+[en #37f949747eb1ba14]
+[es]
+Profundidades - Sótano 6
+
+[en #55ab4c40cfc0876c]
+[es]
+Profundidades
+Sótano 7
+
+[en #37f94a747eb1bbc7]
+[es]
+Profundidades - Sótano 7
+
+[en #55ab5340cfc09351]
+[es]
+Profundidades
+Sótano 8
+
+[en #37f93f747eb1a916]
+[es]
+Profundidades - Sótano 8
+
+[en #55ab5240cfc0919e]
+[es]
+Profundidades
+Sótano 9
+
+[en #37f940747eb1aac9]
+[es]
+Profundidades - Sótano 9
+
+[en #24d0b828b9c3ad67]
+[es]
+Abismo
+
+[en #a4e3e357dea6bb75]
+[es]
+Abismo
+
+[en #ff3f8f50e15a3f94]
+[es]
+Fondo lunar
+Sótano 12
+
+[en #0fab4ef379e959a1]
+[es]
+Fondo lunar - Sótano 12
+
+[en #c5fb0c811195b6fa]
+[es]
+Fondo lunar
+Sótano 5
+
+[en #f736192893fecc35]
+[es]
+Fondo lunar - Sótano 5
+
+[en #c5fb00811195a296]
+[es]
+Fondo lunar
+Sótano 9
+
+[en #f7361d2893fed301]
+[es]
+Fondo lunar - Sótano 9
+
+[en #15578bf36fb8232f]
+[es]
+Cámara de las
+sacerdotisas
+
+[en 320 #15578bf36fb8232f]
+[es]
+Cámara de las sacerdotisas
+
+[en #38683547f424bc1a]
+[es]
+Rostro Lunar
+Interior
+
+[en #72e8b74443148681]
+[es]
+Rostro Lunar - Interior
+
+[en #28a7c1aa8e466e08]
+[es]
+Cabo del oeste
+
+[en #2b18f6618b86963a]
+[es]
+Canal antiguo
+Sótano 1
+
+[en #4055fcd43452283d]
+[es]
+Canal antiguo - Sótano 1
+
+[en #2b18f5618b869487]
+[es]
+Canal antiguo
+Sótano 2
+
+[en #4055f9d434522324]
+[es]
+Canal antiguo - Sótano 2
+
+[en #2b18f4618b8692d4]
+[es]
+Canal antiguo
+Sótano 3
+
+[en #4055fad4345224d7]
+[es]
+Canal antiguo - Sótano 3
+
+[en #2b18f3618b869121]
+[es]
+Canal antiguo
+Sótano 4
+
+[en #4055f7d434521fbe]
+[es]
+Canal antiguo - Sótano 4
+
+[en #a4a37b780c96543c]
+[es]
+Alas Rojas
+
+[en #c72669301f3210f3]
+[es]
+Alas Rojas
+Paso
+
+[en #db069f8eb3db40be]
+[es]
+Alas Rojas - Paso
+
+[en #f7e8730df840dd2b]
+[es]
+Alas Rojas
+Cubierta
+
+[en #12412085bc326a34]
+[es]
+Alas Rojas - Cubierta
+
+[en #13f5b94c7e73b89c]
+[es]
+Alas Rojas
+Ramal
+
+[en #dff9f76b7534baa9]
+[es]
+Alas Rojas - Ramal
+
+[en #467fc36aae9311c0]
+[es]
+Cubierta
+
+[en #e31ce6a12ba2b692]
+[es]
+Camarote
+
+[en #6cc7f5a91fd9db10]
+[es]
+A bordo
+
+[en #a7ae6dfc44108a69]
+[es]
+A bordo
+(desde el puerto)
+
+[en #0b487570bb675e43]
+[es]
+A bordo (desde el puerto)
+
+[en #f49525241bba3b06]
+[es]
+Almacén
+
+[en #b89da3be6f14ddb9]
+[es]
+Planta del convoy
+
+[en #fd7f2ceff3d1cfeb]
+[es]
+Puerto
+
+[en #5a89c62cc78917ee]
+[es]
+Depósito
+
+[en #d3bc998a00b26500]
+[es]
+Prado
+
+[en #6dd7a6ae89635e63]
+[es]
+Gran cámara
+Sótano 1
+
+[en #81e6d3f628d37718]
+[es]
+Gran cámara - Sótano 1
+
+[en #ffe01351110041ec]
+[es]
+Tercera cámara
+
+[en #d9eaf99131f67f77]
+[es]
+Cuarta cámara
+
+[en #3bd57980246026b3]
+[es]
+Segunda cámara
+
+[en #2181ecf96e9622a5]
+[es]
+Tras la cascada
+Piso 1
+
+[en #cca9ecd3f1a915aa]
+[es]
+Tras la cascada - Piso 1
+
+[en #21773af96e8c9faa]
+[es]
+Tras la cascada
+Piso 2
+
+[en #ccb49ed3f1b298a5]
+[es]
+Tras la cascada - Piso 2
+
+[en #b7ad0e7b73b8b7dc]
+[es]
+Cascada subterránea
+
+[en #1ea0e909222c0e48]
+[es]
+Lago subterráneo
+Sótano 1
+
+[en #7f1ea52eb84046af]
+[es]
+Lago subterráneo - Sótano 1
+
+[en #1ea0ec09222c1361]
+[es]
+Lago subterráneo
+Sótano 2
+
+[en #7f1ea62eb8404862]
+[es]
+Lago subterráneo - Sótano 2
+
+[en #4066f1abe57670d5]
+[es]
+Caverna
+subterránea
+
+[en #2858f5f7e1e9b10b]
+[es]
+Caverna subterránea
+
+[en #15f18f6ae8b1dff2]
+[es]
+Caverna subterránea
+Interior
+
+[en #fc750e38cc41471c]
+[es]
+Caverna subterránea - Interior
+
+[en #939e693c337a7f1c]
+[es]
+Subsuelo
+
+[en #6791a0a38d4910c9]
+[es]
+Subsuelo
+Sótano 10
+
+[en #c64d6f855955e4b8]
+[es]
+Subsuelo - Sótano 10
+
+[en #67919fa38d490f16]
+[es]
+Subsuelo
+Sótano 11
+
+[en #c64d70855955e66b]
+[es]
+Subsuelo - Sótano 11
+
+[en #67919ea38d490d63]
+[es]
+Subsuelo
+Sótano 12
+
+[en #c64d71855955e81e]
+[es]
+Subsuelo - Sótano 12
+
+[en #67919da38d490bb0]
+[es]
+Subsuelo
+Sótano 13
+
+[en #c64d72855955e9d1]
+[es]
+Subsuelo - Sótano 13
+
+[en #1d0f9acef1060da3]
+[es]
+Subsuelo
+Sótano 1
+
+[en #f2ccfc7c7b33fc58]
+[es]
+Subsuelo - Sótano 1
+
+[en #1d0f9bcef1060f56]
+[es]
+Subsuelo
+Sótano 2
+
+[en #f2ccff7c7b340171]
+[es]
+Subsuelo - Sótano 2
+
+[en #1d0f9ccef1061109]
+[es]
+Subsuelo
+Sótano 3
+
+[en #f2ccfe7c7b33ffbe]
+[es]
+Subsuelo - Sótano 3
+
+[en #1d0f9dcef10612bc]
+[es]
+Subsuelo
+Sótano 4
+
+[en #f2cd017c7b3404d7]
+[es]
+Subsuelo - Sótano 4
+
+[en #1d0f9ecef106146f]
+[es]
+Subsuelo
+Sótano 5
+
+[en #f2cd007c7b340324]
+[es]
+Subsuelo - Sótano 5
+
+[en #1d0f9fcef1061622]
+[es]
+Subsuelo
+Sótano 6
+
+[en #f2cd037c7b34083d]
+[es]
+Subsuelo - Sótano 6
+
+[en #1d0fa0cef10617d5]
+[es]
+Subsuelo
+Sótano 7
+
+[en #f2cd027c7b34068a]
+[es]
+Subsuelo - Sótano 7
+
+[en #1d0fa1cef1061988]
+[es]
+Subsuelo
+Sótano 8
+
+[en #f2ccf57c7b33f073]
+[es]
+Subsuelo - Sótano 8
+
+[en #1d0fa2cef1061b3b]
+[es]
+Subsuelo
+Sótano 9
+
+[en #f2ccf47c7b33eec0]
+[es]
+Subsuelo - Sótano 9
+
+[en #e2f785c2e0dde972]
+[es]
+Subsuelo
+Pasaje
+
+[en #9010629c9f71ddb4]
+[es]
+Subsuelo Pasaje
+
+[en #a4dcd6c37a618adb]
+[es]
+Canal subterráneo
+Sótano 2
+
+[en #5928b070561df111]
+[es]
+Canal subterráneo - Sótano 2
+
+[en #a4dcd5c37a618928]
+[es]
+Canal subterráneo
+Sótano 3
+
+[en #5928af70561def5e]
+[es]
+Canal subterráneo - Sótano 3
+
+[en #2791342e652cdcc5]
+[es]
+Entrada del canal
+Sur - Sótano 1
+
+[en #478bf0d7141f56ec]
+[es]
+Entrada del canal - Sur - Sótano 1
+
+[en #012217c0b36f8bd2]
+[es]
+Canal subterráneo
+Entrada
+
+[en #3b18f9003d5875f7]
+[es]
+Canal subterráneo - Entrada
+
+[en #ce547270318e9683]
+[es]
+Entrada del canal
+Norte - Sótano 1
+
+[en #9f7b0a667aebcaf2]
+[es]
+Entrada del canal - Norte - Sótano 1
+
+[en #2050b9aea3b20616]
+[es]
+Pasaje del sótano
+
+[en #266c27862113f2cf]
+[es]
+Cueva subterránea
+
+[en #eb1ddf284af1a38d]
+[es]
+Mazmorra
+
+[en #d0152422905e8c8d]
+[es]
+Mundo exterior
+
+[en #8a314de4fb21b2ab]
+[es]
+Mundo subterráneo
+
+[en #983a26e08af58c8b]
+[es]
+Pasaje central
+Piso 1
+
+[en #4f3ce091dc943ffc]
+[es]
+Pasaje central - Piso 1
+
+[en #72ab0b99afbb5c3a]
+[es]
+Punto de paso
+
+[en #20940573d05cbcf3]
+[es]
+Planta de la ciudad
+
+[en #607e40094a133591]
+[es]
+Cámara final
+
+[en #18d599f6666bdc63]
+[es]
+Pasadizo
+
+[en #e85dd2faf549db78]
+[es]
+Pasadizo
+Piso 1
+
+[en #1ef26767a8ba529b]
+[es]
+Pasadizo - Piso 1
+
+[en #e85af4faf547df67]
+[es]
+Pasadizo
+Piso 2
+
+[en #1ef55567a8bc69dc]
+[es]
+Pasadizo - Piso 2
+
+[en #19464c8d57f23fa7]
+[es]
+Observatorio
+
+[en #687c3db8c25f8052]
+[es]
+Observatorio
+Sala
+
+[en #c88e59dfe922484d]
+[es]
+Observatorio - Sala
+
+[en #816cca0188430a1d]
+[es]
+Sala de transporte
+
+[en #48b883b8758c3fa8]
+[es]
+Torre
+Piso 2
+
+[en #30afe82f35a7a29f]
+[es]
+Torre - Piso 2
+
+[en #48bc75b8759010b5]
+[es]
+Torre
+Piso 3
+
+[en #30ac062f35a3ecc2]
+[es]
+Torre - Piso 3
+
+[en #48bf53b875920cc6]
+[es]
+Torre
+Piso 4
+
+[en #30c3c82f35b81549]
+[es]
+Torre - Piso 4
+
+[en #1b61db587d3e3f26]
+[es]
+Huida
+
+[en #3aa0035781df267e]
+[es]
+Entrada de
+la cueva
+
+[en 394 #3aa0035781df267e]
+[es]
+Entrada de la cueva
+
+[en #128b4e4330a9aa9a]
+[es]
+Bazar
+
+[en #da8473bceabc26cc]
+[es]
+Cueva del sureste
+
+[en #2c5072b990438e22]
+[es]
+Rampa 1
+
+[en #36d8164c474813ee]
+[es]
+Puerta
+Piso 2
+
+[en #97ad191d757571a1]
+[es]
+Puerta - Piso 2
+
+[en #ef5eb0373b328e3e]
+[es]
+Hangar
+
+[en #9b0ba05d4bdfe704]
+[es]
+Hangar
+
+[en #93005ba1cfcdeba4]
+[es]
+Armería
+
+[en #7f8639cda38ddcf3]
+[es]
+Armas y armaduras
+
+[en #2b3e0dd5065ba1be]
+[es]
+Cueva Sellada
+
+[en #a9315dcfe25e4771]
+[es]
+Cueva Sellada
+Sótano 1
+
+[en #75567dfd3f058292]
+[es]
+Cueva Sellada - Sótano 1
+
+[en #a9315acfe25e4258]
+[es]
+Cueva Sellada
+Sótano 2
+
+[en #75567cfd3f0580df]
+[es]
+Cueva Sellada - Sótano 2
+
+[en #a9315bcfe25e440b]
+[es]
+Cueva Sellada
+Sótano 3
+
+[en #75567bfd3f057f2c]
+[es]
+Cueva Sellada - Sótano 3
+
+[en #a93160cfe25e4c8a]
+[es]
+Cueva Sellada
+Sótano 4
+
+[en #75567afd3f057d79]
+[es]
+Cueva Sellada - Sótano 4
+
+[en #a93161cfe25e4e3d]
+[es]
+Cueva Sellada
+Sótano 5
+
+[en #755679fd3f057bc6]
+[es]
+Cueva Sellada - Sótano 5
+
+[en #aa703e6d93025cfc]
+[es]
+Llanura
+
+[en #6a0d95758e0cdde3]
+[es]
+Armaduras
+
+[en #77752f8a94df76de]
+[es]
+Ballena lunar
+
+[en #b09676bcd25edde1]
+[es]
+Ballena lunar
+Aterrizaje
+
+[en #3064f8c28df2b48c]
+[es]
+Ballena lunar - Aterrizaje
+
+[en #67279b946d222262]
+[es]
+Planta de la magia
+
+[en #cb3216c7b3fe4f53]
+[es]
+Vivienda
+
+[en #0549317063fae498]
+[es]
+Planta del laberinto
+
+[en #5f6876c6a9514967]
+[es]
+Cráter
+Pared inferior
+
+[en #b3b5563795fcb960]
+[es]
+Cráter - Pared inferior
+
+[en #c3ae52686b9db854]
+[es]
+Cráter
+Borde
+
+[en #a080ed18016001bd]
+[es]
+Cráter - Borde
+
+[en #4d64e682f4113b1c]
+[es]
+Cráter
+Pared superior
+
+[en #592be3be92fda6b7]
+[es]
+Cráter - Pared superior
+
+[en #65330e7e53ce6697]
+[es]
+Cráter
+Pared media
+
+[en #1bd75c6871ccadbe]
+[es]
+Cráter - Pared media
+
+[en #7787ac8ae76d8793]
+[es]
+Todo el poder
+en uno
+
+[en #15284fb2121ea6f9]
+[es]
+Todo el poder en uno
+
+[en #08b068453c00d626]
+[es]
+Planta del poder

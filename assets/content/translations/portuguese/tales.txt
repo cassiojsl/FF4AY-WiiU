@@ -1,0 +1,67 @@
+# Titles of the tales.
+# Each text of the game is after [en], and the Portuguese one after [pt], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #0c9be2c260c26834]
+[pt]
+História da Rydia
+
+[en #e11f2ec56535321e]
+[pt]
+Eidolons acorrentados
+
+[en #8a822cead24527de]
+[pt]
+História do Yang
+
+[en #04656370c7f21877]
+[pt]
+O mestre de Fabul
+
+[en #4a92d46f92923b14]
+[pt]
+História do Palom
+
+[en #499ea4d92a3a6979]
+[pt]
+A viagem do mago
+
+[en #cd18beb9e3fdf03e]
+[pt]
+História do Edge
+
+[en #d98367813e6d0fca]
+[pt]
+O pulso de Babil
+
+[en #c8bfca20521273a0]
+[pt]
+História da Porom
+
+[en #27c28a6147d9aa2b]
+[pt]
+A Baleia Lunar desaparecida
+
+[en #2693be6ebca14b2c]
+[pt]
+História do Edward
+
+[en #57e93e41c1b1ae64]
+[pt]
+A sina de Damcyan
+
+[en #d6a3b42c0c89a51e]
+[pt]
+História dos lunarianos
+
+[en #d7b0d0f3337333a2]
+[pt]
+O planeta azul que se foi
+
+[en #198b3a7895d44f77]
+[pt]
+Os cristais
+
+[en #e1153675b17bfd1f]
+[pt]
+O devorador de planetas

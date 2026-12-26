@@ -1,0 +1,343 @@
+# From ff4tay-recomp (https://github.com/ff4tay-pixel/ff4tay-recomp, GPL-3.0-or-later).
+
+[Hold]
+Paralyzes one enemy. Not bosses.
+Chance: 85% + Spirit/2. Cast: 1/4 turn.
+
+[Silence]
+Silences one or all enemies. Not bosses.
+Chance: 90% + Spirit/2. Cast: 1/2 turn.
+
+[Confuse]
+Confuses one enemy. Not bosses.
+Chance: 65% + Spirit/2. Cast: 1/4 turn.
+
+[Blink]
+One ally dodges the next 2 physical attacks.
+Instant.
+
+[Protect]
+-11% physical damage, up to -33% with 4 casts.
+One ally or all. Instant.
+
+[Shell]
+-11% magic damage, up to -33% with 4 casts.
+One ally or all. Instant.
+
+[Slow]
+Turns and casting take twice as long.
+One or all enemies. Cast: 1/4 turn.
+
+[Haste]
+The turn and cast gauges fill 50% faster.
+One ally. It doesn't add up. Cast: 1/4 turn.
+
+[Berserk]
+One ally attacks on their own: x1.5 physical damage.
+Cast: 1/4 turn.
+
+[Reflect]
+Sends most magic back. Not summons, Ninjutsu,
+Meteor or Quake. One ally. Instant.
+
+[Holy]
+Holy damage, power 85. One enemy.
+Cast: 3/4 turn.
+
+[Dispel]
+Takes off Protect, Shell, Haste, Slow, Blink, Reflect
+and Berserk (not bosses). Cast: 1/4 turn.
+
+[Libra]
+Shows an enemy's HP and then its weaknesses.
+Bosses only show ????/????. Instant.
+
+[Cure]
+Heals HP, power 4. One ally or all (shared).
+Damages the undead. Cast: 1/4 turn.
+
+[Cura]
+Heals HP, power 12. One ally or all (shared).
+Damages the undead. Cast: 1/4 turn.
+
+[Curaga]
+Heals HP, power 36. One ally or all (shared).
+Damages the undead. Cast: 1/4 turn.
+
+[Curaja]
+Heals HP, power 72. One ally or all (shared).
+In battle, on one: all the HP. Cast: 1/4 turn.
+
+[Esuna]
+Cures all the statuses of one ally, except KO,
+Float and Stop. Cast: 1/2 turn.
+
+[Raise]
+Revives one ally.
+Instant.
+
+[Arise]
+Revives one ally with full HP.
+Cast: 1/2 turn.
+
+[Mini]
+Causes or cures Mini. One or all. Not bosses.
+Chance: 50% + Spirit/2. Cast: 1 turn.
+
+[Teleport]
+Leaves the dungeon, or escapes from the battle.
+Instant.
+
+[Sight]
+Shows the mini-map. Not for battle.
+
+[Float]
+One ally or all float: Quake and other ground
+attacks miss them. Cast: 1/4 turn.
+
+[Toad]
+Causes or cures Toad. One or all. Not bosses.
+Chance: 50% + Intellect/2. Cast: 3/4 turn.
+
+[Pig]
+Causes or cures Pig. One or all. Not bosses.
+Chance: 10% + Intellect/2. Cast: 1 1/2 turns.
+
+[Warp]
+Goes back one floor. Not for battle.
+
+[Poison]
+Poisons one or all enemies. Not bosses.
+Cast: 1/4 turn.
+
+[Fire]
+Fire damage, power 4.
+One or all enemies (shared). Cast: 1/4 turn.
+
+[Fira]
+Fire damage, power 16.
+One or all enemies (shared). Cast: 3/4 turn.
+
+[Firaga]
+Fire damage, power 64.
+One or all enemies (shared). Cast: 1 turn.
+
+[Blizzard]
+Ice damage, power 4.
+One or all enemies (shared). Cast: 1/4 turn.
+
+[Blizzara]
+Ice damage, power 16.
+One or all enemies (shared). Cast: 3/4 turn.
+
+[Blizzaga]
+Ice damage, power 64.
+One or all enemies (shared). Cast: 1 turn.
+
+[Thunder]
+Lightning damage, power 4.
+One or all enemies (shared). Cast: 1/4 turn.
+
+[Thundara]
+Lightning damage, power 16.
+One or all enemies (shared). Cast: 3/4 turn.
+
+[Thundaga]
+Lightning damage, power 64.
+One or all enemies (shared). Cast: 1 turn.
+
+[Bio]
+Damage, power 32, and then Sap: 2 HP, 20 times.
+One or all enemies (shared). Instant.
+
+[Tornado #39]
+Leaves one enemy with 10 HP or less. Not bosses.
+Chance: 75% + Intellect/2. Cast: 1/2 turn.
+
+[Quake]
+Damage to all enemies, power 50, not shared.
+Misses those who float. Cast: 1/2 turn.
+
+[Sleep]
+Puts one or all enemies to sleep. Not bosses.
+Chance: 50% + Intellect/2. Cast: 3/4 turn.
+
+[Break]
+Petrifies one or all enemies. Not bosses.
+Chance: 30% + Intellect/2. Cast: 1/2 turn.
+
+[Death]
+Kills one enemy. Not bosses.
+Chance: 60% + Intellect/2. Cast: 1 1/4 turns.
+
+[Stop]
+Stops the time of one enemy. Not bosses.
+Chance: 80% + Intellect/2. Cast: 1/2 turn.
+
+[Drain #45]
+Steals HP from one enemy, power 5.
+The undead steal yours. Cast: 3/4 turn.
+
+[Osmose #46]
+Steals MP from one enemy, power 4.
+Cast: 1 1/4 turns.
+
+[Meteor #47]
+Damage to all enemies, power 150, not shared.
+Ignores Reflect. Cast: 2 1/2 turns.
+
+[Flare #48]
+Damage to one enemy, power 100.
+No element. Cast: 1/2 turn.
+
+[Goblin]
+Goblin Punch: damage to one enemy, power 2.
+Instant.
+
+[Bomb]
+Self-Destruct: fire damage to one enemy,
+power 40. Instant.
+
+[Cockatrice]
+Petrify Beak: petrifies one enemy. Not bosses.
+Cast: 1/2 turn.
+
+[Mindflayer]
+Mind Blast: damage to one enemy, power 24,
+and Paralyze. Not bosses. Instant.
+
+[Chocobo]
+Chocobo Kick: damage to one enemy, power 10.
+Cast: 3/4 turn.
+
+[Shiva]
+Diamond Dust: ice damage to all enemies,
+power 20, not shared. Cast: 1 turn.
+
+[Ramuh]
+Judgment Bolt: lightning damage to all enemies,
+power 20, not shared. Cast: 1 turn.
+
+[Ifrit]
+Hellfire: fire damage to all enemies,
+power 20, not shared. Cast: 1 turn.
+
+[Titan]
+Gaia's Wrath: damage to all enemies, power 40,
+not shared. Floating: no effect. Cast: 1 turn.
+
+[Dragon]
+Radiant Breath: holy damage to all enemies,
+power 30, not shared. Cast: 1 turn.
+
+[Sylph]
+Whispering Wind: damage to one enemy, power 30,
+that heals the party (shared). Cast: 1/4 turn.
+
+[Odin]
+Zantetsuken: kills all enemies (not bosses). Chance:
+32%, or up to 80% by level. Cast: 1/2 turn.
+
+[Leviathan]
+Tidal Wave: damage to all enemies, power 90,
+not shared. No element. Cast: 3/4 turn.
+
+[Asura]
+Asura's Boon, for all allies. One of the three:
+heal (40), Protect or Raise. Cast: 1/4 turn.
+
+[Bahamut]
+Megaflare: damage to all enemies, power 120,
+not shared. No element. Cast: 1 1/4 turns.
+
+[Comet]
+Damage to all enemies, power 20, not shared.
+Instant.
+
+[Fireburst]
+Damage to all enemies, power 30, not shared.
+Instant.
+
+[Blast]
+Fire damage to all enemies, power 48, not shared.
+Cast: 1/2 turn.
+
+[Frost]
+Ice damage to all enemies, power 48, not shared.
+Cast: 1/2 turn.
+
+[Blitz]
+Lightning damage to all enemies, power 48, not shared.
+Cast: 1/2 turn.
+
+[Smoke]
+Escapes from the battle.
+Instant.
+
+[Shadowbind]
+Paralyzes one enemy. Not bosses.
+Chance: 75% + Intellect/2. Instant.
+
+[Mirage]
+You dodge the next 2 physical attacks.
+Instant.
+
+[Fire?]
+Fire damage, power 2.
+One or all enemies (shared). Cast: 1/4 turn.
+
+[Blizzard?]
+Ice damage, power 2.
+One or all enemies (shared). Cast: 1/4 turn.
+
+[Thunder?]
+Lightning damage, power 2.
+One or all enemies (shared). Cast: 1/4 turn.
+
+[Flame]
+Fire damage, power 12.
+One or all enemies (shared). Cast: 1/4 turn.
+
+[Flood]
+Ice damage to all enemies, power 6, not shared.
+Cast: 1/4 turn.
+
+[Shock]
+Lightning damage, power 12.
+One or all enemies (shared). Cast: 1/4 turn.
+
+[Gale]
+Wind damage, power 12.
+One or all enemies (shared). Cast: 1/4 turn.
+
+[Heal Pill]
+Heals the HP of one ally, power 24.
+Depends on Intellect. Cast: 1/2 turn.
+
+[Heal Salve]
+Heals the HP of one ally, power 54.
+Depends on Intellect. Cast: 1/4 turn.
+
+[Restore Weed]
+One ally: cures Paralyze, Sleep, Confuse,
+Blind and Poison. Cast: 1/2 turn.
+
+[Smelling Salts]
+Revives one ally.
+Cast: 1/4 turn.
+
+[Tremor]
+Damage to all enemies, power 48, not shared.
+Misses those who float. Cast: 1/2 turn.
+
+[Flash]
+Blinds one or all enemies. Not bosses.
+Chance: 50% + Intellect/2. Cast: 1/4 turn.
+
+[Stealth Kill]
+Kills one enemy. Not bosses.
+Chance: 50% + Intellect/2. Cast: 3/4 turn.
+
+[Payback Wave]
+Damage to one enemy: about the HP that you
+have lost. Not bosses. Cast: 1/4 turn.

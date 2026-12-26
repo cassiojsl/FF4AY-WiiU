@@ -1,0 +1,1683 @@
+# Magic and what the enemies do: name, description, and the same for a narrow window.
+# Each text of the game is after [en], and the Spanish one after [es], with the same line breaks the game shows.
+# [en 63] is only for text number 63 of the list, when the same English word needs another translation there.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #669b18c6d2d9c95b]
+[es]
+Nada
+
+[en #6e397a59729bbafb]
+[es]
+Vacío
+
+[en #6ab6f7d87fdbe998]
+[es]
+Inmovilizar
+
+[en #6709fb862bdad998]
+[es]
+Causa Parálisis
+
+[en #68395a4c26a9e8ac]
+[es]
+Silencio
+
+[en #ea02a3c85537df4b]
+[es]
+Causa Silencio
+
+[en #c63de4dbd417fc7e]
+[es]
+Confusión
+
+[en #536ed29f0ac472f1]
+[es]
+Causa Confusión
+
+[en #18fb880d1c6cbce9]
+[es]
+Imagen
+
+[en #5ed48be2607dd391]
+[es]
+Crea dobles ilusorios que engañan al enemigo
+
+[en #25c5cd31ad6a78b1]
+[es]
+Crea dobles
+ilusorios que
+engañan al enemigo
+
+[en #944471c4390e16ac]
+[es]
+Coraza
+
+[en #0b9848285dad66e1]
+[es]
+Crea una cortina mágica que aumenta la defensa
+
+[en #0139f05cef5c49a9]
+[es]
+Crea una cortina
+mágica que
+aumenta la defensa
+
+[en #0ce8eeaf9aa0c421]
+[es]
+Escudo
+
+[en #241b816159cb164e]
+[es]
+Crea una cortina mágica que aumenta la defensa
+mágica
+
+[en #bae730d77ebe5a78]
+[es]
+Crea una cortina
+mágica que
+aumenta la defensa
+mágica
+
+[en #919e1424f589c498]
+[es]
+Freno
+
+[en #982a45b8d4bb67fd]
+[es]
+Ralentiza el paso del tiempo
+
+[en #fd4adf6c36e60fd7]
+[es]
+Ralentiza el paso
+del tiempo
+
+[en #6d1530cfbb315190]
+[es]
+Prisa
+
+[en #78971080659defa8]
+[es]
+Acelera el paso del tiempo
+
+[en #15fb28064739a90a]
+[es]
+Acelera el paso del
+tiempo
+
+[en #5c693a8ba90502ed]
+[es]
+Furia
+
+[en #f01ca64c45b8726e]
+[es]
+Causa Furia
+
+[en #11cd6f152881edaa]
+[es]
+Espejo
+
+[en #0124ea3a3235991f]
+[es]
+Crea una barrera que refleja la magia
+
+[en #34556f70649697f7]
+[es]
+Crea una barrera
+que refleja la magia
+
+[en #6ab704d87fdbffaf]
+[es]
+Sanctus
+
+[en #1ea29f279939b946]
+[es]
+Ataca con poder sagrado
+
+[en #f623d0143abb1268]
+[es]
+Ataca con poder
+sagrado
+
+[en #f7ff9f5f8b5a4df4]
+[es]
+Antimagia
+
+[en #81215126d338db0d]
+[es]
+Elimina los efectos de la magia
+
+[en #0c4b4f74518bf8c9]
+[es]
+Elimina los efectos
+de la magia
+
+[en #544f4eb53141b5c1]
+[es]
+Libra
+
+[en #8286e3cfd9a05ad0]
+[es]
+Muestra los PV y el punto débil del enemigo
+
+[en #1b4dec44fdfe3628]
+[es]
+Muestra los PV y el
+punto débil del
+enemigo
+
+[en #7723829cae521630]
+[es]
+Cura
+
+[en #6dfd05b4c5f6a9ed]
+[es]
+Recupera unos pocos PV
+
+[en #b330a2317a624551]
+[es]
+Recupera unos
+pocos PV
+
+[en #7723869cae521cfc]
+[es]
+Cura+
+
+[en #4c566a3f0629ad69]
+[es]
+Recupera bastantes PV
+
+[en #7d201b26cfbc2845]
+[es]
+Recupera bastantes
+PV
+
+[en #af7d3b4ef3b96100]
+[es]
+Cura++
+
+[en #ef4c35b80d7c7089]
+[es]
+Recupera muchos PV
+
+[en #0fbb3e57f54ae339]
+[es]
+Recupera muchos
+PV
+
+[en #af6c3f4ef3aaf499]
+[es]
+Cura+++
+
+[en #d22b6ebfb952ccf3]
+[es]
+Recupera muchísimos PV
+
+[en #3928c99caa77aa23]
+[es]
+Recupera
+muchísimos PV
+
+[en #949df64f67d27c7d]
+[es]
+Esna
+
+[en #a1d2348a17c6a40b]
+[es]
+Cura todos los estados alterados menos KO
+
+[en #f6edccaf5230641f]
+[es]
+Cura todos los
+estados alterados
+menos KO
+
+[en #2b8f367832d6a903]
+[es]
+Lázaro
+
+[en #a09327080c01ac8a]
+[es]
+Cura KO
+
+[en #c902b2c1bdd57b51]
+[es]
+Lázaro+
+
+[en #73e31fcd4cba6902]
+[es]
+Cura KO y recupera todos los PV
+
+[en #0abc82f3d25a9e14]
+[es]
+Cura KO y
+recupera todos los
+PV
+
+[en #04dc22aea8ff66da]
+[es]
+Mini
+
+[en #9e8d09e902818b0e]
+[es]
+Causa o cura Mini
+
+[en #09463f99d088b23c]
+[es]
+Causa o cura Mini
+
+[en #5fcca28d2423539e]
+[es]
+Teletransporte
+
+[en #b5e75844b846a546]
+[es]
+Permite escapar de una mazmorra o de la batalla
+
+[en #f6df71378375e7b2]
+[es]
+Permite escapar de
+una mazmorra o
+de la batalla
+
+[en #9bb102b5a29969de]
+[es]
+Vista
+
+[en #8d7344cc0919dd95]
+[es]
+Muestra el minimapa
+
+[en #4f89c0883c6db745]
+[es]
+Muestra el
+minimapa
+
+[en #b64f4a0accc8a8c5]
+[es]
+Levitar
+
+[en #36c29cce7b5f20d1]
+[es]
+Permite flotar en el aire
+
+[en #570825a30c4e180b]
+[es]
+Permite flotar en el
+aire
+
+[en #5a5dfdfb3a023201]
+[es]
+Sapo
+
+[en #581fa4ad9303d03d]
+[es]
+Causa o cura Sapo
+
+[en #fb574769d982b673]
+[es]
+Causa o cura Sapo
+
+[en #8db88f19f4190bcf]
+[es]
+Cerdo
+
+[en #c8602db5965baaf3]
+[es]
+Causa o cura Cerdo
+
+[en #9c9dc0dd70a378cd]
+[es]
+Causa o cura Cerdo
+
+[en #88c7ac022d5ab30f]
+[es]
+Salto atrás
+
+[en #23dd14f0eb590df8]
+[es]
+Retrocede un piso
+
+[en #23ca9bb4783bfaae]
+[es]
+Retrocede un piso
+
+[en #706d8041da75a171]
+[es]
+Veneno
+
+[en #795df9012b5b75b8]
+[es]
+Causa Veneno
+
+[en #d19ef684ee6b5c99]
+[es]
+Piro
+
+[en #1a194dfc6b2dd121]
+[es]
+Ataca con fuego
+
+[en #d19efa84ee6b6365]
+[es]
+Piro+
+
+[en #048ab6d60c8fb22f]
+[es]
+Ataca con un fuego potente
+
+[en #48c9539240a61ca5]
+[es]
+Ataca con un fuego
+potente
+
+[en #721c488a2e00ffe5]
+[es]
+Piro++
+
+[en #fb6026cb15054fd5]
+[es]
+Ataca con un fuego devastador
+
+[en #2beaa6387d060767]
+[es]
+Ataca con un fuego
+devastador
+
+[en #9ce3ad4f9c6b38a7]
+[es]
+Hielo
+
+[en #91446115323b4547]
+[es]
+Ataca con hielo
+
+[en #9ce3a84f9c6b3028]
+[es]
+Hielo+
+
+[en #88f885ab983fc745]
+[es]
+Ataca con un hielo potente
+
+[en #06ccfe687e731553]
+[es]
+Ataca con un hielo
+potente
+
+[en #9d247c4f9ca27c59]
+[es]
+Hielo++
+
+[en #b9cfd1a1532d6763]
+[es]
+Ataca con un hielo devastador
+
+[en #c990b50ea92345cd]
+[es]
+Ataca con un hielo
+devastador
+
+[en #20d92a1596fe5411]
+[es]
+Electro
+
+[en #6719949892eaf08d]
+[es]
+Ataca con rayos
+
+[en #879fd630576dae4b]
+[es]
+Ataca con rayos
+
+[en #f3429eafa6ddcadc]
+[es]
+Electro+
+
+[en #f28d6186b0bfed07]
+[es]
+Ataca con rayos potentes
+
+[en #0165c56b53f26739]
+[es]
+Ataca con rayos
+potentes
+
+[en #f2fb82afa6a198a5]
+[es]
+Electro++
+
+[en #8bc3757bb4dedc49]
+[es]
+Ataca con rayos devastadores
+
+[en #e6add06840ac3a41]
+[es]
+Ataca con rayos
+devastadores
+
+[en #165d3919b108ec51]
+[es]
+Bio
+
+[en #69d620b07f0b511e]
+[es]
+Ataca con bacterias
+
+[en #95e91846ed2fc354]
+[es]
+Ataca con bacterias
+
+[en #b2d3f469f6239fea]
+[es]
+Tornado
+
+[en #16cfd8853731295b]
+[es]
+Crea un tornado y causa un daño casi mortal
+
+[en #dcd0ade6a095d7cb]
+[es]
+Crea un tornado y
+causa un daño casi
+mortal
+
+[en #a37dd275e1c0f8be]
+[es]
+Seísmo
+
+[en #f7c0fca8b9f4ed6a]
+[es]
+Provoca un terremoto y causa daño
+
+[en #3e14a2daf1b92a7a]
+[es]
+Provoca un
+terremoto y causa
+daño
+
+[en #503cbccd6a5cdea8]
+[es]
+Sueño
+
+[en #06b9487cca989593]
+[es]
+Causa Sueño
+
+[en #501040845af84498]
+[es]
+Piedra
+
+[en #1e0d865b588822f1]
+[es]
+Causa Piedra
+
+[en #b05f8bdc266380cd]
+[es]
+Muerte
+
+[en #b2b11929cb26274b]
+[es]
+Causa KO al instante
+
+[en #2477ac328c259ea1]
+[es]
+Causa KO al
+instante
+
+[en #d9ad53251f2330a5]
+[es]
+Paro
+
+[en #f2c4dbb9fb2b8b38]
+[es]
+Detiene el tiempo e impide moverse al objetivo
+
+[en #3eca15f737c5ca30]
+[es]
+Detiene el tiempo e
+impide moverse al
+objetivo
+
+[en #d633852f7fd73319]
+[es]
+Drenaje
+
+[en #a3e4ce563625e890]
+[es]
+Absorbe PV
+
+[en #65ae51f2aa00675f]
+[es]
+Aspir
+
+[en #a3f5ac56363421fd]
+[es]
+Absorbe PM
+
+[en #bf888bf521c1e0d9]
+[es]
+Meteo
+
+[en #cf3b632e62f0c1a0]
+[es]
+Invoca meteoritos que causan daño
+
+[en #ab60c1f9405e419e]
+[es]
+Invoca meteoritos
+que causan daño
+
+[en #2e0d830b102d1457]
+[es]
+Fulgor
+
+[en #3cd23ba694a5527c]
+[es]
+Ataca con energía térmica
+
+[en #cd5c6d5f3b0946ae]
+[es]
+Ataca con energía
+térmica
+
+[en #d93c7f59a075765e]
+[es]
+Goblin
+
+[en #e06a866ed48c6060]
+[es]
+Invoca a Goblin
+
+[en #d72decfbc54e87dd]
+[es]
+Invoca a Goblin
+
+[en #f7c3d7a7c824f7b1]
+[es]
+Bomba
+
+[en #bf44180381515e9f]
+[es]
+Invoca a Bomba
+
+[en #20b23464b4a211c2]
+[es]
+Invoca a Bomba
+
+[en #31ae69b6c87992f5]
+[es]
+Cocatriz
+
+[en #bbf655621ffd2eaf]
+[es]
+Invoca a Cocatriz
+
+[en #ca183d8a98040af8]
+[es]
+Invoca a Cocatriz
+
+[en #9fb534c7eea8a51e]
+[es]
+Azotamentes
+
+[en #a07bb37cdd23f914]
+[es]
+Invoca a Azotamentes
+
+[en #91705ae1b6fa7ff7]
+[es]
+Invoca a
+Azotamentes
+
+[en #e1e76b12264c9976]
+[es]
+Chocobo
+
+[en #9560e66b60b424c4]
+[es]
+Invoca a Chocobo
+
+[en #8283f292383d193b]
+[es]
+Invoca a Chocobo
+
+[en #e90349af85f0eb28]
+[es]
+Shiva
+
+[en #cf431a0d88f59a0d]
+[es]
+Invoca a Shiva
+
+[en #0ab0797820b93bbe]
+[es]
+Ramuh
+
+[en #3dd32bd3b7c634f3]
+[es]
+Invoca a Ramuh
+
+[en #e149b7b3aa9decc1]
+[es]
+Ifrit
+
+[en #a3893c00345a0bd4]
+[es]
+Invoca a Ifrit
+
+[en #9a1cf7d27e55c2f9]
+[es]
+Titan
+
+[en #298abc2833424fd8]
+[es]
+Invoca a Titan
+
+[en #596d66b5f7a4973e]
+[es]
+Dragón
+
+[en #c5fc5e84cf143491]
+[es]
+Invoca a Dragón
+
+[en #2d43ec3d9cc099d7]
+[es]
+Sílfide
+
+[en #5ab5e88aaf056a7a]
+[es]
+Invoca a Sílfide
+
+[en #881964c09d38a511]
+[es]
+Odin
+
+[en #7ac68b0b64d5942e]
+[es]
+Invoca a Odin
+
+[en #18a5b02efbc9a0e9]
+[es]
+Leviathan
+
+[en #3c839a1cdbdade08]
+[es]
+Invoca a Leviathan
+
+[en #a466b573226b510e]
+[es]
+Invoca a Leviathan
+
+[en #5b5b6ecce1ce1a5d]
+[es]
+Asura
+
+[en #c58bf6e5f7640e44]
+[es]
+Invoca a Asura
+
+[en #873e775cfb520aef]
+[es]
+Bahamut
+
+[en #b390f97eb63b0e82]
+[es]
+Invoca a Bahamut
+
+[en #2d2273f48ff959ef]
+[es]
+Cometa
+
+[en #6f7138e52fe16b02]
+[es]
+Versión menos potente de Meteo
+
+[en #4d818437d92c4ae0]
+[es]
+Versión menos
+potente de Meteo
+
+[en #c8772d973402937d]
+[es]
+Explosión ígnea
+
+[en #c0f575224f7d9802]
+[es]
+Versión menos potente de Fulgor
+
+[en #86ecc169bb411814]
+[es]
+Versión menos
+potente de Fulgor
+
+[en #5e06bf0d4375bcb9]
+[es]
+Ignición
+
+[en #ed2a017f33ed011c]
+[es]
+Crea un fuego destructor que ataca a varios
+enemigos
+
+[en #d77e7afb8dd0fa9a]
+[es]
+Crea un fuego
+destructor que
+ataca a varios
+enemigos
+
+[en #664479b7f5b1048d]
+[es]
+Escarcha
+
+[en #7de4d8ef24cab8ce]
+[es]
+Crea un hielo destructor
+
+[en #d4e2cda52be4f394]
+[es]
+Crea un hielo
+destructor
+
+[en #191d7f0d1c899404]
+[es]
+Relámpago
+
+[en #488ec1e337f72bd2]
+[es]
+Crea rayos destructores que atacan a varios
+enemigos
+
+[en #2bf9a3db95c9a8cc]
+[es]
+Crea rayos
+destructores que
+atacan a varios
+enemigos
+
+[en #e6982bd921a6a106]
+[es]
+Humo
+
+[en #b25f6d1d53309036]
+[es]
+Permite huir de la batalla tras una cortina de
+humo
+
+[en #356b7af0e02fbe42]
+[es]
+Permite huir de la
+batalla tras una
+cortina de humo
+
+[en #254e5b7db1af5dfa]
+[es]
+Atasombras
+
+[en #38447398c5ac1a29]
+[es]
+Impide moverse a un objetivo
+
+[en #8f77efe84dd83d93]
+[es]
+Impide moverse a
+un objetivo
+
+[en #9c4198f4c2b2c5e2]
+[es]
+Espejismo
+
+[en #7720d373e5e733c3]
+[es]
+Flechas mágicas
+
+[en #351c1bd86108da7b]
+[es]
+Curar
+
+[en #c2e25e5ee8484a29]
+[es]
+Basna
+
+[en #7fb1ffe635e0ae30]
+[es]
+Antídoto
+
+[en #3781add4774e96b3]
+[es]
+Daga danzante
+
+[en #af9f43551419a706]
+[es]
+Puño goblin
+
+[en #3848ee5454aefcc4]
+[es]
+Autodestrucción
+
+[en #6935e4359aac16bb]
+[es]
+Pico pétreo
+
+[en #23a924647df4987b]
+[es]
+Onda mental
+
+[en #5ad5c0ccbb4df7fc]
+[es]
+Patada chocobo
+
+[en #2aba6b0070bdc3a5]
+[es]
+Polvo de diamantes
+
+[en #93ba82e829b931b4]
+[es]
+Rayo del juicio
+
+[en #daadf3a20da5e29a]
+[es]
+Llamas del infierno
+
+[en #3bc88f9bfa658d25]
+[es]
+Furia de Gaia
+
+[en #db920dc7aad053ce]
+[es]
+Aliento radiante
+
+[en #910c70bf979d07d3]
+[es]
+Viento susurrante
+
+[en #98eee9821441717b]
+[es]
+Zantetsuken
+
+[en #dc12c344b819b0c0]
+[es]
+Maremoto
+
+[en #864b5dcdcc9da977]
+[es]
+Gracia de Asura
+
+[en #b85630b9d434afb1]
+[es]
+Megafulgor
+
+[en #fd98e331d52ccec5]
+[es]
+Meteo doble
+
+[en #b2ea247999959d67]
+[es]
+Monstruo 015
+
+[en #b2ea257999959f1a]
+[es]
+Monstruo 016
+
+[en #b5b6867e05e383f8]
+[es]
+Mirada
+
+[en #a86b5cdcae0a0512]
+[es]
+Desintegrador
+
+[en #91b2ff24f59bfcf3]
+[es]
+Bofetada
+
+[en #ef62f93ae91ec6ad]
+[es]
+Escamas aladas
+
+[en #b05c063c89d598b8]
+[es]
+Ojeada
+
+[en #75396022488944e1]
+[es]
+Seducir
+
+[en #5b7ee3da4bc6a0fd]
+[es]
+Lengua
+
+[en #c34b493c355f12d5]
+[es]
+Maldición
+
+[en #f39912f9a78aca91]
+[es]
+Toque pétreo
+
+[en #037cf073608cdae4]
+[es]
+Condena
+
+[en #a07454a7967ee5c8]
+[es]
+Pico
+
+[en #915ac4e59ce07ea9]
+[es]
+Mirada pétrea
+
+[en #7eaad1d7f0d5fef2]
+[es]
+Abrazo
+
+[en #c3f10a4a4af82b4a]
+[es]
+Mal aliento
+
+[en #49534419cd9c812a]
+[es]
+Maleficio
+
+[en #9d2b1c5b20cc42f6]
+[es]
+Constricción
+
+[en #8e925feeca661e37]
+[es]
+Giro
+
+[en #865b3a69174bc45a]
+[es]
+Torsión dimensional
+
+[en #cff4b9aa9d60c82a]
+[es]
+Niebla helada
+
+[en #a369885472f6af4e]
+[es]
+Gran explosión
+
+[en #b0ef7ca4a7ec4c4b]
+[es]
+Elegía maldita
+
+[en #71784fe92474f910]
+[es]
+Frío paralizante
+
+[en #ef2f0569f076a60d]
+[es]
+Gas somnífero
+
+[en #ab2ae4cff8b2baec]
+[es]
+Gas venenoso
+
+[en #1d2ae37d480c4f87]
+[es]
+Láser penetrante
+
+[en #e0a6a735a2ad693a]
+[es]
+Colmillo negro
+
+[en #f2e82b04a4fad01e]
+[es]
+Agujero negro
+
+[en #320f7b54e63bc50d]
+[es]
+Samba de flan
+
+[en #ef51b4f1b5f49982]
+[es]
+Novena dimensión
+
+[en #d81cfadb4adf75a9]
+[es]
+Vorágine
+
+[en #2655478e83f7b28e]
+[es]
+Radiación electromagnética
+
+[en #518fa734cdafa9a5]
+[es]
+Explosión en cadena
+
+[en #981d06cfd37c51e1]
+[es]
+Eclosión
+
+[en #3ad6ad1a97ed08f6]
+[es]
+Sanguijuela
+
+[en #26f91b6796e33111]
+[es]
+Restaurar
+
+[en #f42f649dadfb0325]
+[es]
+Big Bang
+
+[en #47333f169d27db3e]
+[es]
+Festín de sangre
+
+[en #094a4aa7d2212307]
+[es]
+Bilis
+
+[en #d8f6d15977b8754b]
+[es]
+Polen
+
+[en #55203100b0614174]
+[es]
+Aplastar
+
+[en #cd93bdcb7863611a]
+[es]
+Alarma
+
+[en #7552eba84af2d5da]
+[es]
+Invocar
+
+[en #ff5bb7742c2896c8]
+[es]
+Objetivo
+
+[en #03114de0262a636a]
+[es]
+Explosión atómica
+
+[en #edb94c5fed0ad2d0]
+[es]
+Retirada
+
+[en #a0745aa7967eeffa]
+[es]
+Rayo láser
+
+[en #fdb992bc40749adf]
+[es]
+Objeto 199
+
+[en #5de7ba0d435b03ab]
+[es]
+Llamarada
+
+[en #73021988c271f1cf]
+[es]
+Ráfaga helada
+
+[en #322356b984a8fa0a]
+[es]
+Centella
+
+[en #1d88ffd02dee5d05]
+[es]
+Rayo
+
+[en #46a6a941c1193769]
+[es]
+Aliento oscuro
+
+[en #c7502188a0553f69]
+[es]
+Tormenta de hielo
+
+[en #f971293125278ee8]
+[es]
+Tsunami
+
+[en #c6ec4530f4c182a1]
+[es]
+Torbellino
+
+[en #d39b7cf79a87268c]
+[es]
+Láser
+
+[en #1529f70cb4c47400]
+[es]
+Terremoto
+
+[en #7519ba2cc2a1530f]
+[es]
+Lanzallamas
+
+[en #0b348ce38aa08195]
+[es]
+Rayos térmicos
+
+[en #51728eb71f0a4d04]
+[es]
+Infierno
+
+[en #0af5656b2e1f2a43]
+[es]
+Agujas
+
+[en #ad8391e124a115cf]
+[es]
+Pinzas
+
+[en #b2ed25799997d4f1]
+[es]
+Monstruo 000
+
+[en #80908076f581f5cf]
+[es]
+Regenerar
+
+[en #1ab6b466794aea50]
+[es]
+Autolázaro
+
+[en #db3f5255e45f8763]
+[es]
+Fragmento de bomba
+
+[en #681a74d1406375be]
+[es]
+Brazo de bomba
+
+[en #3b3cd2502ab10720]
+[es]
+Viento antártico
+
+[en #87af0a5df25520a1]
+[es]
+Viento ártico
+
+[en #14a1c71f08835b7e]
+[es]
+Ira de Zeus
+
+[en #dc2fba5289f6b741]
+[es]
+Ira celestial
+
+[en #4e17590680bbd0a9]
+[es]
+Polvo estelar
+
+[en #9e661d1aeff45b7b]
+[es]
+Beso de Lilith
+
+[en #0a9da3864bdf780d]
+[es]
+Colmillo de vampiro
+
+[en #80ba970f70b545d9]
+[es]
+Vino de Baco
+
+[en #a71fec5d4046714b]
+[es]
+Sandalias de Hermes
+
+[en #46280f300a8fac63]
+[es]
+Reloj de bronce
+
+[en #4caff608f7a95ee2]
+[es]
+Reloj de plata
+
+[en #4cf3c32b57f93579]
+[es]
+Reloj de oro
+
+[en #b87f53a7accc3245]
+[es]
+Seda de araña
+
+[en #a1e024dc1ef9fe57]
+[es]
+Señuelo
+
+[en #92fee2ecbfc184f2]
+[es]
+Colmillo rojo
+
+[en #e3ff279bfa984884]
+[es]
+Colmillo blanco
+
+[en #f40769c1ff0df18d]
+[es]
+Colmillo azul
+
+[en #6fa654fa57516381]
+[es]
+Cortina de luz
+
+[en #71fbb5a5c8d691c8]
+[es]
+Núcleo de bomba
+
+[en #14dc88e536825ee1]
+[es]
+Cortina lunar
+
+[en #72117f5d6037033d]
+[es]
+Campana muda
+
+[en #8b15302cc221be65]
+[es]
+Tambor de Gaia
+
+[en #f2e6f3bb262537e9]
+[es]
+Cristal
+
+[en #cc0dae9d38a89764]
+[es]
+Bigote de coeurl
+
+[en #20b93564b4a83223]
+[es]
+Libro de invocación
+
+[en #d1611731af646640]
+[es]
+Bestiario
+
+[en #368541daf0ba3c20]
+[es]
+Despertador
+
+[en #525de0712ea3e650]
+[es]
+Cuerno de unicornio
+
+[en #7866bc9bf27c602a]
+[es]
+Poción
+
+[en #7d7835dd3bb4be9a]
+[es]
+Poción alta
+
+[en #255697a5826e57d1]
+[es]
+Poción X
+
+[en #203bc055ff776f0b]
+[es]
+Éter
+
+[en #6bc5c968ca282a02]
+[es]
+Éter seco
+
+[en #20bbf15993e1222a]
+[es]
+Elixir
+
+[en #bf3e679118b972b0]
+[es]
+Pluma de fénix
+
+[en #ef37215e254d75d6]
+[es]
+Aguja de oro
+
+[en #265bbfa1c3b5612f]
+[es]
+Beso de doncella
+
+[en #c24b21b17b4dc7aa]
+[es]
+Mazo
+
+[en #22f499d2dcb93796]
+[es]
+Ración dietética
+
+[en #88e7d6ee06eb8538]
+[es]
+Hierbas de eco
+
+[en #5fc22fdbe11533a0]
+[es]
+Colirio
+
+[en #c17596b1a5d65617]
+[es]
+Antídoto
+
+[en #1f152e00912ee85b]
+[es]
+Cruz
+
+[en #b7441e10ef13388d]
+[es]
+Remedio
+
+[en #ba52c27e5c887ba7]
+[es]
+Megaelixir
+
+[en #9c7989e1206e6e12]
+[es]
+¿Piro?
+
+[en #dc873d120dcf32fe]
+[es]
+¿Ataca? con fuego
+
+[en #e6eb7cacb80d6130]
+[es]
+¿Ataca? con fuego
+
+[en #02181646ca312a48]
+[es]
+¿Hielo?
+
+[en #9c05f5f9f662ba7c]
+[es]
+¿Ataca? con hielo
+
+[en #e3fb99d65352178e]
+[es]
+¿Ataca? con hielo
+
+[en #cf56b0af92290a2a]
+[es]
+¿Electro?
+
+[en #4afaa702661ad318]
+[es]
+¿Ataca? con rayos
+
+[en #c8d17ce41290ef76]
+[es]
+¿Ataca? con rayos
+
+[en #2dd3730b0ffb80e0]
+[es]
+Llama
+
+[en #d0321a5c5d61391f]
+[es]
+Crea fuego para atacar a un enemigo
+
+[en #05b9f519a0cd4599]
+[es]
+Crea fuego para
+atacar a un
+enemigo
+
+[en #b67f660accf1fc1b]
+[es]
+Inundación
+
+[en #32666fd749da6549]
+[es]
+Crea un tsunami
+
+[en #b6172daf69658df1]
+[es]
+Descarga
+
+[en #fc17d4cb28397d7f]
+[es]
+Crea rayos para atacar a un enemigo
+
+[en #f06abed58ff6796f]
+[es]
+Crea rayos para
+atacar a un
+enemigo
+
+[en #b56b8a7e05a39f4a]
+[es]
+Vendaval
+
+[en #99b31a0a89d81981]
+[es]
+Crea un vendaval
+
+[en #5b1e00bfed0049ee]
+[es]
+Píldora curativa
+
+[en #5b0a91acefeb7b30]
+[es]
+Recupera unos pocos PV
+
+[en #3469c90f6346bbf0]
+[es]
+Recupera unos
+pocos PV
+
+[en #572c2c007baea096]
+[es]
+Ungüento curativo
+
+[en #e90036036e3ab346]
+[es]
+Recupera bastantes PV
+
+[en #271f7f20c077ae82]
+[es]
+Recupera bastantes
+PV
+
+[en #78b8f12accb712fa]
+[es]
+Hierba curativa
+
+[en #dc80ad3e17a897bf]
+[es]
+Cura algunos estados alterados
+
+[en #f6abfaf91aa4985d]
+[es]
+Cura algunos
+estados alterados
+
+[en #4766bddda1697049]
+[es]
+Sales aromáticas
+
+[en #2bd91f3d6fab787d]
+[es]
+Fulgor N
+
+[en #d3a35a16b43b2059]
+[es]
+Fulgor F
+
+[en #66df10aee92415c6]
+[es]
+Explosión mágica
+
+[en #9dec72c49c221910]
+[es]
+Aliento venenoso
+
+[en #022e0a93a00a2d9c]
+[es]
+Temblor
+
+[en #0263a62c23b7638f]
+[es]
+Provoca un terremoto
+
+[en #57c1bbf4300cd701]
+[es]
+Provoca un
+terremoto
+
+[en #2e109c0b102f74a9]
+[es]
+Destello
+
+[en #f4b404d658dc951f]
+[es]
+Causa Ceguera
+
+[en #02c7dc1890273304]
+[es]
+Muerte sigilosa
+
+[en #fb1d92b3d576c132]
+[es]
+Causa un daño mortal de un solo golpe
+
+[en #a3faa0740cf8c8f2]
+[es]
+Causa un daño
+mortal de un solo
+golpe
+
+[en #d01a8160677ea013]
+[es]
+Onda vengativa
+
+[en #21fd1dd1a6540e40]
+[es]
+Cuantos menos PV tiene quien la lanza, mayor es el
+daño
+
+[en #dfc70f74da63a0f6]
+[es]
+Cuantos menos PV
+tiene quien la lanza,
+mayor es el daño
+
+[en #6641726c475f31a5]
+[es]
+Prisa menor
+
+[en #601950b3e03f439a]
+[es]
+Esna de mariposa ninja
+
+[en #288b9f887bcd94e5]
+[es]
+Mirada paralizante
+
+[en #75e8989f6307155b]
+[es]
+Cerdo 100%
+
+[en #a97b6047388b0f10]
+[es]
+Convierte al objetivo en cerdo o lo devuelve a la
+normalidad
+
+[en #95d00395e8cae240]
+[es]
+Convierte al
+objetivo en cerdo o
+lo devuelve a la
+normalidad
+
+[en #f9e57fe3bbd1db9a]
+[es]
+Confusión 100%
+
+[en #c8cae5e7b1d8eebb]
+[es]
+Confunde al objetivo
+
+[en 256 #c8cae5e7b1d8eebb]
+[es]
+Confunde al
+objetivo
+
+[en #1430b1938a08be0c]
+[es]
+Parálisis 100%
+
+[en #0e1a407ce0527b6a]
+[es]
+Paraliza al objetivo
+
+[en #1b21b71de7fb2e00]
+[es]
+Silencio 100%
+
+[en #8c9ee537a0042ead]
+[es]
+Silencia al objetivo
+
+[en #3662cb8e41510dc1]
+[es]
+Furia 100%
+
+[en #f346913e2d0bbb3f]
+[es]
+Enfurece al objetivo
+
+[en #c623ed1b0b551485]
+[es]
+Enfurece al objetivo
+
+[en #bdae0ddc532853cc]
+[es]
+Freno 100%
+
+[en #cf5a03995f0f4802]
+[es]
+Ralentiza el tiempo del objetivo
+
+[en #fd67579aeb52cf20]
+[es]
+Ralentiza el tiempo
+del objetivo
+
+[en #f759aea06731fd6b]
+[es]
+Crea una barrera mágica que aumenta la defensa
+
+[en #e6618f9ec4ea04b7]
+[es]
+Crea una barrera
+mágica que
+aumenta la defensa
+
+[en #496133f79354350a]
+[es]
+Excalipar
+
+[en #b51ca20f4105bdfe]
+[es]
+Cañón de energía
+
+[en #e83e8fea594383d5]
+[es]
+Cazamagia
+
+[en #c41a1ac588bb51f2]
+[es]
+Gas tóxico
+
+[en #f9f8e019a044fd15]
+[es]
+Brazo
+
+[en #5675aae4020035ec]
+[es]
+Tóxico
+
+[en #bd62baab2a36ed09]
+[es]
+Omegaguardia
+
+[en #af63a04c86018698]
+[es]
+-

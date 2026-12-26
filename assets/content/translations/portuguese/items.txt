@@ -1,0 +1,6061 @@
+# Items: name, what it does, and its description in a narrow window.
+# Each text of the game is after [en], and the Portuguese one after [pt], with the same line breaks the game shows.
+# [en 63] is only for text number 63 of the list, when the same English word needs another translation there.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #af63a04c86018698]
+[pt]
+-
+
+[en #3c0d17bad169557b]
+[pt]
+nada
+
+[en #736dc9278763bb9c]
+[pt]
+Garras de fogo
+
+[en #6bf8e10ceb7bc8fd]
+[pt]
+Ataque: 0, Elemento: fogo
+
+[en #cb9ab694d534b7c4]
+[pt]
+Garras com o
+poder do fogo
+
+[en #5d66b26f6b9aa1dc]
+[pt]
+Garras de gelo
+
+[en #29c6abe3291b689b]
+[pt]
+Ataque: 0, Elemento: gelo
+
+[en #aedd0b7cd25b228a]
+[pt]
+Garras com o
+poder do gelo
+
+[en #80893adc95e3a1e5]
+[pt]
+Garras de raio
+
+[en #b3d8ef3d9b7708f5]
+[pt]
+Ataque: 0, Elemento: raio
+Eficaz contra máquinas
+
+[en #e4a782f120518282]
+[pt]
+Garras com o
+poder do raio
+
+[en #4917838ec07831c5]
+[pt]
+Garras de fada
+
+[en #9a99dba42909e490]
+[pt]
+Ataque: 0
+Pode confundir o inimigo
+
+[en #674c1f2c694493a2]
+[pt]
+Garras que podem
+confundir
+
+[en #7ce9054f60b799fe]
+[pt]
+Garras infernais
+
+[en #fc561ae172bc702f]
+[pt]
+Ataque: 0
+Pode envenenar o inimigo
+
+[en #e84ef0c10dca524d]
+[pt]
+Garras que podem
+envenenar
+
+[en #b9cc85558760ac23]
+[pt]
+Garras de gato
+
+[en #969b31573f6c7608]
+[pt]
+Ataque: 0
+Pode adormecer o inimigo
+
+[en #326426e3e0fc2c1c]
+[pt]
+Garras que podem
+adormecer
+
+[en #a013d219fec8ed7e]
+[pt]
+Vara
+
+[en #2d7bd55ded103895]
+[pt]
+Ataque: 3
+Ao ser usado, fere o inimigo
+
+[en #83784cdc100798a4]
+[pt]
+Vara com poder
+mágico
+
+[en #c8501834c345740d]
+[pt]
+Vara de gelo
+
+[en #bf9b5e9c4c282f17]
+[pt]
+Ataque: 5, Elemento: gelo
+Ao ser usado, lança Gelo
+
+[en #ebb451b59a05cc64]
+[pt]
+Vara com o poder
+do gelo
+
+[en #aea2d752072faccd]
+[pt]
+Vara de fogo
+
+[en #2f376e59290238fd]
+[pt]
+Ataque: 7, Elemento: fogo
+Ao ser usado, lança Fogo
+
+[en #bfde98d1fbe75c56]
+[pt]
+Vara com o poder
+do fogo
+
+[en #9a35dd9439bb1180]
+[pt]
+Vara de raio
+
+[en #36ba51b0e822dddf]
+[pt]
+Ataque: 10, Elemento: raio
+Ao ser usado, lança Raio
+
+[en #1665d26413ccf1d0]
+[pt]
+Vara com o poder
+do raio
+
+[en #c79bcddb750f42ea]
+[pt]
+Vara polimorfa
+
+[en #0c0b680a7cf79d22]
+[pt]
+Ataque: 15
+Ao ser usado, lança Porco
+
+[en #6dd386f86838b4e7]
+[pt]
+Vara com o ódio
+das feras
+
+[en #1f0c9dc7da3a5f44]
+[pt]
+Vara de fada
+
+[en #fddd12c809af8d3e]
+[pt]
+Ataque: 30
+Ao ser usado, lança Confusão
+
+[en #46cef6b29bc59502]
+[pt]
+Vara com o poder
+das fadas
+
+[en #3e7e0e701368ecc8]
+[pt]
+Vara estelar
+
+[en #97e1d06ef279bbab]
+[pt]
+Ataque: 45
+Ao ser usado, lança Cometa
+
+[en #41b0e78049026114]
+[pt]
+Vara com o poder
+das estrelas
+
+[en #7e9b4d9e4daba690]
+[pt]
+Vara de Lilith
+
+[en #f75f6fcc2b5b2bc0]
+[pt]
+Ataque: 13
+Ao ser usado, lança Osmose
+
+[en #745d1af261399ae9]
+[pt]
+Vara com o poder
+mágico de uma lilith
+
+[en #ae608113b7fa94b1]
+[pt]
+Cajado
+
+[en #ce9a263854a123ce]
+[pt]
+Ataque: 4
+Ao ser usado, cura Veneno
+
+[en #f284bcd0ed212a17]
+[pt]
+Cajado com o poder
+do antídoto
+
+[en #91240b6a6dc053f3]
+[pt]
+Cajado curativo
+
+[en #a822b2de4519b423]
+[pt]
+Ataque: 8
+Ao ser usado, recupera PV
+
+[en #a1085d07d46caf81]
+[pt]
+Cajado com poder
+curativo
+
+[en #954b6724a2dcb284]
+[pt]
+Cajado de mitril
+
+[en #de7bc50b7057ce74]
+[pt]
+Ataque: 12
+Ao ser usado, cura estados alterados
+
+[en #708a5a9f2c751c70]
+[pt]
+Cajado que cura
+estados alterados
+
+[en #1df55a0181596168]
+[pt]
+Cajado de força
+
+[en #55026e06a70e234a]
+[pt]
+Ataque: 30
+Pode enfurecer o inimigo
+
+[en #25b50a9c75dc2b3d]
+[pt]
+Cajado que pode
+enfurecer o inimigo
+
+[en #b9df8d680670e760]
+[pt]
+Cajado de aura
+
+[en #a687e37e9746af54]
+[pt]
+Ataque: 36
+Ao ser usado, lança Dissipar
+
+[en #02dfbef84f400741]
+[pt]
+Cajado que pode
+anular a magia
+
+[en #5f006594ef12cf61]
+[pt]
+Cajado do sábio
+
+[en #706bafb4dec43fc8]
+[pt]
+Ataque: 48
+Ao ser usado, lança Reviver
+
+[en #80b0492bc6febb82]
+[pt]
+Cajado com o poder
+de reviver
+
+[en #addda7b2b9b21db3]
+[pt]
+Cajado rúnico
+
+[en #314e195717595334]
+[pt]
+Ataque: 52
+Ao ser usado, lança Silêncio
+
+[en #e0de6ab960d36126]
+[pt]
+Cajado com o poder
+do silêncio
+
+[en #30b0b7e96e5b66cc]
+[pt]
+Espada negra
+
+[en #7926751daa1dcd65]
+[pt]
+Removido deste jogo
+
+[en #ea1da83b696042c7]
+[pt]
+Uma espada negra
+comum
+
+[en #b2543cbe532a7bbd]
+[pt]
+Lâmina sombria
+
+[en #7eca47a0709f3170]
+[pt]
+Espada negra de fio
+finíssimo
+
+[en #3e53ac8dfd5d2440]
+[pt]
+Portadora da morte
+
+[en #37724574f0144ee6]
+[pt]
+Espada lúgubre que
+pode matar de um
+só golpe
+
+[en #ef2c017983071c04]
+[pt]
+Espada do Mito
+
+[en #5cbde74535000094]
+[pt]
+A espada sagrada
+da lenda de Mysidia
+
+[en #0f0a2bcbab9cc967]
+[pt]
+Espada luminosa
+
+[en #463aae162367d07f]
+[pt]
+Ataque: 99, Elemento: sagrado
+
+[en #ba911945f5af4056]
+[pt]
+Espada sagrada que
+brilha com luz
+divina
+
+[en #ae0c51f73b83be04]
+[pt]
+Excalibur
+
+[en #f024e46c6b1a3270]
+[pt]
+Ataque: 120, Elemento: sagrado
+
+[en #d7acb7e96b53aca8]
+[pt]
+Espada lendária que
+foi de um herói
+
+[en #bea2897499c48019]
+[pt]
+Espada de fogo
+
+[en #6352f90255d8cec8]
+[pt]
+Ataque: 65, Elemento: fogo
+
+[en #57a8174cbfc51054]
+[pt]
+Espada encantada
+com o poder do
+fogo
+
+[en #861b30712f89fa7d]
+[pt]
+Espada de gelo
+
+[en #10ce24e8d13d0881]
+[pt]
+Ataque: 75, Elemento: gelo
+
+[en #37f06c34ba6370fa]
+[pt]
+Espada encantada
+com o poder do
+gelo
+
+[en #83bf706dd63badfa]
+[pt]
+Defensora
+
+[en #731b5bb84371c7e5]
+[pt]
+Ataque: 105
+Ao ser usado, lança Proteção
+
+[en #4540c2e2b5256fb7]
+[pt]
+Espada encantada
+com poder
+defensivo
+
+[en #7e5534db5abfbd56]
+[pt]
+Espada de sangue
+
+[en #c8131520421b7730]
+[pt]
+Ataque: 45
+Absorve PV
+
+[en #e46a5f37439547eb]
+[pt]
+Espada que rouba
+PV de quem ela
+toca
+
+[en #56b4cb02629ceade]
+[pt]
+Espada antiga
+
+[en #137b5524856b2839]
+[pt]
+Ataque: 35
+Pode amaldiçoar o inimigo
+
+[en #2855c5855f62d9dc]
+[pt]
+Espada que
+amaldiçoa os
+inimigos
+
+[en #a0443f7005689aa2]
+[pt]
+Espada do sono
+
+[en #344a98dd327a4e89]
+[pt]
+Ataque: 55
+Ao ser usado, lança Sono
+
+[en #d2fce1b8dca6dee0]
+[pt]
+Espada que pode
+adormecer o
+inimigo
+
+[en #177e8c64d54d1ee4]
+[pt]
+Espada de pedra
+
+[en #6a83f1f1c3fe6a74]
+[pt]
+Ataque: 77
+Pode petrificar o inimigo
+
+[en #b36c9bb661fbe78f]
+[pt]
+Espada que pode
+petrificar o inimigo
+
+[en #e2334ef11229563e]
+[pt]
+Lança
+
+[en #61f6f21da1412fb2]
+[pt]
+Ataque: 9
+
+[en #51392b2878c9fa9f]
+[pt]
+Uma lança comum
+
+[en #1a91f2db0b50fa3e]
+[pt]
+Lança de vento
+
+[en #b7da7f5901cf4171]
+[pt]
+Ataque: 55
+
+[en #252262ce07198eef]
+[pt]
+Lança afiadíssima
+
+[en #6c80508d7a74fa1f]
+[pt]
+Lança de fogo
+
+[en #2059a91b8bb328fa]
+[pt]
+Ataque: 66, Elemento: fogo
+Ao ser usado, lança Fogo+
+
+[en #b36a7809acedb45c]
+[pt]
+Lança com o poder
+do fogo
+
+[en #548b422b974b9a5f]
+[pt]
+Lança de gelo
+
+[en #b26c4a075ab32e4b]
+[pt]
+Ataque: 77, Elemento: gelo
+Ao ser usado, lança Gelo+
+
+[en #a985ccf245175b92]
+[pt]
+Lança com o poder
+do gelo
+
+[en #b043d5aaf528fdf3]
+[pt]
+Lança de wyvern
+
+[en #f863a84f943fb367]
+[pt]
+Ataque: 110
+Eficaz contra dragões
+
+[en #8061ba0a2c0628dd]
+[pt]
+Lança eficaz contra
+dragões
+
+[en #70efe408b385a0cc]
+[pt]
+Lança sagrada
+
+[en #ff2b3d80d4989b7f]
+[pt]
+Ataque: 140, Elemento: sagrado
+Ao ser usado, lança Sagrado
+
+[en #c364f493e6d26196]
+[pt]
+Lança com poder
+sagrado
+
+[en #de690525803de624]
+[pt]
+Lança de sangue
+
+[en #357370c26616d70d]
+[pt]
+Ataque: 88
+Absorve PV
+
+[en #429370a26319c9ab]
+[pt]
+Lança que pode
+roubar PV do
+inimigo
+
+[en #824b703a6a959a83]
+[pt]
+Gungnir
+
+[en #b7ccf35901c3c931]
+[pt]
+Ataque: 99
+
+[en #47524e2d96a93427]
+[pt]
+Lança lendária que
+foi dos deuses
+
+[en #624b35860aa3c5f3]
+[pt]
+Kunai
+
+[en #61f6f41da1413318]
+[pt]
+Ataque: 7
+
+[en #8e3708c7ceb2a014]
+[pt]
+Lâmina curta usada
+pelos ninjas
+
+[en #af45708352647cbf]
+[pt]
+Ashura
+
+[en #b7e1705901d546a2]
+[pt]
+Ataque: 32
+
+[en #37992a3271dbcd8f]
+[pt]
+Katana com o nome
+da própria
+encarnação da
+batalha
+
+[en #3c1a8b516746786c]
+[pt]
+Kotetsu
+
+[en #b7dde85901d229b3]
+[pt]
+Ataque: 40
+
+[en #e0e5a1a550bdba18]
+[pt]
+Katana curta, fácil
+de manejar
+
+[en #71bcf78b7798defa]
+[pt]
+Kiku-ichimonji
+
+[en #b7ddf05901d2374b]
+[pt]
+Ataque: 48
+
+[en #46993715a2f00e68]
+[pt]
+Katana com um
+crisântemo no cabo
+
+[en #aa160fe432b18804]
+[pt]
+Murasame
+
+[en #884efc5cc0b12515]
+[pt]
+Ataque: 55
+Ao ser usado, lança Proteção
+
+[en #38141aa464681ffd]
+[pt]
+Katana sobrenatural
+
+[en #5ecc31a0ccf150cc]
+[pt]
+Masamune
+
+[en #e11ff3f5fb9a4a0a]
+[pt]
+Ataque: 65
+Ao ser usado, lança Pressa
+
+[en #a8691c391123b7b1]
+[pt]
+Dizem que é a
+katana mais forte
+que existe
+
+[en #cf4e77600f93c0dd]
+[pt]
+Faca assassina
+
+[en #62aae842d3889cb7]
+[pt]
+Adaga que pode
+matar de um só
+golpe
+
+[en #658b767ee1bf7dcb]
+[pt]
+Mata-magos
+
+[en #d0c59977cc4cd5e0]
+[pt]
+Ataque: 35
+Eficaz contra magos
+
+[en #3c51a854286e3dae]
+[pt]
+Faca que pode
+causar Silêncio
+
+[en #22d973d02fce0e08]
+[pt]
+Chicote de espinhos
+
+[en #a69c35ea4bb0be33]
+[pt]
+Ataque: 20
+Pode paralisar o inimigo
+
+[en #55b7566f8155570d]
+[pt]
+Chicote coberto de
+espinhos
+
+[en #070f97b04c33251c]
+[pt]
+Chicote de correntes
+
+[en #384ec802771e1c48]
+[pt]
+Ataque: 30
+Pode paralisar o inimigo
+
+[en #18bf4044188f145b]
+[pt]
+Chicote feito de elos
+de corrente
+
+[en #7834ae29e34c2462]
+[pt]
+Chicote de raio
+
+[en #716fae7314c4c885]
+[pt]
+Ataque: 40, Elemento: raio
+Pode paralisar o inimigo
+
+[en #8884f0fa0ed11697]
+[pt]
+Chicote com o
+poder do raio
+
+[en #3713128bfb75780e]
+[pt]
+Chicote de fogo
+
+[en #7d56f76a45aac9fc]
+[pt]
+Ataque: 50, Elemento: fogo
+Pode paralisar o inimigo
+
+[en #cfe0bc8df7c0aedf]
+[pt]
+Chicote com o
+poder do fogo
+
+[en #673cc31b9727cd25]
+[pt]
+Bigode de dragão
+
+[en #7d6bd3b1345c4167]
+[pt]
+Ataque: 55
+Pode paralisar o inimigo
+
+[en #c6eb96e684cc350e]
+[pt]
+Chicote eficaz
+contra dragões
+
+[en #e3253b2f0e71738e]
+[pt]
+Machado crescente
+
+[en #b7e16e5901d5433c]
+[pt]
+Ataque: 30
+
+[en #b4c6d296f5e3bae7]
+[pt]
+Machado com
+lâmina em meia-lua
+
+[en #d4af1a5a7f5315a0]
+[pt]
+Machado anão
+
+[en #b7d77a5901cd031b]
+[pt]
+Ataque: 62
+
+[en #2e3b284d19aeed7f]
+[pt]
+O machado
+preferido do povo
+pequeno
+
+[en #8ac45e04e7d44729]
+[pt]
+Mata-ogros
+
+[en #e067df1605cb7213]
+[pt]
+Ataque: 80
+Eficaz contra gigantes
+
+[en #38b8130e5bf79926]
+[pt]
+Machado ideal para
+matar ogros
+
+[en #54fdd9979f8de647]
+[pt]
+Faca de mitril
+
+[en #621d0052c6fa2507]
+[pt]
+Ataque: 20
+Eficaz contra fantasmas
+
+[en #d41a56aa45547720]
+[pt]
+Faca de mitril eficaz
+contra espíritos
+
+[en #3781add4774e96b3]
+[pt]
+Adaga dançante
+
+[en #786931def719abb8]
+[pt]
+Ataque: 28
+Ao ser usado, fere o inimigo
+
+[en #e8f3bc2ccefe3991]
+[pt]
+Adaga com o
+espírito de uma
+dançarina
+
+[en #3ed5150bedc7fa5b]
+[pt]
+Espada de mitril
+
+[en #99ed5fcfc6b5956a]
+[pt]
+Ataque: 50
+Eficaz contra fantasmas
+
+[en #dd62b3bb83fa58b0]
+[pt]
+Espada de mitril
+eficaz contra
+espíritos
+
+[en #72678da3c7a2685a]
+[pt]
+Faca
+
+[en #021ddbdba181266b]
+[pt]
+Faca afiadíssima
+
+[en #51befe5eb9aba125]
+[pt]
+Faca afiadíssima
+
+[en #4a0da4a675f909e4]
+[pt]
+Ragnarok
+
+[en #e2f0cfa9a359923a]
+[pt]
+Ataque: 150, Elemento: sagrado
+Eficaz contra mortos-vivos
+
+[en #ba95776834e1e8e2]
+[pt]
+Espada sagrada
+proibida que todos
+os monstros
+temem
+
+[en #8890d58460a4e886]
+[pt]
+Shuriken
+
+[en #0f8497b95db2ae40]
+[pt]
+Ataque: 20
+Para usar com o comando Lançar
+
+[en #429fea43414b050a]
+[pt]
+Arma para usar
+com o comando
+Lançar
+
+[en #c27fab1279f49eed]
+[pt]
+Shuriken Fuma
+
+[en #60f7ffa3c72dc016]
+[pt]
+Ataque: 80
+Para usar com o comando Lançar
+
+[en #c63b325c4f93fdab]
+[pt]
+Bumerangue
+
+[en #61f6f31da1413165]
+[pt]
+Ataque: 8
+
+[en #4d269a33cc4cc014]
+[pt]
+Arma de arremesso
+feita de madeira
+
+[en #b4ce7c18b23a4e98]
+[pt]
+Lâmina lunar
+
+[en #5fd7f04c1ee51a30]
+[pt]
+Arma de arremesso
+feita de metal
+
+[en #c66e0da7341c5a15]
+[pt]
+Harpa do sonho
+
+[en #03e1342d8d59f92e]
+[pt]
+Ataque: 8
+Pode adormecer o inimigo
+
+[en #c2583005690852df]
+[pt]
+Harpa que
+adormece os
+inimigos
+
+[en #290eacc9685cf2d4]
+[pt]
+Harpa de lâmia
+
+[en #ca0c0c2bcf2bc467]
+[pt]
+Ataque: 18
+Pode confundir o inimigo
+
+[en #7091296fc8fa0cfc]
+[pt]
+Harpa que encanta
+quem a ouve
+
+[en #e6be6101638ef6bd]
+[pt]
+Reservado
+
+[en #669b18c6d2d9c95b]
+[pt]
+Nada
+
+[en #9cb2b0cff14fadcd]
+[pt]
+Machado venenoso
+
+[en #6bf03e9f766f79a0]
+[pt]
+Ataque: 95
+Ao ser usado, lança Veneno
+
+[en #1c9cffcb54a8e1a7]
+[pt]
+Machado enorme
+que pode envenenar
+
+[en #304ec28c88fab9a1]
+[pt]
+Machado rúnico
+
+[en #60f2a637fb057de9]
+[pt]
+Ataque: 100
+Eficaz contra magos
+
+[en #55d3bfd8ab9215bc]
+[pt]
+Machado enorme
+eficaz contra magos
+
+[en #6dd6551a965b4100]
+[pt]
+Martelo de mitril
+
+[en #ac68da615075603c]
+[pt]
+Ataque: 55
+Eficaz contra máquinas e fantasmas
+
+[en #8df709ab170b4e8d]
+[pt]
+Martelo de mitril
+eficaz contra
+espíritos
+
+[en #612462e945407bdf]
+[pt]
+Martelo de Gaia
+
+[en #4e83066b2a95f292]
+[pt]
+Ataque: 65, Elemento: fogo
+Ao ser usado, lança Tremor
+
+[en #2722f770a4e9010b]
+[pt]
+Martelo com o
+poder da terra
+
+[en #db4c0f792cd97a5b]
+[pt]
+Martelo de madeira
+
+[en #349690e0983dcb0e]
+[pt]
+Ataque: 45
+Eficaz contra máquinas
+
+[en #9b3edfbd56e22503]
+[pt]
+Martelo feito de
+madeira
+
+[en #8bc5b8f3c59b6109]
+[pt]
+Vingadora
+
+[en #1eba83f18117b694]
+[pt]
+Espadão
+amaldiçoado por
+um guerreiro
+enfurecido
+
+[en #16565119b102f66b]
+[pt]
+Arco
+
+[en #b7e87a5901db764e]
+[pt]
+Ataque: 10
+
+[en #1ca2c40703366fa9]
+[pt]
+Um arco comum
+
+[en #ea41af61f3bbbd91]
+[pt]
+Besta
+
+[en #b7e4f45901d85cc5]
+[pt]
+Ataque: 20
+
+[en #39c5eeb9784fffc8]
+[pt]
+Arma de caçador
+
+[en #fc0322497406ea46]
+[pt]
+Grande arco
+
+[en #18ab86d41df49c26]
+[pt]
+Arco de batalha
+
+[en #5ffe6bc7508b1efa]
+[pt]
+Arco assassino
+
+[en #273082efca77d600]
+[pt]
+Arco que aumenta
+a vontade de matar
+
+[en #d46ba069b283f441]
+[pt]
+Arco élfico
+
+[en #49e1a0f32218d33f]
+[pt]
+Ataque: 50
+Ao ser usado, lança Escudo
+
+[en #4d699eb467bba3a7]
+[pt]
+Arco de madeira
+feito por elfos
+
+[en #2c1a88f6270333ce]
+[pt]
+Arco de Yoichi
+
+[en #b7d77c5901cd0681]
+[pt]
+Ataque: 60
+
+[en #3208b3e389bb28cf]
+[pt]
+Arco de um famoso
+arqueiro de
+além-mar
+
+[en #4f7b85ba40a6f7fc]
+[pt]
+Arco de Ártemis
+
+[en #b7d0705901c6d36f]
+[pt]
+Ataque: 80
+
+[en #4760991a0c84b145]
+[pt]
+Arco com o nome
+da donzela da lua
+
+[en #a86e34ebafaa1d7b]
+[pt]
+Flechas de ferro
+
+[en #61f6f61da141367e]
+[pt]
+Ataque: 5
+
+[en #ce488a9844031a07]
+[pt]
+Flechas feitas de
+ferro
+
+[en #2911e1a1db25b477]
+[pt]
+Flechas sagradas
+
+[en #6ad3e0dc3efebd3c]
+[pt]
+Ataque: 10, Elemento: sagrado
+Eficaz contra fantasmas e mortos-vivos
+
+[en #4cf4d2ed43ac1b24]
+[pt]
+Flechas com poder
+sagrado
+
+[en #47c69210a5995a59]
+[pt]
+Flechas de fogo
+
+[en #8410801bea3441cd]
+[pt]
+Ataque: 15, Elemento: fogo
+
+[en #3bdeda9da508e806]
+[pt]
+Flechas com o
+poder do fogo
+
+[en #c60af05856b5883e]
+[pt]
+Flechas de gelo
+
+[en #3ee40af2254b6a8b]
+[pt]
+Ataque: 15, Elemento: gelo
+
+[en #e4b19384ef593834]
+[pt]
+Flechas com o
+poder do gelo
+
+[en #5bf09b794bc51e1d]
+[pt]
+Flechas de raio
+
+[en #e56d860dd18b9865]
+[pt]
+Ataque: 15, Elemento: raio
+Eficaz contra máquinas
+
+[en #db93d78925c74e60]
+[pt]
+Flechas com o
+poder do raio
+
+[en #b5981a5ae476f11a]
+[pt]
+Flechas cegantes
+
+[en #5962f7d03025e482]
+[pt]
+Ataque: 20
+Pode cegar o inimigo
+
+[en #535142836c9244a7]
+[pt]
+Flechas que podem
+cegar o inimigo
+
+[en #6427a6a70aafd2d1]
+[pt]
+Flechas venenosas
+
+[en #a99a30e8e1c92f58]
+[pt]
+Ataque: 30
+Pode envenenar o inimigo
+
+[en #18bfc15f96fe8e2c]
+[pt]
+Flechas que podem
+envenenar o inimigo
+
+[en #98b552d64e0e7de7]
+[pt]
+Flechas mudas
+
+[en #370a7bf6058ded94]
+[pt]
+Ataque: 35
+Pode silenciar o inimigo
+
+[en #6974a9b17b50c023]
+[pt]
+Flechas que podem
+silenciar o inimigo
+
+[en #184e820d66a619f0]
+[pt]
+Flechas de anjo
+
+[en #2109a7120184bbf6]
+[pt]
+Ataque: 40
+Pode confundir o inimigo
+
+[en #266133cd8cb24a39]
+[pt]
+Flechas que podem
+confundir o inimigo
+
+[en #eb22e1357d4c9184]
+[pt]
+Flechas de Yoichi
+
+[en #b7da825901cf468a]
+[pt]
+Ataque: 50
+
+[en #07c0cac776fe8c0e]
+[pt]
+Flechas de um
+famoso arqueiro de
+além-mar
+
+[en #1994c67092566872]
+[pt]
+Flechas de Medusa
+
+[en #e1ad29eb0ccf33ff]
+[pt]
+Ataque: 1
+Pode petrificar o inimigo
+
+[en #028a64e04a163399]
+[pt]
+Flechas que podem
+petrificar o inimigo
+
+[en #a7c6acf26b403236]
+[pt]
+Flechas de Ártemis
+
+[en #123a0df681d73bab]
+[pt]
+Ataque: 75
+Eficaz contra dragões
+
+[en #51f0dd98af36827c]
+[pt]
+Flechas com o
+nome da donzela da
+lua
+
+[en #dd1bf1a41e5cae87]
+[pt]
+Sem uso
+
+[en #20c131f4052ad614]
+[pt]
+Escudo de ferro
+
+[en #e7b0fdf9a74d6ee1]
+[pt]
+Defesa: 2, Def. mágica: 1
+
+[en #d0b5125bcbecda4d]
+[pt]
+Um escudo de ferro
+
+[en #b09780cbd50194be]
+[pt]
+Escudo negro
+
+[en #701d72582420a640]
+[pt]
+Defesa: 1
+
+[en #02075aebe8d0f24b]
+[pt]
+Escudo com um
+forte poder maligno
+
+[en #c6bd1323183d1b41]
+[pt]
+Escudo demoníaco
+
+[en #701d75582420ab59]
+[pt]
+Defesa: 2
+
+[en #96e21a8d0aa3c5fc]
+[pt]
+Dizem que foi
+usado por demônios
+
+[en #7b1c6ed102fa6737]
+[pt]
+Escudo luminoso
+
+[en #938c6f18aa91e9cf]
+[pt]
+Defesa: 2, Def. mágica: 1
+Protege de mortos-vivos
+
+[en #d8a77f2eed7c1455]
+[pt]
+Escudo resistente a
+mortos-vivos
+
+[en #7731628ccba463f3]
+[pt]
+Escudo de mitril
+
+[en #9dd0564d81777a55]
+[pt]
+Defesa: 3, Def. mágica: 2
+Protege de fantasmas
+
+[en #92a6efc03343f05e]
+[pt]
+Escudo de mitril
+resistente a
+espíritos
+
+[en 114 #92a6efc03343f05e]
+[pt]
+Elmo de mitril
+resistente a
+espíritos
+
+[en #dab9d3dd773a6519]
+[pt]
+Escudo de fogo
+
+[en #e69a78fbd9e805b1]
+[pt]
+Defesa: 3, Def. mágica: 2, Resiste: gelo
+
+[en #f33787f0e73fd110]
+[pt]
+Escudo de fogo,
+resistente ao gelo
+
+[en #01471b324230fa59]
+[pt]
+Escudo de gelo
+
+[en #daba030ff3b73965]
+[pt]
+Defesa: 3, Def. mágica: 2, Resiste: fogo
+Protege de demônios
+
+[en #0718dfeed9ed002c]
+[pt]
+Escudo de gelo,
+resistente ao fogo
+
+[en #5364e545b90405b0]
+[pt]
+Escudo de diamante
+
+[en #c8c6eed3165ce4f4]
+[pt]
+Defesa: 4, Def. mágica: 2, Resiste: raio
+
+[en #b41fa13e0ff982af]
+[pt]
+Escudo resistente
+ao raio
+
+[en #7cf8588f2b704c05]
+[pt]
+Escudo de Égide
+
+[en #2b2603767c9c5008]
+[pt]
+Defesa: 4, Def. mágica: 5
+Protege de Pedra e magos
+
+[en #f867055feb4bd738]
+[pt]
+Escudo que protege
+de Pedra
+
+[en #563a75da91336365]
+[pt]
+Escudo Genji
+
+[en #3fad4c11010bd0fa]
+[pt]
+Defesa: 5, Def. mágica: 3
+
+[en #95cae0acba6cb1b2]
+[pt]
+Escudo vindo de
+além-mar
+
+[en #bb10e0ff7fdcc2c7]
+[pt]
+Escudo de dragão
+
+[en #8f72a3ee51cc35d7]
+[pt]
+Defesa: 6, Def. mágica: 3, Resiste: todos
+Protege de dragões
+
+[en #58c161fa2a9be984]
+[pt]
+Escudo resistente a
+fogo, gelo e raio
+
+[en #03ca8756157bfca2]
+[pt]
+Escudo de cristal
+
+[en #0fe37f70a1728287]
+[pt]
+Defesa: 7, Def. mágica: 4
+Protege de mortos-vivos
+
+[en #f55421a72ed1a88d]
+[pt]
+Elmo de ferro
+
+[en #3fad4a11010bcd94]
+[pt]
+Defesa: 5, Def. mágica: 1
+
+[en #5281070c3a474868]
+[pt]
+Um elmo de ferro
+
+[en #09c7ca2b8d228dbb]
+[pt]
+Elmo negro
+
+[en #701d77582420aebf]
+[pt]
+Defesa: 4
+
+[en #1b94dcb33b1b6151]
+[pt]
+Elmo cheio de
+poder maligno
+
+[en #33519fffa3320a9a]
+[pt]
+Elmo de Hades
+
+[en #ab1c896df56634b7]
+[pt]
+Dizem que foi
+usado por demônios
+
+[en #b8ba698c273ccbbc]
+[pt]
+Elmo demoníaco
+
+[en #b9c2212a72705df5]
+[pt]
+Defesa: 6, Def. mágica: 1
+
+[en #46b213a3330f5f22]
+[pt]
+Dizem que está
+possuído por
+demônios
+
+[en #b2687c5622bc7106]
+[pt]
+Elmo luminoso
+
+[en #46ad29f7e444a509]
+[pt]
+Defesa: 7, Def. mágica: 2
+Protege de mortos-vivos
+
+[en #456cdab1d6c977d4]
+[pt]
+Elmo resistente a
+mortos-vivos
+
+[en #8d6d6ca938d2dbb2]
+[pt]
+Elmo de mitril
+
+[en #4819d7e2e0f09416]
+[pt]
+Defesa: 8, Def. mágica: 2
+Protege de fantasmas
+
+[en #1c1ef265de2f9999]
+[pt]
+Elmo de diamante
+
+[en #3966f76c32620005]
+[pt]
+Defesa: 9, Def. mágica: 2, Resiste: raio
+
+[en #4d321668e7efb03c]
+[pt]
+Elmo resistente ao
+raio
+
+[en #0827b226e1997ca0]
+[pt]
+Elmo Genji
+
+[en #a1880d5ebafb5475]
+[pt]
+Defesa: 10, Def. mágica: 6
+
+[en #05e81647c42a6c87]
+[pt]
+Elmo vindo de
+além-mar
+
+[en #c6c7c70f0e3e1976]
+[pt]
+Elmo de dragão
+
+[en #36b2f8a38b934085]
+[pt]
+Defesa: 11, Def. mágica: 7, Resiste: todos
+Protege de dragões
+
+[en #b87c514a52c846c3]
+[pt]
+Elmo resistente a
+fogo, gelo e raio
+
+[en #c436fab0d1f454df]
+[pt]
+Elmo de cristal
+
+[en #bdd35d256468fb4d]
+[pt]
+Defesa: 12, Def. mágica: 8, Resiste: todos
+
+[en #887347be11a8b742]
+[pt]
+Gorro de couro
+
+[en #7383e0667a10cae0]
+[pt]
+Defesa: 1, Def. mágica: 1
+
+[en #d7f15eab2ba85541]
+[pt]
+Um gorro de couro
+
+[en #f9858df20c0ef051]
+[pt]
+Gorro de penas
+
+[en #e7b0fbf9a74d6b7b]
+[pt]
+Defesa: 2, Def. mágica: 3
+
+[en #a32be9becb88dc74]
+[pt]
+Gorro leve de
+algodão
+
+[en #3d8371b775f31631]
+[pt]
+Chapéu de mago
+
+[en #a4ae2ad589da636a]
+[pt]
+Defesa: 3, Def. mágica: 5
+
+[en #34e4f704927fae06]
+[pt]
+Chapéu de fio
+especial
+
+[en #cb1aaba467d09bf6]
+[pt]
+Mitra do sábio
+
+[en #66389c50bdc2b5f0]
+[pt]
+Defesa: 5, Def. mágica: 7
+Protege de mortos-vivos
+
+[en #f8357026dc207d1f]
+[pt]
+Gorro de fio
+sagrado
+
+[en #4ea69c1e7e3d0f6c]
+[pt]
+Grampo de ouro
+
+[en #f23e1f7fe1f26f9c]
+[pt]
+Defesa: 7, Def. mágica: 10, Resiste: raio
+Protege de dragões
+
+[en #e8ff28dbde3502a1]
+[pt]
+Grampo resistente
+ao raio
+
+[en #87bf81c8b621a4c9]
+[pt]
+Laço
+
+[en #ae702f0d0d54febd]
+[pt]
+Defesa: 9, Def. mágica: 12
+Protege de estados alterados e magos
+
+[en #193ca54f47a1d40e]
+[pt]
+Laço que protege
+de vários estados
+alterados
+
+[en #52a6555fb0a10624]
+[pt]
+Faixa
+
+[en #3d975e215d247e74]
+[pt]
+Defesa: 1, Def. mágica: 1
+Protege de Confusão
+
+[en #296bdf79b7d19184]
+[pt]
+Faixa que protege
+de Confusão
+
+[en #09a737cf59e56a8c]
+[pt]
+Boina verde
+
+[en #a4ae26d589da5c9e]
+[pt]
+Defesa: 3, Def. mágica: 1
+
+[en #b1519d4b8dff5d53]
+[pt]
+Boina carregada de
+poder mágico
+
+[en #95e8645f1490126d]
+[pt]
+Capuz negro
+
+[en #b9b99aa50e7a018a]
+[pt]
+Defesa: 5, Def. mágica: 1
+Protege de Sono
+
+[en #ea358caaccbdc716]
+[pt]
+Capuz que protege
+do Sono
+
+[en #386f72e57e5bdacd]
+[pt]
+Máscara de vidro
+
+[en #a2b647c5638029e2]
+[pt]
+Defesa: 30
+
+[en #57c4726015990379]
+[pt]
+Uma máscara de
+vidro
+
+[en #ef79d0e846576b48]
+[pt]
+Armadura de ferro
+
+[en #555fa257f6380e6f]
+[pt]
+Defesa: 7, Def. mágica: 2
+
+[en #2a66f1d80a005ce8]
+[pt]
+Uma armadura de
+ferro
+
+[en #22acc3d0ae7f6cd6]
+[pt]
+Armadura negra
+
+[en #dad4ae0f82b34231]
+[pt]
+Armadura que
+emana poder
+maligno
+
+[en #d9203b866f729965]
+[pt]
+Armadura de Hades
+
+[en #a4b03e1740fa43bb]
+[pt]
+Dizem que foi usada
+por demônios
+
+[en #ef408c0ce4ab294f]
+[pt]
+Arm. demoníaca
+
+[en #581a2bad7a7da8ce]
+[pt]
+Defesa: 9, Def. mágica: 3
+
+[en #14b50386e6ed79ae]
+[pt]
+Dizem que está
+possuída por
+demônios
+
+[en #187c0cd56af019a9]
+[pt]
+Arm. de cavaleiro
+
+[en #ddf0ce5b20db5aaf]
+[pt]
+Defesa: 11, Def. mágica: 3
+Protege de mortos-vivos
+
+[en #f7a64d126cfb9a18]
+[pt]
+Armadura
+resistente a
+mortos-vivos
+
+[en #270be94aea35e0bd]
+[pt]
+Arm. de mitril
+
+[en #4b2152070d296092]
+[pt]
+Defesa: 13, Def. mágica: 4
+Protege de fantasmas
+
+[en #2a240c0fa5643099]
+[pt]
+Armadura de mitril
+resistente a
+espíritos
+
+[en #abe64f38736444a7]
+[pt]
+Armadura de fogo
+
+[en #e82fc5f3fef96506]
+[pt]
+Defesa: 15, Def. mágica: 4, Resiste: gelo
+
+[en #66868885e1973723]
+[pt]
+Armadura de fogo,
+resistente ao gelo
+
+[en #c49cb68f2ea87bc7]
+[pt]
+Armadura de gelo
+
+[en #e0db38b8a81786ee]
+[pt]
+Defesa: 17, Def. mágica: 4, Resiste: fogo
+
+[en #26544df6237cd66f]
+[pt]
+Armadura de gelo,
+resistente ao fogo
+
+[en #816e612d6ae3c954]
+[pt]
+Arm. de diamante
+
+[en #fdf5c06a3d2b931a]
+[pt]
+Defesa: 19, Def. mágica: 4, Resiste: raio
+
+[en #cc63fc1308ef0bb0]
+[pt]
+Armadura
+resistente ao raio
+
+[en #9655086be92a3e73]
+[pt]
+Armadura Genji
+
+[en #2abd1c141ab63dfa]
+[pt]
+Defesa: 21, Def. mágica: 7
+
+[en #298503a8344879e3]
+[pt]
+Armadura vinda de
+além-mar
+
+[en #f71ca838c659c059]
+[pt]
+Arm. de dragão
+
+[en 309 #f71ca838c659c059]
+[pt]
+Arm. dragontina
+
+[en #474a9825a36c0be1]
+[pt]
+Defesa: 23, Def. mágica: 8, Resiste: todos
+Protege de dragões
+
+[en #af1a5abcbd6b1edf]
+[pt]
+Armadura
+resistente a fogo,
+gelo e raio
+
+[en #692269c89158d064]
+[pt]
+Arm. de cristal
+
+[en #94725e72a3544415]
+[pt]
+Defesa: 25, Def. mágica: 10
+Protege de estados alterados e mortos-vivos
+
+[en #40648b3225b76876]
+[pt]
+Protege de vários
+estados alterados
+
+[en #032198a1057d3b4d]
+[pt]
+Roupa
+
+[en #f6ee6c7724851b00]
+[pt]
+Uma roupa comum
+
+[en #4a6513b85bd8d536]
+[pt]
+Roupa de couro
+
+[en #482d29647890ca56]
+[pt]
+Uma roupa de
+couro
+
+[en #6cbf8e338a5a52f6]
+[pt]
+Traje de Gaia
+
+[en #818db583b5ccb822]
+[pt]
+Defesa: 3, Def. mágica: 3
+Protege de Petrificação
+
+[en #59187b0e0459e6e3]
+[pt]
+Roupa que protege
+da Petrificação
+
+[en #34c4ad6138b87ab4]
+[pt]
+Sobrepeliz do sábio
+
+[en #3fad4611010bc6c8]
+[pt]
+Defesa: 5, Def. mágica: 5
+
+[en #a2634b6c4db25448]
+[pt]
+Túnica de tecido
+sagrado
+
+[en #2c5e5bdc418734d6]
+[pt]
+Túnica negra
+
+[en #683ebf39f94d7a25]
+[pt]
+Defesa: 8, Def. mágica: 7
+
+[en #2bea3ef8ba8674d4]
+[pt]
+Túnica para magos
+negros
+
+[en #d993b55813e738c7]
+[pt]
+Túnica luminosa
+
+[en #1a71dffc024e53ce]
+[pt]
+Defesa: 12, Def. mágica: 9, Resiste: raio
+Protege de mortos-vivos
+
+[en #112f81e1d2cc3b02]
+[pt]
+Túnica resistente ao
+raio
+
+[en #b19c6af447a3c458]
+[pt]
+Túnica branca
+
+[en #680269ca693e8d40]
+[pt]
+Defesa: 18, Def. mágica: 10
+Protege de Cegueira, fantasmas e mortos-vivos
+
+[en #0e51d1f071b8a766]
+[pt]
+Túnica para magos
+brancos
+
+[en #bc1c01d412a36575]
+[pt]
+Faixa de poder
+
+[en #a2afc0c5637ad8cf]
+[pt]
+Defesa: 15
+
+[en #5a7fc9bf3bc8562f]
+[pt]
+Faixa de fio especial
+
+[en #1b086dabf4e82ca7]
+[pt]
+Corpete de Minerva
+
+[en #ac08ef4214dd32e8]
+[pt]
+Defesa: 20, Def. mágica: 5
+Protege de Paralisia
+
+[en #aa6ee3611aa07ec2]
+[pt]
+Dizem que foi da
+deusa do céu
+
+[en #0bdf7a3a1130c0ae]
+[pt]
+Roupa de preso
+
+[en #114386e845a4f83b]
+[pt]
+Roupa que protege
+do Sono
+
+[en #cf80316cba9ec857]
+[pt]
+Túnica de bardo
+
+[en #0eb8f6a0ed493fd5]
+[pt]
+Defesa: 2, Def. mágica: 1
+Protege de Silêncio
+
+[en #5262277f57f55e33]
+[pt]
+Roupa que protege
+do Silêncio
+
+[en #ef99fb98507cff80]
+[pt]
+Traje de kenpo
+
+[en #3fad4d11010bd2ad]
+[pt]
+Defesa: 5, Def. mágica: 2
+
+[en #d3065a21576c4096]
+[pt]
+Roupa comum
+entre lutadores
+
+[en #9616c49469fad383]
+[pt]
+Traje faixa-preta
+
+[en #a188085ebafb4bf6]
+[pt]
+Defesa: 10, Def. mágica: 3
+
+[en #4ce31c234f0fa875]
+[pt]
+Roupa de além-mar,
+leve e cômoda
+
+[en #6412d92dfb513b60]
+[pt]
+Arm. adamantina
+
+[en #8031362180be576d]
+[pt]
+Defesa: 50, Def. mágica: 20, Resiste: fogo
+Protege de estados alterados
+
+[en #1105dd5ff6c29ab7]
+[pt]
+Armadura feita de
+adamantita
+
+[en #c24afe406194e42c]
+[pt]
+Traje negro
+
+[en #9e1214385ff832c6]
+[pt]
+Defesa: 24, Def. mágica: 15
+
+[en #ab0cc0e61ae31bdc]
+[pt]
+Traje preto vindo
+de além-mar
+
+[en #f82fec6a45b141ab]
+[pt]
+Luvas de ferro
+
+[en #5f986f8f349fc1fa]
+[pt]
+Luvas de ferro
+
+[en #8a0fd511a359fce1]
+[pt]
+Luvas negras
+
+[en #062072079867c818]
+[pt]
+Luvas cheias de
+poder maligno
+
+[en #62db2fcf846152c4]
+[pt]
+Luvas de Hades
+
+[en #701d74582420a9a6]
+[pt]
+Defesa: 3
+
+[en #9b6eb620d917934e]
+[pt]
+Dizem que foram
+usadas por
+demônios
+
+[en #15756a8f3ab4d6de]
+[pt]
+Luvas demoníacas
+
+[en #8692eb73c993959b]
+[pt]
+Dizem que estão
+possuídas por
+demônios
+
+[en #f865fcc9514efde0]
+[pt]
+Manoplas
+
+[en #19df89b394be24ea]
+[pt]
+Defesa: 5, Def. mágica: 1
+Protege de mortos-vivos
+
+[en #0fb0b73c29bdefff]
+[pt]
+Luvas resistentes a
+mortos-vivos
+
+[en #6450ac303e12664c]
+[pt]
+Luvas de mitril
+
+[en #cefad1350cd2ddac]
+[pt]
+Defesa: 6, Def. mágica: 2
+Protege de fantasmas
+
+[en #989750bca2894867]
+[pt]
+Luvas resistentes a
+espíritos
+
+[en #6dc7766beb01cd57]
+[pt]
+Luvas de diamante
+
+[en #2f952829c6d5a7da]
+[pt]
+Defesa: 7, Def. mágica: 3, Resiste: raio
+
+[en #50a63b9b667060d9]
+[pt]
+Luvas resistentes ao
+raio
+
+[en #95983bbff060ac7e]
+[pt]
+Luvas de gigante
+
+[en #b8055e7fc09d462c]
+[pt]
+Defesa: 10
+Protege de Mini e gigantes
+
+[en #ad3d8af14aa3bf4b]
+[pt]
+Luvas que
+protegem de Mini
+
+[en #dbe0aaee0d6f0382]
+[pt]
+Luvas Genji
+
+[en #683ebd39f94d76bf]
+[pt]
+Defesa: 8, Def. mágica: 5
+
+[en #a8ff0e0adfd4307c]
+[pt]
+Luvas vindas de
+além-mar
+
+[en #2b783f95c5d349c0]
+[pt]
+Luvas de dragão
+
+[en #43ef0602d8aca0c5]
+[pt]
+Defesa: 9, Def. mágica: 6, Resiste: todos
+Protege de dragões
+
+[en #cfda4812360d9762]
+[pt]
+Luvas resistentes a
+fogo, gelo e raio
+
+[en #a862d7e47bb427a5]
+[pt]
+Luvas de cristal
+
+[en #d4a60a3de5478bc4]
+[pt]
+Defesa: 10, Def. mágica: 7
+Protege de mortos-vivos
+
+[en #84b88098b8850467]
+[pt]
+Luvas eficazes
+contra mortos-vivos
+
+[en #3c3201af82ddacc6]
+[pt]
+Bracelete de ferro
+
+[en #e7b0faf9a74d69c8]
+[pt]
+Defesa: 2, Def. mágica: 2
+
+[en #18ca3a62c56e874f]
+[pt]
+Um bracelete de
+ferro
+
+[en #3f34e2a0615b68f9]
+[pt]
+Anel de rubi
+
+[en #2d32e2f5aa2ff8ae]
+[pt]
+Defesa: 0, Def. mágica: 3
+Protege de Porco
+
+[en #d1177440889b78f1]
+[pt]
+Anel que protege
+de Porco
+
+[en #1ff243104c64b2c3]
+[pt]
+Bracelete de prata
+
+[en #383fce98b425bf58]
+[pt]
+Defesa: 4, Def. mágica: 4
+Protege de fantasmas
+
+[en #51e0541debf8645a]
+[pt]
+Bracelete resistente
+a espíritos
+
+[en #728b76cb05cfe9a9]
+[pt]
+Bracelete de força
+
+[en #e2ae11f2f51664da]
+[pt]
+Bracelete que
+aumenta a força do
+lutador
+
+[en #9716ccb174550c28]
+[pt]
+Bracelete rúnico
+
+[en #f9668061e4c6be0b]
+[pt]
+Defesa: 5, Def. mágica: 8
+Protege de Silêncio
+
+[en #4909e855fbb5380b]
+[pt]
+Bracelete que
+protege do Silêncio
+
+[en #4701bd693a65c5bd]
+[pt]
+Anel de cristal
+
+[en #edd63779cc10ab58]
+[pt]
+Defesa: 20, Def. mágica: 12
+Protege de Confusão, Sono e dragões
+
+[en #443182f511e17ed6]
+[pt]
+Protege de
+Confusão, Sono e
+Paralisia
+
+[en #c7d62b2c9a950c4a]
+[pt]
+Brac. de diamante
+
+[en #4eec6aaa97286a6c]
+[pt]
+Defesa: 6, Def. mágica: 8, Resiste: raio
+
+[en #1ec16af81f4e38b3]
+[pt]
+Bracelete resistente
+ao raio
+
+[en #d1a34c5549ba4cde]
+[pt]
+Anel protetor
+
+[en #65688c2304b13752]
+[pt]
+Defesa: 10, Def. mágica: 12, Resiste: todos
+
+[en #2299fdf74d0aaaa5]
+[pt]
+Anel resistente a
+fogo, gelo e raio
+
+[en #01be7fffe65b522f]
+[pt]
+Anel amaldiçoado
+
+[en #592863a8cc368420]
+[pt]
+Defesa: 0
+Um anel amaldiçoado...
+
+[en #29cebc8f4a64254c]
+[pt]
+Anel maldito que
+aumenta os
+atributos dos
+objetos de proteção
+
+[en #db3f5255e45f8763]
+[pt]
+Fragmento de bomba
+
+[en #edc425cb81412eec]
+[pt]
+Tem o mesmo efeito da magia Fogo
+
+[en #baadf2023d5da374]
+[pt]
+Tem o mesmo
+efeito da magia
+Fogo
+
+[en #681a74d1406375be]
+[pt]
+Pavio de bomba
+
+[en #edc421cb81412820]
+[pt]
+Tem o mesmo efeito da magia Fogo+
+
+[en #baadee023d5d9ca8]
+[pt]
+Tem o mesmo
+efeito da magia
+Fogo+
+
+[en #3b3cd2502ab10720]
+[pt]
+Vento antártico
+
+[en #7fd16f675ce1f678]
+[pt]
+Pedra com o mesmo efeito da magia Gelo
+
+[en #6c4e50cec0a74c1a]
+[pt]
+Pedra com o
+mesmo efeito da
+magia Gelo
+
+[en #87af0a5df25520a1]
+[pt]
+Vento ártico
+
+[en #7fd174675ce1fef7]
+[pt]
+Pedra com o mesmo efeito da magia Gelo+
+
+[en #6c4e4dcec0a74701]
+[pt]
+Pedra com o
+mesmo efeito da
+magia Gelo+
+
+[en #14a1c71f08835b7e]
+[pt]
+Ira de Zeus
+
+[en #d954c3fd86e404c9]
+[pt]
+Estátua com o mesmo efeito da magia Raio
+
+[en #cf20523d89594a2b]
+[pt]
+Estátua com o
+mesmo efeito da
+magia Raio
+
+[en #dc2fba5289f6b741]
+[pt]
+Ira celestial
+
+[en #53665bcc4a850be4]
+[pt]
+Estátua com o mesmo efeito da magia Raio+
+
+[en #90acfe5eb1ee8d10]
+[pt]
+Estátua com o
+mesmo efeito da
+magia Raio+
+
+[en #4e17590680bbd0a9]
+[pt]
+Pó de estrelas
+
+[en #24892269b352262a]
+[pt]
+Areia com o mesmo efeito da magia Cometa
+
+[en #0f1dd3e65f8bf37a]
+[pt]
+Areia com o mesmo
+efeito da magia
+Cometa
+
+[en #9e661d1aeff45b7b]
+[pt]
+Beijo de Lilith
+
+[en #f49b66f377158057]
+[pt]
+Estátua com o mesmo efeito da magia Osmose
+
+[en #f779171f044c0bfd]
+[pt]
+Estátua com o
+mesmo efeito da
+magia Osmose
+
+[en #0a9da3864bdf780d]
+[pt]
+Presa de vampiro
+
+[en #a4b0efc02ec69109]
+[pt]
+Presa com o mesmo efeito da magia Drenar
+
+[en #b7c050cf205e6f55]
+[pt]
+Presa com o
+mesmo efeito da
+magia Drenar
+
+[en #80ba970f70b545d9]
+[pt]
+Vinho de Baco
+
+[en #3c429b24df43503f]
+[pt]
+Vinho com o mesmo efeito da magia Fúria
+
+[en #23f49fd525f3d2f3]
+[pt]
+Vinho com o
+mesmo efeito da
+magia Fúria
+
+[en #a71fec5d4046714b]
+[pt]
+Sandálias de Hermes
+
+[en #456b87903530adcd]
+[pt]
+Sandálias com o mesmo efeito da magia Pressa
+
+[en #d10261b356b7693d]
+[pt]
+Sandálias com o
+mesmo efeito da
+magia Pressa
+
+[en #46280f300a8fac63]
+[pt]
+Ampulheta de bronze
+
+[en #dc87acfb368ed2db]
+[pt]
+Ampulheta que lança a magia Parar por pouco tempo
+
+[en #6346a2b2f63eaff3]
+[pt]
+Ampulheta que
+lança a magia Parar
+por pouco tempo
+
+[en #4caff608f7a95ee2]
+[pt]
+Ampulheta de prata
+
+[en #596499addff8ba46]
+[pt]
+Ampulheta que lança a magia Parar por um tempo
+
+[en #cee06d2636e5cd70]
+[pt]
+Ampulheta que
+lança a magia Parar
+por um tempo
+
+[en #4cf3c32b57f93579]
+[pt]
+Ampulheta de ouro
+
+[en #0bcd69fec11dc25b]
+[pt]
+Ampulheta que lança a magia Parar por muito tempo
+
+[en #4b814ff20a8a4927]
+[pt]
+Ampulheta que
+lança a magia Parar
+por muito tempo
+
+[en #b87f53a7accc3245]
+[pt]
+Seda de aranha
+
+[en #a7ab2bb153a52715]
+[pt]
+Fio com o mesmo efeito da magia Lentidão
+
+[en #b072c7127c7aa145]
+[pt]
+Fio com o mesmo
+efeito da magia
+Lentidão
+
+[en #a1e024dc1ef9fe57]
+[pt]
+Chamariz
+
+[en #c4cd84481d66dd5a]
+[pt]
+Boneco com o mesmo efeito da magia Imagem
+
+[en #5d92124660c7568a]
+[pt]
+Boneco com o
+mesmo efeito da
+magia Imagem
+
+[en #92fee2ecbfc184f2]
+[pt]
+Presa vermelha
+
+[en #1220210975e4f86f]
+[pt]
+Presa de um dragão que cospe fogo
+
+[en #c7eec426adf7fdc3]
+[pt]
+Presa de um dragão
+que cospe fogo
+
+[en #e3ff279bfa984884]
+[pt]
+Presa branca
+
+[en #00c79ada7b4de5d0]
+[pt]
+Presa de um dragão que sopra gelo
+
+[en #e99cb7717824171c]
+[pt]
+Presa de um dragão
+que sopra gelo
+
+[en #f40769c1ff0df18d]
+[pt]
+Presa azul
+
+[en #e524993e15c511af]
+[pt]
+Presa de um dragão que solta raios
+
+[en #6f030e6a2031467b]
+[pt]
+Presa de um dragão
+que solta raios
+
+[en #6fa654fa57516381]
+[pt]
+Cortina de luz
+
+[en #066cb87ab6a9b648]
+[pt]
+Cortina com o mesmo efeito da magia Espelho
+
+[en #99bbc27921745a88]
+[pt]
+Cortina com o
+mesmo efeito da
+magia Espelho
+
+[en #71fbb5a5c8d691c8]
+[pt]
+Núcleo de bomba
+
+[en #5b13d5c74baef77f]
+[pt]
+Bomba que causa dano em troca da vida de quem a usa
+
+[en #089bcb33068e46a3]
+[pt]
+Bomba que causa
+dano em troca da
+vida de quem a usa
+
+[en #14dc88e536825ee1]
+[pt]
+Cortina lunar
+
+[en #faac70db18c04457]
+[pt]
+Cortina que anula ataques diretos e lança Espelho
+
+[en #b505fddbcc40e78b]
+[pt]
+Cortina que anula
+ataques diretos e
+lança Espelho
+
+[en #72117f5d6037033d]
+[pt]
+Sino silencioso
+
+[en #5ffca118ce5e86ff]
+[pt]
+Sino com o mesmo efeito da magia Silêncio
+
+[en #3ebc02857bbe2faf]
+[pt]
+Sino com o mesmo
+efeito da magia
+Silêncio
+
+[en #8b15302cc221be65]
+[pt]
+Tambor de Gaia
+
+[en #c1bbba8d8fa25030]
+[pt]
+Tambor com o mesmo efeito da magia Tremor
+
+[en #c3e5e38baef60b94]
+[pt]
+Tambor com o
+mesmo efeito da
+magia Tremor
+
+[en #f2e6f3bb262537e9]
+[pt]
+Cristal
+
+[en #846aeb2c054ebdf3]
+[pt]
+Cristal que emite uma luz sagrada
+
+[en #3e65301ed5d60b1b]
+[pt]
+Cristal que emite
+uma luz sagrada
+
+[en #cc0dae9d38a89764]
+[pt]
+Bigode de coeurl
+
+[en #4b1187f73741f766]
+[pt]
+Bigode com o mesmo efeito da magia Morte
+
+[en #41ae693b774fd036]
+[pt]
+Bigode com o
+mesmo efeito da
+magia Morte
+
+[en #20b93564b4a83223]
+[pt]
+Livro de invocação
+
+[en #90f0a8174e4d1604]
+[pt]
+Livro que invoca um Eidolon ao acaso
+
+[en #4cce97d9c946d620]
+[pt]
+Livro que invoca um
+Eidolon ao acaso
+
+[en #d1611731af646640]
+[pt]
+Bestiário
+
+[en #d184155ee9c7fdaa]
+[pt]
+Livro com o mesmo efeito da magia Libra
+
+[en #aae36a9bf989109a]
+[pt]
+Livro com o mesmo
+efeito da magia
+Libra
+
+[en #368541daf0ba3c20]
+[pt]
+Despertador
+
+[en #31527247d67cc254]
+[pt]
+Relógio que cura o Sono de todo o grupo
+
+[en #4c245fe77b732fc4]
+[pt]
+Relógio que cura o
+Sono de todo o
+grupo
+
+[en #525de0712ea3e650]
+[pt]
+Chifre de unicórnio
+
+[en #c35e9fa6b9f5788d]
+[pt]
+Cura Sono, Paralisia, Confusão e Fúria de todo o grupo
+
+[en #8d04c17159020bdf]
+[pt]
+Cura Sono, Paralisia,
+Confusão e Fúria de
+todo o grupo
+
+[en #7866bc9bf27c602a]
+[pt]
+Poção
+
+[en #729c1b5b2bd8e375]
+[pt]
+Recupera alguns PV
+
+[en #42743875b9e231f9]
+[pt]
+Recupera alguns PV
+
+[en #7d7835dd3bb4be9a]
+[pt]
+Poção maior
+
+[en #7dfd0ca655f3db71]
+[pt]
+Recupera bastantes PV
+
+[en #6ab009c68502b99f]
+[pt]
+Recupera bastantes
+PV
+
+[en #255697a5826e57d1]
+[pt]
+Poção X
+
+[en #58077b2ffb5baf51]
+[pt]
+Recupera muitos PV
+
+[en #c4169e88559d5581]
+[pt]
+Recupera muitos PV
+
+[en #203bc055ff776f0b]
+[pt]
+Éter
+
+[en #728b1d5b2bca73a8]
+[pt]
+Recupera alguns PM
+
+[en #427f0a75b9ebeb54]
+[pt]
+Recupera alguns PM
+
+[en #6bc5c968ca282a02]
+[pt]
+Éter seco
+
+[en #7e073ea655fc84ec]
+[pt]
+Recupera bastantes PM
+
+[en #6a9f0bc684f449d2]
+[pt]
+Recupera bastantes
+PM
+
+[en #20bbf15993e1222a]
+[pt]
+Elixir
+
+[en #31507f8c905598d0]
+[pt]
+Recupera todos os PV e PM
+
+[en #1301bfcec37cf31e]
+[pt]
+Recupera todos os
+PV e PM
+
+[en #bf3e679118b972b0]
+[pt]
+Pluma de fênix
+
+[en #45deb854c04f598d]
+[pt]
+Cura KO
+
+[en #ef37215e254d75d6]
+[pt]
+Agulha de ouro
+
+[en #a2add6b7c0cedc50]
+[pt]
+Cura Pedra
+
+[en #265bbfa1c3b5612f]
+[pt]
+Beijo de donzela
+
+[en #871092b0dd1718e3]
+[pt]
+Cura Sapo
+
+[en #c24b21b17b4dc7aa]
+[pt]
+Marreta
+
+[en #937c0beb9a1cb60c]
+[pt]
+Cura Mini
+
+[en #22f499d2dcb93796]
+[pt]
+Ração de dieta
+
+[en #dcf55502add9885d]
+[pt]
+Cura Porco
+
+[en #88e7d6ee06eb8538]
+[pt]
+Ervas de eco
+
+[en #3dbf07e4c438c1b2]
+[pt]
+Cura Silêncio
+
+[en #5fc22fdbe11533a0]
+[pt]
+Colírio
+
+[en #ab0cb36b0c5ea0be]
+[pt]
+Cura Cegueira
+
+[en #c17596b1a5d65617]
+[pt]
+Antídoto
+
+[en #41291527d859fb27]
+[pt]
+Cura Veneno
+
+[en #1f152e00912ee85b]
+[pt]
+Cruz
+
+[en #5091c725719b7043]
+[pt]
+Cura Maldição
+
+[en #b7441e10ef13388d]
+[pt]
+Remédio
+
+[en #62a9cb2be6ac92a6]
+[pt]
+Cura todos os estados alterados, menos KO
+
+[en #80d407d861fe6c7a]
+[pt]
+Cura todos os
+estados alterados,
+menos KO
+
+[en #f632fdb5449b4ece]
+[pt]
+Sirene
+
+[en #a44c29fbf1b392b5]
+[pt]
+Alarme que atrai monstros
+
+[en #0d2936969ae73049]
+[pt]
+Alarme que atrai
+monstros
+
+[en #19056dcfa8346114]
+[pt]
+Maçã de ouro
+
+[en #8af8b0b0363e5714]
+[pt]
+Aumenta os PV máximos em 100
+
+[en #57b12ee098e0c13a]
+[pt]
+Aumenta os PV
+máximos em 100
+
+[en #88d03998c83507a0]
+[pt]
+Maçã de prata
+
+[en #cacc9176b1cf2468]
+[pt]
+Aumenta os PV máximos em 50
+
+[en #eb711daa982442aa]
+[pt]
+Aumenta os PV
+máximos em 50
+
+[en #f7d4fb44490fa99e]
+[pt]
+Gota de soma
+
+[en #82f099f212a86aad]
+[pt]
+Aumenta os PM máximos em 10
+
+[en #f5b7aea808068817]
+[pt]
+Aumenta os PM
+máximos em 10
+
+[en #24cfe1fb1b394080]
+[pt]
+Barraca
+
+[en #dc0792f32b8dbba5]
+[pt]
+Recupera PV e PM do grupo (pode ser usada no mapa)
+
+[en #d914ab2946fce775]
+[pt]
+Recupera PV e PM
+do grupo (pode ser
+usada no mapa)
+
+[en #dd0a3118b6f7507e]
+[pt]
+Cabana
+
+[en #dcea2b947a90236d]
+[pt]
+Recupera todos os PV e PM do grupo (pode ser usada
+no mapa)
+
+[en #89a97eb5779ab7d1]
+[pt]
+Recupera todos os
+PV e PM do grupo
+(pode ser usada no
+mapa)
+
+[en #e41a31b36b788b26]
+[pt]
+Lali-ho picante
+
+[en #701c83b0c59b2da8]
+[pt]
+Amor! Leitura! Amor à leitura!
+
+[en #40e8de7f52074a8a]
+[pt]
+Amor! Leitura!
+Amor à leitura!
+
+[en #49fe290de1db64ee]
+[pt]
+Saída de emergência
+
+[en #f7745b6f416f68d7]
+[pt]
+Permite sair na hora de uma masmorra
+
+[en #b56b163885e85a21]
+[pt]
+Permite sair na
+hora de uma
+masmorra
+
+[en #3102c5b0f61d9576]
+[pt]
+Pão de gnomo
+
+[en #5e4f7ea7817c458d]
+[pt]
+Pão com o mesmo efeito da magia Visão
+
+[en #11ae6b5717ced49d]
+[pt]
+Pão com o mesmo
+efeito da magia
+Visão
+
+[en #d93c7f59a075765e]
+[pt]
+Goblin
+
+[en #4bfbad05ff1ad51c]
+[pt]
+Permite que Rydia aprenda Goblin
+
+[en #c8d4761c5ea9cbd6]
+[pt]
+Permite que Rydia
+aprenda Goblin
+
+[en #f7c3d7a7c824f7b1]
+[pt]
+Bomba
+
+[en #7db6021ac996e3db]
+[pt]
+Permite que Rydia aprenda Bomba
+
+[en #ce970b2b75461209]
+[pt]
+Permite que Rydia
+aprenda Bomba
+
+[en #31ae69b6c87992f5]
+[pt]
+Cocatriz
+
+[en #0723134485f2d7a3]
+[pt]
+Permite que Rydia aprenda Cocatriz
+
+[en #2d8ba221f497357d]
+[pt]
+Permite que Rydia
+aprenda Cocatriz
+
+[en #9fb534c7eea8a51e]
+[pt]
+Devora-mentes
+
+[en #bcea78703f9c4a10]
+[pt]
+Permite que Rydia aprenda Devora-mentes
+
+[en #4093d30efd2b8726]
+[pt]
+Permite que Rydia
+aprenda
+Devora-mentes
+
+[en #44a9ac9dd7567f4a]
+[pt]
+Apagado
+
+[en #40be676a3c0aac5b]
+[pt]
+Carteira de sócio
+
+[en #d5bf0c98b69b736b]
+[pt]
+Prova de que você é sócio da taberna A Graça do Rei
+
+[en #b73ffeefaaccede1]
+[pt]
+Prova de que você
+é sócio da taberna
+A Graça do Rei
+
+[en #08c5f1b3454ea7cc]
+[pt]
+Sinete de cornalina
+
+[en #3040dfc8c294b1a7]
+[pt]
+Anel entregue pelo rei de Baron
+
+[en #f9f5e98bb8849bad]
+[pt]
+Anel entregue pelo
+rei de Baron
+
+[en #131c646bd53ba160]
+[pt]
+Chave de Baron
+
+[en #6ade53242d958134]
+[pt]
+Chave que abre uma porta em Baron
+
+[en #6f6393fc1766533a]
+[pt]
+Chave que abre
+uma porta em
+Baron
+
+[en #bd3e484716b663ef]
+[pt]
+Pérola de areia
+
+[en #a22c0836bd422930]
+[pt]
+Remédio que alivia a febre do deserto
+
+[en #062c53859da53664]
+[pt]
+Remédio que alivia a
+febre do deserto
+
+[en #6970990416055999]
+[pt]
+Cristal da Terra
+
+[en #a0b390ef0de0a506]
+[pt]
+Cristal que traz as bênçãos da terra
+
+[en #b1642603cee0fcd0]
+[pt]
+Cristal que traz as
+bênçãos da terra
+
+[en #deb2a3c068325ab7]
+[pt]
+Pedra de magma
+
+[en #734d9903ae140f9d]
+[pt]
+Pedra cheia do poder do magma
+
+[en #25ca54f9a1c69799]
+[pt]
+Pedra cheia do
+poder do magma
+
+[en #c198a12f85cfce78]
+[pt]
+Colar de Luca
+
+[en #0e8880bfcd871d75]
+[pt]
+Um colar que pertence a Luca
+
+[en #dabbd6f331450be7]
+[pt]
+Um colar que
+pertence a Luca
+
+[en #ae9ab576d22cdca8]
+[pt]
+Erva sussurrante
+
+[en #6f3201f88be49cea]
+[pt]
+Erva misteriosa que traz sons distantes
+
+[en #74c142c99b2db5ee]
+[pt]
+Erva misteriosa que
+traz sons distantes
+
+[en #dcaf8189a05c0f9b]
+[pt]
+Cristal das Trevas
+
+[en #1ba4796265f6de3d]
+[pt]
+Um cristal do mundo subterrâneo
+
+[en #e9fd3a14df28cc83]
+[pt]
+Um cristal do
+mundo subterrâneo
+
+[en #b1556619bf97077a]
+[pt]
+Cauda de rato
+
+[en #6dfb0de061e70be2]
+[pt]
+Cauda de rato, a prova de um herói
+
+[en #43a7147edb88dd98]
+[pt]
+Cauda de rato, a
+prova de um herói
+
+[en #d4c0aa4aee3ce5d1]
+[pt]
+Adamantita
+
+[en #2bc9925b4fe0825e]
+[pt]
+Metal valioso e duríssimo
+
+[en #a3a706751eeb8b64]
+[pt]
+Metal valioso e
+duríssimo
+
+[en #81e762cbca57bc07]
+[pt]
+Frigideira
+
+[en #2be1ecc3d588e167]
+[pt]
+Frigideira forjada com amor
+
+[en #5a7f1eaa557a2a35]
+[pt]
+Frigideira forjada
+com amor
+
+[en #e3e939cf8b5b056d]
+[pt]
+Cauda rosa
+
+[en #540ba2a0644ef44a]
+[pt]
+Uma cauda rosa
+
+[en #4af4575137f35a04]
+[pt]
+Chave de Lugae
+
+[en #5df9b3caed864a85]
+[pt]
+Chave que pertence ao Dr. Lugae
+
+[en #9e45affe4f7c60bf]
+[pt]
+Chave que pertence
+ao Dr. Lugae
+
+[en #2a31fb18e1b01876]
+[pt]
+Matéria escura
+
+[en #4b632014c53c8398]
+[pt]
+Mão divina
+
+[en #d17fb9d365c54511]
+[pt]
+Ataque: 0, Elemento: sagrado
+Eficaz contra fantasmas e mortos-vivos
+
+[en #a83b034d5afe722e]
+[pt]
+Garras com poder
+sagrado
+
+[en #5bb5bea77a2f9093]
+[pt]
+Harpa de Apolo
+
+[en #dcf288768edc2231]
+[pt]
+Ataque: 60, Elemento: fogo
+Eficaz contra dragões
+
+[en #d94ef6c6b34e73b3]
+[pt]
+Harpa com o poder
+do deus do sol
+
+[en #5f83fa751b686c4b]
+[pt]
+Adaga de Tritão
+
+[en #b37fe9090dbe1576]
+[pt]
+Ataque: 62
+Ao ser usado, lança Inundação
+
+[en #1e7c162377e6de7f]
+[pt]
+Lâmina curta com o
+poder do deus do
+mar
+
+[en #0f63ba743ac37a48]
+[pt]
+Maça de serafim
+
+[en #c5f31d8cbef1b49f]
+[pt]
+Ataque: 50
+Ao ser usado, lança Esuna
+
+[en #bd8fdab080f327cb]
+[pt]
+Maça com poder
+curativo
+
+[en #55e0f86f814b85e6]
+[pt]
+Martelo de Thor
+
+[en #be4f7e1bb0016c4a]
+[pt]
+Ataque: 140, Elemento: raio
+Ao ser usado, lança Relâmpago
+
+[en #3eef191e5f362a69]
+[pt]
+Martelo com o
+poder do deus do
+trovão
+
+[en #49330ab9baecad70]
+[pt]
+Portadora da luz
+
+[en #72405c5b2c702904]
+[pt]
+Espada sagrada
+cheia de poder
+divino
+
+[en #8eaadd7c156072e8]
+[pt]
+Dedo indicador
+
+[en #23bb1dfa05abd486]
+[pt]
+Espada sagrada
+eficaz contra flans
+
+[en #496133f79354350a]
+[pt]
+Excalipar
+
+[en #61f6fa1da1413d4a]
+[pt]
+Ataque: 1
+
+[en #2a999699942ebb10]
+[pt]
+Uma famosa espada
+sagrada
+
+[en #3d222efa1e83a049]
+[pt]
+Lança de Abel
+
+[en #d6f732676b338d1c]
+[pt]
+Lança lendária com
+um tornado dentro
+
+[en #0c8b0e62bb787099]
+[pt]
+Marreta de clarão
+
+[en #8d85c6195bdaec6b]
+[pt]
+Martelo com uma
+energia térmica
+explosiva dentro
+
+[en #107621bac7edfe99]
+[pt]
+Luvas dragontinas
+
+[en #916bcc90bf3ee309]
+[pt]
+Luvas que
+aumentam o poder
+do dragontino
+
+[en #173b57f48b66533d]
+[pt]
+Luvas de Hanzo
+
+[en #1156395a5fed483f]
+[pt]
+Luvas que
+aumentam o poder
+do ninja
+
+[en #c8b8c68842308f84]
+[pt]
+Bracelete marcial
+
+[en #8006325da94b7b7b]
+[pt]
+Bracelete que
+aumenta o poder
+do monge
+
+[en #7e6196f42ad50d28]
+[pt]
+Anel branco
+
+[en #53cb3e4cddd54f5c]
+[pt]
+Anel que aumenta o
+poder do mago
+branco
+
+[en #57995f6a2a1828be]
+[pt]
+Anel da névoa
+
+[en #dd2d670ccdfa7fab]
+[pt]
+Anel que aumenta o
+poder do invocador
+
+[en #07cef52522e66665]
+[pt]
+Anel da harmonia
+
+[en #a6eae60dca67fb42]
+[pt]
+Anel que aumenta o
+poder do bardo
+
+[en #7d01109a53441e6a]
+[pt]
+Estrelas gêmeas
+
+[en #63873e0534d9ef87]
+[pt]
+Permitem usar a
+magia suprema
+quando usadas em
+par
+
+[en #0d816a67de72991b]
+[pt]
+•Experiência
+
+[en #014cba3a3eb2fdf7]
+[pt]
+Item de teste
+
+[en #8195b0101a572dfc]
+[pt]
+•Gil obtidos
+
+[en #b43f9ca0bc05955f]
+[pt]
+•Tempo de espera
+
+[en #59655a3963916af8]
+[pt]
+•PM gastos
+
+[en #2861c8c92d988cb0]
+[pt]
+•Saber de itens
+
+[en #c1c5ff03f13f5c5a]
+[pt]
+•Alcance
+
+[en #b0b5ee3505e92a80]
+[pt]
+•Atrair ataques
+
+[en #5ec6d1d869ca2984]
+[pt]
+•Tesouro
+
+[en #74c7c75b6261cb29]
+[pt]
+•Tesouro raro
+
+[en #448f50f669f1d9f2]
+[pt]
+Traje valente
+
+[en #a56ea21b708d61b9]
+[pt]
+Defesa: 22, Def. mágica: 8
+Protege de Maldição
+
+[en #f4eb823488765366]
+[pt]
+Traje que protege
+da Maldição
+
+[en #7223e7a45176e5a6]
+[pt]
+Jaqueta vermelha
+
+[en #a2b77eb354af8316]
+[pt]
+Defesa: 21, Def. mágica: 12, Resiste: fogo
+
+[en #aba836e11363783c]
+[pt]
+Jaqueta resistente
+ao fogo
+
+[en #85d47b8d84883523]
+[pt]
+Túnica do sábio
+
+[en #7fc8fc347ada7337]
+[pt]
+Defesa: 19, Def. mágica: 15
+Protege de Silêncio e magos
+
+[en #a2c73b0a42e7b802]
+[pt]
+Túnica que protege
+do Silêncio
+
+[en #659cf5108893e290]
+[pt]
+Túnica dos lordes
+
+[en #80e6ebe112e4ed85]
+[pt]
+Defesa: 19, Def. mágica: 18, Resiste: todos
+
+[en #5bea309f284e64c3]
+[pt]
+Túnica resistente a
+fogo, gelo e raio
+
+[en #739ea2aaeab451d1]
+[pt]
+Armadura isolante
+
+[en #45843a2ef07e429b]
+[pt]
+Másc. tigre branco
+
+[en #50487f2ad5a65eca]
+[pt]
+Defesa: 8, Def. mágica: 3
+Protege de Paralisia
+
+[en #cc8fb3e6b32e6fa8]
+[pt]
+Máscara que
+protege da Paralisia
+
+[en #5284f4710b6a3484]
+[pt]
+Gorro vermelho
+
+[en #7c05e341ea34a80e]
+[pt]
+Defesa: 10, Def. mágica: 12, Resiste: fogo
+
+[en #3bb73a5842681453]
+[pt]
+Gorro resistente ao
+fogo
+
+[en #28ab35b5226453d8]
+[pt]
+Hipnocoroa
+
+[en #f385966232c50a29]
+[pt]
+Defesa: 7, Def. mágica: 16
+Protege de Porco, Mini e Sapo
+
+[en #23a1d783dd25acc1]
+[pt]
+Coroa que protege
+de Sapo, Mini e
+Porco
+
+[en #448160171054cb7f]
+[pt]
+Capuz de gato
+
+[en #d5aae93ae6644c84]
+[pt]
+Defesa: 7, Def. mágica: 18, Resiste: gelo
+
+[en #83b4eb798321e7bb]
+[pt]
+Capuz resistente ao
+gelo
+
+[en #c2f80ca88c77afd6]
+[pt]
+Elmo isolante
+
+[en #912e426cc57f95ba]
+[pt]
+Nirvana
+
+[en #3459dfe1b46c7625]
+[pt]
+Ataque: 80
+Ao ser usado, lança Espelho
+
+[en #85b85637851c4b8e]
+[pt]
+Cajado com o poder
+do reflexo
+
+[en #9c7380c392844bbe]
+[pt]
+Vara de Asura
+
+[en #3dc0dcd86d96d432]
+[pt]
+Ataque: 80, Elemento: sagrado
+Ao ser usado, lança Sagrado
+
+[en #0f2fb6bcf28941cc]
+[pt]
+Vara com poder
+sagrado
+
+[en #4fbffb33b1db9b0b]
+[pt]
+Katana de Sasuke
+
+[en #cb1a19b371a974cb]
+[pt]
+A katana de um
+ninja lendário
+
+[en #7a51ac8603bcb31c]
+[pt]
+Mutsunokami
+
+[en #86e4fa968382bc1a]
+[pt]
+Ataque: 75
+Ao ser usado, lança Imagem
+
+[en #df4a4d37f9834e73]
+[pt]
+Uma famosa espada
+lendária
+
+[en #d01ffad22107d9a2]
+[pt]
+Chicote místico
+
+[en #a30d9a7f2855d596]
+[pt]
+Ataque: 100, Elemento: sagrado
+Pode paralisar o inimigo
+
+[en #e78c6c936136bde1]
+[pt]
+Chicote com poder
+sagrado
+
+[en #dfe3a0df73c6ef78]
+[pt]
+Arco de Perseu
+
+[en #b7ccea5901c3b9e6]
+[pt]
+Ataque: 90
+
+[en #04ded48052ad4a2f]
+[pt]
+Arco que foi de um
+herói lendário
+
+[en #8c03a49a76a8535a]
+[pt]
+Flechas de Perseu
+
+[en #7f13a9e98374d214]
+[pt]
+Flechas que foram
+de um herói
+lendário
+
+[en #b2c6a88325c9ecde]
+[pt]
+Presa de tigre
+
+[en #337c4db01be0f43b]
+[pt]
+Ataque: 0
+Pode paralisar o inimigo
+
+[en #af06b9b70ee68500]
+[pt]
+Garras que podem
+paralisar
+
+[en #a9bfeacaabdeab26]
+[pt]
+Garras de dragão
+
+[en #7017815df8d68167]
+[pt]
+Ataque: 0, Elemento: sagrado
+Eficaz contra dragões
+
+[en #6b45a94cf0cd7f37]
+[pt]
+Garras eficazes
+contra dragões
+
+[en #3b47106a6d515b4f]
+[pt]
+Harpa de Loki
+
+[en #d900751b79893aa0]
+[pt]
+Ataque: 98
+Eficaz contra todos os monstros
+
+[en #c42d9ba762df741c]
+[pt]
+A harpa suprema
+
+[en #8c8244d0f7008515]
+[pt]
+Sol nascente
+
+[en #53aa73927d5e11ad]
+[pt]
+A arma de
+arremesso suprema
+
+[en #cd41198a7cf2ed62]
+[pt]
+Adaga assassina
+
+[en #f0139fdab141f7ce]
+[pt]
+Ataque: 85
+Pode matar na hora o inimigo
+
+[en #c5f5a18f4cad5123]
+[pt]
+Adaga que pode
+matar de um só
+golpe
+
+[en #4abb88dd60e6e65b]
+[pt]
+Machado gigante
+
+[en #4ca9a1ee301821d1]
+[pt]
+Ataque: 150
+Pode envenenar o inimigo
+
+[en #37a34aa613ec825f]
+[pt]
+O machado
+supremo, que
+também pode
+envenenar
+
+[en #c0fd5cad0863d626]
+[pt]
+Bambu do porco
+
+[en #be2ede007944653f]
+[pt]
+Espada de bambu
+que pode
+transformar em
+porco
+
+[en #1cea73ec15179844]
+[pt]
+Escudo do herói
+
+[en #756b72f7b8fc67e0]
+[pt]
+Defesa: 10, Def. mágica: 10
+
+[en #2d58a42d0a99978d]
+[pt]
+Escudo que só um
+verdadeiro herói
+pode usar
+
+[en #ee95c7d0e5e4ee4d]
+[pt]
+Túnica arco-íris
+
+[en #c74acc517adaeb97]
+[pt]
+Defesa: 25, Def. mágica: 15, Resiste: todos
+
+[en #8069754e590f303c]
+[pt]
+Vestido resistente
+aos ataques
+mágicos
+
+[en #7ec1e0cd73849f65]
+[pt]
+Vestido branco
+
+[en #286a33e3b5ecf6b1]
+[pt]
+Vestido
+branquíssimo,
+resistente a
+mortos-vivos
+
+[en #ceff9013a6a260df]
+[pt]
+Traje de chocobo
+
+[en #30cb5750bd962d16]
+[pt]
+Traje de chocobo
+que protege de
+Veneno
+
+[en #5ad7f52fd5c729fb]
+[pt]
+Traje de gatinha
+
+[en #b732ce3342614783]
+[pt]
+Traje de gata que
+protege de Veneno
+
+[en #661d5d7714b51d82]
+[pt]
+Maximiliana
+
+[en #8ce323e8a5656cfe]
+[pt]
+Armadura feita com
+técnicas muito
+refinadas
+
+[en #02a1c4828ab1b27d]
+[pt]
+Armadura de César
+
+[en #173455e208774020]
+[pt]
+Armadura com o
+nome de um antigo
+imperador
+
+[en #d8c2eff209b96b1b]
+[pt]
+Removido deste jogo
+Existe o mesmo item, mas estes são dados do GBA
+
+[en #d68ce631c1e9ad44]
+[pt]
+A armadura de um
+dragontino lendário
+
+[en #da824bc68ec00876]
+[pt]
+Colete assassino
+
+[en #bf647d1a6daabaaa]
+[pt]
+Colete que protege
+de Veneno, Pedra e
+Paralisia
+
+[en #2d42f07011bd3c9e]
+[pt]
+Traje de combate
+
+[en #4f9e0614e69ed072]
+[pt]
+Roupa que protege
+de Maldição, Porco e
+Sapo
+
+[en #35cde18d9fef0264]
+[pt]
+Colete de Vishnu
+
+[en #5c733a149fc2a5fd]
+[pt]
+Colete resistente a
+todos os elementos
+
+[en #4e3002c59bd93e73]
+[pt]
+Pedaço de ferro
+
+[en #ea08d688fad8c630]
+[pt]
+Um pedaço de ferro enferrujado
+
+[en #c4b9064173489f16]
+[pt]
+Um pedaço de ferro
+enferrujado
+
+[en #dd93195bf66706b4]
+[pt]
+Água pura
+
+[en #1365b2429bf9b202]
+[pt]
+Água pura, limpa e fresca
+
+[en #8056b9d80095662c]
+[pt]
+Água pura, limpa e
+fresca
+
+[en #1bbf3811b531286c]
+[pt]
+Água suja
+
+[en #c3c16461c2006616]
+[pt]
+Água preta e suja
+
+[en #b25b0acd2165ed30]
+[pt]
+Água preta e suja
+
+[en #431b5fe14d4ffee4]
+[pt]
+Mel
+
+[en #bcb17f6687f5af2b]
+[pt]
+Os ursos adoram
+
+[en #e590e042238cafbc]
+[pt]
+Lenha
+
+[en #94b25890f5e0f71f]
+[pt]
+Madeira para acender o fogo
+
+[en #08606e40ee780337]
+[pt]
+Madeira para
+acender o fogo
+
+[en #2333d7e3e52b61c1]
+[pt]
+Tocha
+
+[en #af6c1b6ca7bcbb99]
+[pt]
+Uma tocha acesa
+
+[en #0372ef73608484ac]
+[pt]
+Boneca
+
+[en #cf24f45533335938]
+[pt]
+Uma boneca bonitinha
+
+[en 319 #cf24f45533335938]
+[pt]
+Uma boneca
+bonitinha
+
+[en #0312a363102b63df]
+[pt]
+Boneco de velho
+
+[en #6c10f5c37d2430cd]
+[pt]
+Um boneco não tão bonitinho
+
+[en #3cab207f7d079247]
+[pt]
+Um boneco não tão
+bonitinho
+
+[en #506b6a19d12f414c]
+[pt]
+Chave
+
+[en #ff86a7562d95cd3e]
+[pt]
+A pequena chave de uma porta
+
+[en 321 #ff86a7562d95cd3e]
+[pt]
+A pequena chave de
+uma porta
+
+[en #ba52c27e5c887ba7]
+[pt]
+Megaelixir
+
+[en #67143a921c1de0dc]
+[pt]
+Recupera todos os PV e PM do grupo
+
+[en #5401b89e9a90ce62]
+[pt]
+Recupera todos os
+PV e PM do grupo
+
+[en #baf7294f79be4aa3]
+[pt]
+Lança ensanguentada
+
+[en #39fbbda45c124400]
+[pt]
+Uma lança manchada de sangue
+
+[en #936bdfc6fe47aea6]
+[pt]
+Uma lança
+manchada de
+sangue
+
+[en #790e13d14b002120]
+[pt]
+Harpa de sangue
+
+[en #f77f8dc147242468]
+[pt]
+Harpa que pode acalmar a alma
+
+[en #9780f0b4ee4bfa4e]
+[pt]
+Harpa que pode
+acalmar a alma
+
+[en #0bb988360ff14638]
+[pt]
+Espada larga
+
+[en #8b6040117cf11fe1]
+[pt]
+Uma espada comum
+
+[en #9d239af619f4e770]
+[pt]
+Espada longa
+
+[en #e03ed9d3c9072f36]
+[pt]
+Espada de lâmina
+comprida
+
+[en #6aceb49ecb9f2782]
+[pt]
+Espada de ferro
+
+[en #e915646d0303ff65]
+[pt]
+Uma espada de
+ferro
+
+[en #3ab4b67f32b041a0]
+[pt]
+Espada de coral
+
+[en #b8b71d4be2acd968]
+[pt]
+Ataque: 38, Elemento: raio
+
+[en #4c9bdbf9541e91a3]
+[pt]
+Espada carregada
+de raios
+
+[en #9f767ff409cea58a]
+[pt]
+Escudo de bronze
+
+[en #bf9824e154afd81d]
+[pt]
+Um escudo de
+bronze
+
+[en #f7abf97ac2c28147]
+[pt]
+Elmo de bronze
+
+[en #3576395d67e57358]
+[pt]
+Um elmo de bronze
+
+[en #86338424bb5a7b58]
+[pt]
+Elmo de aço
+
+[en #555fa357f6381022]
+[pt]
+Defesa: 7, Def. mágica: 1
+
+[en #d47c8ac4a9c34d7d]
+[pt]
+Um elmo de aço
+
+[en #bfe1ab48b30457e2]
+[pt]
+Arm. de bronze
+
+[en #564f034db831f84f]
+[pt]
+Defesa: 4, Def. mágica: 1
+
+[en #7fa192af2519aa42]
+[pt]
+Uma armadura de
+bronze
+
+[en #96116756de2e8fa5]
+[pt]
+Cota de malha
+
+[en #a6023e0f5c7cb380]
+[pt]
+Armadura feita de
+elos de corrente
+
+[en #7de040d1b3370870]
+[pt]
+Arm. de placas
+
+[en #631461e2c43d9cb2]
+[pt]
+Defesa: 15, Def. mágica: 2
+
+[en #347dbc09e84068a5]
+[pt]
+Armadura
+reforçada com
+placas de aço
+
+[en #f77a303a99445874]
+[pt]
+Dardo
+
+[en #b7e4f25901d8595f]
+[pt]
+Ataque: 22
+
+[en #d7c1e5734141e806]
+[pt]
+Lança pequena e
+fácil de usar
+
+[en #3f63fd1dfb166a5b]
+[pt]
+Tridente
+
+[en #f1c85d72e09187db]
+[pt]
+Ataque: 31, Elemento: raio
+
+[en #4b19cb38ac947173]
+[pt]
+Lança carregada de
+raios
+
+[en #9a6162f0767b1dcb]
+[pt]
+Partasana
+
+[en #b7ddea5901d22d19]
+[pt]
+Ataque: 42
+
+[en #1208f4a1cb820ef1]
+[pt]
+Lança de ponta
+comprida e afiada
+
+[en #d64e77e6c1eb6353]
+[pt]
+Espada do rei
+
+[en #673128d67850eb8a]
+[pt]
+Espada usada pelo
+rei de Baron
+
+[en #8147cb9e1dcbf3ab]
+[pt]
+Alfanje
+
+[en #37bb28410c6c371e]
+[pt]
+Espada curva de um
+só gume
+
+[en #c4e4ea22b260b605]
+[pt]
+Roupa de treino
+
+[en #581a2cad7a7daa81]
+[pt]
+Defesa: 9, Def. mágica: 2
+
+[en #2261120bcd03e4c8]
+[pt]
+Roupa resistente
+para treinar
+
+[en #9e78db7c831cf6ad]
+[pt]
+Escudo grande
+
+[en #afa19435f7ea4efe]
+[pt]
+Um grande escudo
+de ferro
+
+[en #bfb1d5c38ee6a401]
+[pt]
+Turbante
+
+[en #701d79582420b225]
+[pt]
+Defesa: 6
+
+[en #c31373af43680b92]
+[pt]
+Turbante resistente,
+bom para viajar
+
+[en #09d4704c0e03962d]
+[pt]
+Cauda azul
+
+[en #ce20ac00dd69990a]
+[pt]
+Uma cauda azul
+
+[en #5ff39a1969eddcde]
+[pt]
+Anel de flan
+
+[en #ee2c9ecf50715e8c]
+[pt]
+Defesa: 7
+Protege de flans
+
+[en #5a626d4cab2a3f7f]
+[pt]
+Anel com um flan
+em relevo
+
+[en #1e1451c5cf75a371]
+[pt]
+Anel veloz
+
+[en #7383e4667a10d1ac]
+[pt]
+Defesa: 1, Def. mágica: 5
+
+[en #875a63038e04ab97]
+[pt]
+Anel que torna você
+mais veloz
+
+[en #2dcdf7e9c5deae07]
+[pt]
+Martelo
+
+[en #0ce13647fae110d9]
+[pt]
+Ataque: 20
+Eficaz contra máquinas
+
+[en #398b2107b6a2a209]
+[pt]
+Mais ferramenta do
+que arma
+
+[en #7ff55fec1b884a33]
+[pt]
+Roupa de menino
+
+[en #45fb2e1548cf4095]
+[pt]
+Defesa: 3, Def. mágica: 3
+Protege de Porco, Mini e Sapo
+
+[en #b0c0c98ad9a2cfe1]
+[pt]
+Roupa para um
+menino
+
+[en #c526e5a302345275]
+[pt]
+Roupa de menina
+
+[en #c3d8b20cbd3cdfff]
+[pt]
+Roupa para uma
+menina
+
+[en #17fa7dd61286656d]
+[pt]
+Uma faca de ferro
+
+[en #9357e823f15b88bb]
+[pt]
+Adaga
+
+[en #b7e8785901db72e8]
+[pt]
+Ataque: 12
+
+[en #f2f2234e705f5795]
+[pt]
+Uma faca de
+combate
+
+[en #5835ccf4ad355d2f]
+[pt]
+Roupa de guerreiro
+
+[en #f82b2d62882471ad]
+[pt]
+Defesa: 10
+Protege de Porco, Mini e Sapo
+
+[en #41436190dd2a8511]
+[pt]
+Roupa para um
+guerreiro
+
+[en #f483023cfaad2bfc]
+[pt]
+Roupa de palhaço
+
+[en #739809fed415ceaa]
+[pt]
+Roupa para um
+palhaço
+
+[en #f5705ad84a2f75b5]
+[pt]
+Roupa de mago
+
+[en #586020e0e52830e5]
+[pt]
+Defesa: 5, Def. mágica: 5
+Protege de Porco, Mini e Sapo
+
+[en #b25ac66a51293f8b]
+[pt]
+Roupa para um
+mago
+
+[en #48b9cd3db3f17e64]
+[pt]
+Roupa de anjo
+
+[en #9aadae31b9cb741c]
+[pt]
+Defesa: 5, Def. mágica: 5
+Protege de estados alterados e demônios
+
+[en #de1b78c3fc537cce]
+[pt]
+Roupa para um
+anjo
+
+[en #5a801660c0e7d187]
+[pt]
+Tiara
+
+[en #564f014db831f4e9]
+[pt]
+Defesa: 4, Def. mágica: 7
+
+[en #b097ddf9fd5daffa]
+[pt]
+Tiara cheia de
+poder mágico
+
+[en #4c55dec768e899e9]
+[pt]
+Túnica de mago
+
+[en #b9c21d2a72705729]
+[pt]
+Defesa: 6, Def. mágica: 5
+
+[en #69893b8d95f2fc62]
+[pt]
+Túnica para um
+mago
+
+[en #3e407825f3717b2b]
+[pt]
+Machado de guerra
+
+[en #34b1bcc5aee950c7]
+[pt]
+Machado grande,
+feito para o
+combate
+
+[en #807320921472f072]
+[pt]
+Arm. com chifres
+
+[en #a881c1ea22f3185b]
+[pt]
+Defesa: 12, Def. mágica: 2
+
+[en #e25fe2661de6857c]
+[pt]
+Armadura robusta
+com chifres
+
+[en #d8f061298dafd286]
+[pt]
+Elmo com chifres
+
+[en #683eb939f94d6ff3]
+[pt]
+Defesa: 8, Def. mágica: 1
+
+[en #ad4ac9531a8fd8fe]
+[pt]
+Elmo robusto com
+chifres
+
+[en #cf871c36855a3a33]
+[pt]
+Tomahawk
+
+[en #713c890e0045d1e0]
+[pt]
+Um machado de
+arremesso
+
+[en #88e28b5b3050da9e]
+[pt]
+Minério Kokkol
+
+[en #96b7857763ed026d]
+[pt]
+Minério de primeira, com o nome do artesão Kokkol
+
+[en #4f3df039eaf752f1]
+[pt]
+Minério de primeira,
+com o nome do
+artesão Kokkol
+
+[en #c65bd3025080839b]
+[pt]
+Chicote
+
+[en #9ca559791b3e4ef2]
+[pt]
+Ataque: 10
+Pode paralisar o inimigo
+
+[en #e8632b3910660a36]
+[pt]
+Um chicote comum
+
+[en #d6d9d163f0f567ec]
+[pt]
+Vara curativa
+
+[en #dea5abfd69abe458]
+[pt]
+Ataque: 9
+Ao ser usado, recupera PV
+
+[en #81fbc1ea65bde7f3]
+[pt]
+Vara com poder
+curativo
+
+[en #9ef74e181920cee6]
+[pt]
+Cauda verde
+
+[en #193fc95683b2079b]
+[pt]
+Uma cauda verde
+
+[en #d64d9531892d815a]
+[pt]
+Agartita
+
+[en #688c32420efbe402]
+[pt]
+Minério descoberto em Agart
+
+[en #0eaa578a571b5c9a]
+[pt]
+Minério descoberto
+em Agart
+
+[en #78a0089d6e76d28b]
+[pt]
+Mola de mitril
+
+[en #99a7329c5bac60db]
+[pt]
+Uma mola feita de mitril
+
+[en #e2988405bc698b05]
+[pt]
+Uma mola feita de
+mitril
+
+[en #33838bda0d443bf9]
+[pt]
+Parafuso de mitril
+
+[en #7ad07f04e86ad429]
+[pt]
+Um parafuso feito de mitril
+
+[en #4d0bd75c4589b25f]
+[pt]
+Um parafuso feito
+de mitril
+
+[en #b0ffe1acb3296791]
+[pt]
+Porca de mitril
+
+[en #c027ef5261b45809]
+[pt]
+Uma porca feita de mitril
+
+[en #774e404dc4d6f37f]
+[pt]
+Uma porca feita de
+mitril
+
+[en #f8aac078a8f496e6]
+[pt]
+Peitoral de bronze
+
+[en #564f044db831fa02]
+[pt]
+Defesa: 4, Def. mágica: 2
+
+[en #25251a5a2ba814f1]
+[pt]
+Um peitoral de
+bronze
+
+[en #ae360eec4f97dee7]
+[pt]
+Peitoral de prata
+
+[en #778038b7a11fb823]
+[pt]
+Defesa: 7, Def. mágica: 4
+Protege de fantasmas
+
+[en #4c29161b2dde75f8]
+[pt]
+Um peitoral de
+prata
+
+[en #2786a3094e048eb6]
+[pt]
+Hipermunhequeira
+
+[en #564f054db831fbb5]
+[pt]
+Defesa: 4, Def. mágica: 3
+
+[en #6dca4a1955b67387]
+[pt]
+Munhequeira que
+aumenta muito a
+força
+
+[en #7a3827647326827c]
+[pt]
+Vestido de rosas
+
+[en #581a2dad7a7dac34]
+[pt]
+Defesa: 9, Def. mágica: 5
+
+[en #2af19eb49d34f74a]
+[pt]
+Vestido com
+estampa de rosas e
+uma fenda
+
+[en #bdf86905d32425b2]
+[pt]
+Soco-inglês
+
+[en #61f6fb1da1413efd]
+[pt]
+Ataque: 0
+
+[en #cbde1b0648a944bf]
+[pt]
+Soco-inglês de ferro
+
+[en #edd63349ac6ac908]
+[pt]
+Punhos Kaiser
+
+[en #03440e854bb9d247]
+[pt]
+Aumentam a força
+na luta corpo a
+corpo
+
+[en #5288df56af44ab86]
+[pt]
+Cauda vermelha
+
+[en #5f92a1c066179257]
+[pt]
+Uma cauda vermelha
+
+[en 375 #5f92a1c066179257]
+[pt]
+Uma cauda
+vermelha
+
+[en #f582430939fa1d78]
+[pt]
+Faixa de chakra
+
+[en #b2af713efbe06a71]
+[pt]
+Defesa: 5, Def. mágica: 5
+Protege de Veneno, Cegueira, Silêncio e Sono
+
+[en #26984482f1db54da]
+[pt]
+Faixa que desperta
+o poder oculto
+
+[en #9e78a9f5b332e0f4]
+[pt]
+Traje de genin
+
+[en #ba71e13a3a19e4c8]
+[pt]
+Roupa dos ninjas de
+baixo escalão
+
+[en #663c37cb82c92962]
+[pt]
+Traje de shinobi
+
+[en #06f9d60ee318b514]
+[pt]
+Roupa dos ninjas
+experientes
+
+[en #cabe74ab93a0b21e]
+[pt]
+Cauda preta
+
+[en #3b6d2c340a481253]
+[pt]
+Uma cauda preta
+
+[en #26bd7de36d70504e]
+[pt]
+Espiral psíquica
+
+[en #c42b10c576fe8674]
+[pt]
+Ataque: 14
+Ao ser usado, lança Confusão
+
+[en #698cac0db4a6119f]
+[pt]
+Cajado encantado
+com Confusão
+
+[en #56a89b11de2a46b1]
+[pt]
+Cartão de sócio
+
+[en #053408f1142c5e50]
+[pt]
+Prova de que você é sócio da taberna A Graça da
+Rainha
+
+[en #a414d6c52b93b2ee]
+[pt]
+Prova de que você
+é sócio da taberna
+A Graça da Rainha
+
+[en #2411f175968fd4ee]
+[pt]
+Cartão VIP
+
+[en #0d40d90e81b8c898]
+[pt]
+Prova de que você é sócio d'O Imperador
+
+[en #3db73497d4635ba8]
+[pt]
+Prova de que você
+é sócio d'O
+Imperador
+
+[en #94450bb7a72149e9]
+[pt]
+Vara de feiticeiro
+
+[en #899dbaf36af20e5c]
+[pt]
+Ataque: 21, Elemento: fogo, gelo e raio
+Ao ser usado, fere o inimigo
+
+[en #173b90adc94bef05]
+[pt]
+Vara carregada de
+magia negra
+
+[en #afdef373909a585f]
+[pt]
+Chicote da rainha
+
+[en #c47dd8cc3b7a54d6]
+[pt]
+Ataque: 5
+Pode transformar em porco o inimigo
+
+[en #9d958a451c7ed734]
+[pt]
+Chicote que a
+rainha adora
+
+[en #99c367fe184bedb0]
+[pt]
+Meias da rainha
+
+[en #d29afdded66e28a5]
+[pt]
+Defesa: 5, Def. mágica: 5
+Protege de Porco, Confusão e Paralisia
+
+[en #739158ccb1b4b0c6]
+[pt]
+Meias que a rainha
+adora
+
+[en #334971201006f8bd]
+[pt]
+Máscara da rainha
+
+[en #3d4ee60766ea2561]
+[pt]
+Defesa: 1, Def. mágica: 1
+Protege de Cegueira, Silêncio, Mini e Fúria
+
+[en #875cf5e7fbde3ace]
+[pt]
+Máscara que a
+rainha adora
+
+[en #ac5db9136fc0598b]
+[pt]
+Luvas da rainha
+
+[en #b9dbc4aa75fd0891]
+[pt]
+Defesa: 2, Def. mágica: 2
+Protege de Veneno, Sapo e Pedra
+
+[en #947e4ba649a9f917]
+[pt]
+Luvas que a rainha
+adora
+
+[en #350f360defbaf402]
+[pt]
+Cajado protetor
+
+[en #45dce5f905dee039]
+[pt]
+Ataque: 15
+Ao ser usado, lança Proteção
+
+[en #aa3cea20a2caa91d]
+[pt]
+Cajado com poder
+defensivo
+
+[en #24f751cc084ec78c]
+[pt]
+Véu místico
+
+[en #bbd25774fcb2444d]
+[pt]
+Defesa: 8, Def. mágica: 8, Resiste: sagrado
+Protege de Maldição
+
+[en #a83a5f020306ce2d]
+[pt]
+Véu com poder
+sagrado
+
+[en #797f106c6a809c3e]
+[pt]
+Talismã
+
+[en #ff2e623748935089]
+[pt]
+Defesa: 2, Def. mágica: 12
+
+[en #2aafcd8ba3b5882a]
+[pt]
+Bracelete com uma
+joia mágica
+
+[en #403d6687acef02ce]
+[pt]
+Túnica vermelha
+
+[en #efee11bec52c3cc3]
+[pt]
+Defesa: 11, Def. mágica: 9
+
+[en #7b76dba9fec3d8c8]
+[pt]
+Túnica para quem
+usa magia
+
+[en #11ddbb7bd612a427]
+[pt]
+Estrela solitária
+
+[en #4f92311f4296e49f]
+[pt]
+Defesa: 3, Def. mágica: 5
+Reduz a 3/4 o gasto de PM na batalha
+
+[en #97e28214df641c2f]
+[pt]
+Joia que reduz o
+gasto de PM a 3/4
+na batalha
+
+[en #7c4b28ae74265f3e]
+[pt]
+Kodachi
+
+[en #b7e87e5901db7d1a]
+[pt]
+Ataque: 14
+
+[en #8c98fa1053e8fb60]
+[pt]
+Uma katana curta
+
+[en #09eac8f3827cf53c]
+[pt]
+Bumerangue de metal
+
+[en #b7e87c5901db79b4]
+[pt]
+Ataque: 16
+
+[en #b4a36e701858538c]
+[pt]
+Arma de arremesso
+feita de ferro
+
+[en #f6291039989266ba]
+[pt]
+Shuriken em cruz
+
+[en #4c81072caff6b3a2]
+[pt]
+Ataque: 40
+Para usar com o comando Lançar
+
+[en #258d9d1129b53ef6]
+[pt]
+Kogarasu
+
+[en #020321d252502932]
+[pt]
+Katana de dois
+gumes
+
+[en #7cfd060dc0237e56]
+[pt]
+Testeira de aço
+
+[en #6196f8f7678fed06]
+[pt]
+Faixa reforçada com
+ferro
+
+[en #040184ce21e579ab]
+[pt]
+Cauda roxa
+
+[en #35727b4ff3442164]
+[pt]
+Uma cauda roxa
+
+[en #0836606ebdc104aa]
+[pt]
+Chakram
+
+[en #b7e4f05901d855f9]
+[pt]
+Ataque: 24
+
+[en #0a44f6399699c625]
+[pt]
+Arma de arremesso
+circular
+
+[en #0c6673dcafc2e8c2]
+[pt]
+Máscara de goblin
+
+[en #7ee6e2f1d6109108]
+[pt]
+Defesa: 7, Def. mágica: 5
+Protege de Cegueira
+
+[en #28d14f873241690f]
+[pt]
+Máscara que
+protege de Cegueira
+
+[en #f25707528f9dc170]
+[pt]
+Manto de névoa
+
+[en #30fda84262190a2f]
+[pt]
+Defesa: 8, Def. mágica: 8
+Protege de Veneno
+
+[en #3cdf588fe579e83b]
+[pt]
+Roupa tão leve que
+parece névoa
+
+[en #ff2df89652ce67da]
+[pt]
+Caça-tesouros
+
+[en #4a4dfbf9b007e396]
+[pt]
+Defesa: 2, Def. mágica: 1
+Aumenta um pouco a frequência dos tesouros
+
+[en #5df9c76dc401ba2a]
+[pt]
+Com este bracelete
+fica um pouco mais
+fácil achar tesouros
+
+[en #e1de55f9c4d60ffb]
+[pt]
+Cereja carmesim
+
+[en #db6ab82ef746ee97]
+[pt]
+Ataque: 26, Elemento: fogo
+
+[en #9e27cf4612b6a3bc]
+[pt]
+Katana de lâmina
+carmesim
+
+[en #1e5c7aef07d0a927]
+[pt]
+Gume alado
+
+[en #ad91a25973397fc2]
+[pt]
+Arma de arremesso
+com lâminas
+
+[en #4c4b54dd00ce07fd]
+[pt]
+Anel rápido
+
+[en #fa585977c9368a21]
+[pt]
+Defesa: 4, Def. mágica: 4
+Reduz o tempo de espera
+
+[en #6649cfd22d80ba4c]
+[pt]
+Anel que reduz o
+tempo de espera
+
+[en #ed9812971b256557]
+[pt]
+Anel das memórias
+
+[en #cb8e79c86e2e13ed]
+[pt]
+Anel cheio de lembranças
+
+[en #4b4809f0f4c6d203]
+[pt]
+Anel cheio de
+lembranças
+
+[en #e2376d04ec6cfaa7]
+[pt]
+Amuleto das memórias
+
+[en #0201f7d27137c2d7]
+[pt]
+Colar cheio de lembranças
+
+[en #c589bcb503f14e0b]
+[pt]
+Colar cheio de
+lembranças
+
+[en #772ee829b6160984]
+[pt]
+Cauda branca
+
+[en #a7fcfd882fcb4959]
+[pt]
+Uma cauda branca
+
+[en #d8a8b277b3f0302d]
+[pt]
+Semente sussurrante
+
+[en #9a6d6a160db1fa6e]
+[pt]
+Semente da erva sussurrante
+
+[en #0e1d63567d6b38a2]
+[pt]
+Semente da erva
+sussurrante
+
+[en #4f5fd076cfb67dc4]
+[pt]
+Caderno de poeta
+
+[en #ee3d4f02826dc28c]
+[pt]
+Caderno com as ideias de um poeta
+
+[en #405326747403e9b8]
+[pt]
+Caderno com as
+ideias de um poeta
+
+[en #7da0adbf5ff9a2f2]
+[pt]
+Lira de bardo
+
+[en #812129e4430bd897]
+[pt]
+Harpa que os bardos costumam usar
+
+[en #c6c34553336ff87d]
+[pt]
+Harpa que os
+bardos costumam
+usar
+
+[en #c2917d754659ca8b]
+[pt]
+Ovo de pássaro gil
+
+[en #fc5c39ef1c064721]
+[pt]
+O ovo de um pássaro gil
+
+[en #4b7f6a9e8649af1f]
+[pt]
+O ovo de um
+pássaro gil
+
+[en #fdab3ab1c213c841]
+[pt]
+Harpa de prata
+
+[en #4114189ad129ac7f]
+[pt]
+Ataque: 15
+Eficaz contra fantasmas
+
+[en #489daa21386610db]
+[pt]
+Harpa eficaz contra
+espíritos
+
+[en #7168f92e0dac1d7e]
+[pt]
+Caderno com as ideias de um poeta
+
+[en #12ee0a158c6a44aa]
+[pt]
+Bracelete de gil
+
+[en #d4dd6b4ee95e1a91]
+[pt]
+Defesa: 4, Def. mágica: 1
+Multiplica por 1,5 os gil da batalha
+
+[en #c1d2d62e8a8ba819]
+[pt]
+Bracelete que dá 1,5
+vez mais gil depois
+da batalha
+
+[en #1aa5131995de0d45]
+[pt]
+Anel econômico
+
+[en #505cb135283ef4fa]
+[pt]
+Defesa: 2, Def. mágica: 2
+Dobra o efeito dos itens curativos na batalha
+
+[en #00a715a5f4597e64]
+[pt]
+Anel que dobra o
+efeito dos itens na
+batalha
+
+[en #0678a7037077513e]
+[pt]
+Buquê
+
+[en #829f44493451d085]
+[pt]
+Um buquê de flores do castelo de Damcyan
+
+[en #e84f7697197f8341]
+[pt]
+Um buquê de flores
+do castelo de
+Damcyan
+
+[en #d4ee893d77172f39]
+[pt]
+Casaco de veludo
+
+[en #410622b0b6960283]
+[pt]
+Um casaco feito de
+veludo
+
+[en #2a62652b9f05f46e]
+[pt]
+Harpa negra
+
+[en #ca5bd3ac7400f8b9]
+[pt]
+Ataque: 25
+Pode cegar o inimigo
+
+[en #359ff17de832bbed]
+[pt]
+Harpa que pode
+cegar o inimigo
+
+[en #b8914fc50daa6587]
+[pt]
+Boina
+
+[en #3fad4711010bc87b]
+[pt]
+Defesa: 5, Def. mágica: 4
+
+[en #ddbdba59b442b192]
+[pt]
+Chapéu redondo e
+achatado
+
+[en #90f8dc59c2f50537]
+[pt]
+Cauda de ouro
+
+[en #f55f258ce460b880]
+[pt]
+Uma cauda de ouro
+
+[en #a9d26d170852c4d2]
+[pt]
+Cauda de prata
+
+[en #c0b4929231f221ad]
+[pt]
+Uma cauda de prata
+
+[en #52d23b55162608ec]
+[pt]
+Harpa da musa
+
+[en #f5b4ec16e0bec509]
+[pt]
+Ataque: 35, Elemento: sagrado
+Eficaz contra demônios, fantasmas e mortos-vivos
+
+[en #dd8be88b6e89d185]
+[pt]
+Harpa abençoada
+pelo deus da música
+
+[en #930ef18ffb1464dd]
+[pt]
+Gorro redondo
+
+[en #555f9d57f63805f0]
+[pt]
+Defesa: 7, Def. mágica: 7
+
+[en #12490971c5d4fa09]
+[pt]
+Um gorro redondo
+
+[en #f1a613d1975b0c4e]
+[pt]
+Chicote de gelo
+
+[en #5ef6791fad31bad8]
+[pt]
+Ataque: 38, Elemento: gelo
+Pode paralisar o inimigo
+
+[en #3c927515251e2d63]
+[pt]
+Chicote com o
+poder do gelo
+
+[en #3bd0e1bf84187a08]
+[pt]
+Bracelete de nível
+
+[en #70007e24788aa137]
+[pt]
+Defesa: 1
+Multiplica por 1,25 a EXP da batalha
+
+[en #8378ab7173f2286b]
+[pt]
+Bracelete que dá
+1,25 vez mais
+experiência depois
+da batalha
+
+[en #800f82dff46e8479]
+[pt]
+Cauda de bronze
+
+[en #d7a0990437a9bb3e]
+[pt]
+Uma cauda de bronze
+
+[en 431 #d7a0990437a9bb3e]
+[pt]
+Uma cauda de
+bronze
+
+[en #9365b2004527c04f]
+[pt]
+Hábito de exorcista
+
+[en #b4c53f5c05994c0e]
+[pt]
+Defesa: 11, Def. mágica: 6
+Protege de demônios
+
+[en #9da8935c1f3f8bbb]
+[pt]
+Hábito que protege
+dos espíritos
+
+[en #3ab1a28b4ae4ddce]
+[pt]
+Túnica de professor
+
+[en #a1880a5ebafb4f5c]
+[pt]
+Defesa: 10, Def. mágica: 5
+
+[en #22323cedfd7e05ad]
+[pt]
+Túnica usada pelos
+eruditos
+
+[en #af7f96679c7990ea]
+[pt]
+Lança dragontina
+
+[en #9b031e0b0060c33d]
+[pt]
+Ataque: 80, Elemento: sagrado
+
+[en #09f5681ac7114f95]
+[pt]
+Uma lança para um
+dragontino
+
+[en #cb7638db820feaed]
+[pt]
+Elmo da cruz
+
+[en #c5956f849c20fb16]
+[pt]
+Defesa: 9, Def. mágica: 1
+Protege de Cegueira
+
+[en #86e8e09e2e8260db]
+[pt]
+Elmo que protege
+de Cegueira
+
+[en #51dec2cd8ba2e648]
+[pt]
+Punhos de osso
+
+[en #7ff189c038cc48d3]
+[pt]
+Defesa: 7, Def. mágica: 1
+Protege de Veneno e mortos-vivos
+
+[en #6812de4d17ababd0]
+[pt]
+Cauda cinza
+
+[en #8f98321a932b9c1f]
+[pt]
+Uma cauda cinza
+
+[en #d644962539c52f0a]
+[pt]
+Mata-demônios
+
+[en #3a254cd9a288d873]
+[pt]
+Ataque: 82
+Eficaz contra demônios
+
+[en #74902f0bcded5a5d]
+[pt]
+Espada eficaz
+contra demônios
+
+[en #5c5f364f97b066a2]
+[pt]
+Obelisco
+
+[en #b7d06b5901c6caf0]
+[pt]
+Ataque: 85
+
+[en #460ad81d35be31c9]
+[pt]
+Marreta de guerra
+
+[en #32d7e533a8fa9af7]
+[pt]
+Ataque: 90
+Pode confundir o inimigo
+
+[en #d358b7947f4fc8dd]
+[pt]
+Martelo que pode
+causar Confusão
+
+[en #3db0b3d387ca1a6c]
+[pt]
+Túnica de ébano
+
+[en #1b20a798f1132a60]
+[pt]
+Defesa: 11, Def. mágica: 9
+Protege de mortos-vivos
+
+[en #cb00f2a854692d6d]
+[pt]
+Túnica carregada de
+poder mágico
+
+[en #2544773cbcb77e60]
+[pt]
+Espada de ébano
+
+[en #02016df5b5b508bd]
+[pt]
+Espada de lâmina
+escura e brilhante
+
+[en #d38768c6ba7c05b8]
+[pt]
+Cauda de ébano
+
+[en #2c8c5c2ea3a361e9]
+[pt]
+Uma cauda preta e brilhante
+
+[en #6a46ab3dfa186c7f]
+[pt]
+Uma cauda preta e
+brilhante
+
+[en #523d18741081ef68]
+[pt]
+Bracelete raro
+
+[en #e556456d46c1e013]
+[pt]
+Defesa: 3, Def. mágica: 1
+Aumenta um pouco a frequência dos tesouros raros
+
+[en #4a6c662d4e972dcf]
+[pt]
+Com ele fica um
+pouco mais fácil
+achar tesouros
+raros
+
+[en #15586e285f932ad3]
+[pt]
+Cajado do mestre
+
+[en #7071094c98bd57a7]
+[pt]
+Ataque: 42
+Ao ser usado, recupera PV
+
+[en #bf88732df7574bf1]
+[pt]
+Cajado com poder
+curativo
+
+[en #be0594c6d9732e8a]
+[pt]
+Prova de coragem
+
+[en #bee711c30cfc4380]
+[pt]
+Prova de quem busca um desafio maior
+
+[en #95e71c5b775cf3ad]
+[pt]
+Prova de quem
+busca um desafio
+maior
+
+[en #f90136e6c79b0580]
+[pt]
+Espada potenciadora
+
+[en #b7d0725901c6d6d5]
+[pt]
+Ataque: 82
+
+[en #f5779dcdd2d89830]
+[pt]
+Espada carregada
+de poder mágico
+
+[en #434580f7d9822e59]
+[pt]
+Concha
+
+[en #10eb95bd463a5da7]
+[pt]
+Uma concha de cozinha cheia de amor
+
+[en #afec395d651ca959]
+[pt]
+Uma concha de
+cozinha cheia de
+amor
+
+[en #17bba0baf2defc80]
+[pt]
+Cajado de Ramuh
+
+[en #1c2ccd8c5599e514]
+[pt]
+Cajado do raio que Ramuh entregou
+
+[en #818db062d112cfa4]
+[pt]
+Cajado do raio que
+Ramuh entregou
+
+[en #23d49e7ebad4be6a]
+[pt]
+Cristal de Shiva
+
+[en #a27c2f0603183677]
+[pt]
+Cristal de gelo que Shiva entregou
+
+[en #61e9d40a204f5acb]
+[pt]
+Cristal de gelo que
+Shiva entregou
+
+[en #c5280837d93951d8]
+[pt]
+Pluma de sílfide
+
+[en #8bb5c451565dc2b7]
+[pt]
+Pluma translúcida de uma sílfide
+
+[en #bf1d69f27b861e77]
+[pt]
+Pluma translúcida
+de uma sílfide
+
+[en #e1e76b12264c9976]
+[pt]
+Chocobo
+
+[en #2f150e569fa305c0]
+[pt]
+Permite que Rydia aprenda Chocobo
+
+[en #9507d8766bf0c83e]
+[pt]
+Permite que Rydia
+aprenda Chocobo
+
+[en #e0c98d5499783322]
+[pt]
+Corta-raios
+
+[en #252e1addf1e8a13f]
+[pt]
+Ataque: 35, Elemento: raio
+
+[en #d470290a1c872210]
+[pt]
+Espada com a força
+do raio
+
+[en #a6c22ba94061a1d6]
+[pt]
+Cota de ossos
+
+[en #6818810567c71bee]
+[pt]
+Defesa: 18, Def. mágica: 2
+Protege de Veneno e mortos-vivos
+
+[en #631d0fbaf7501c91]
+[pt]
+Resistente a
+mortos-vivos
+
+[en #5ac1b7065c6c5276]
+[pt]
+Cauda pequena
+
+[en #84372e5481b0d35f]
+[pt]
+Uma cauda pequena
+
+[en #b340a26eac8642f2]
+[pt]
+Cauda fedida
+
+[en #9ad46399542dc733]
+[pt]
+Uma cauda que fede
+
+[en 458 #9ad46399542dc733]
+[pt]
+Uma cauda que
+fede
+
+[en #5ad2bc065c7ace28]
+[pt]
+Causo pequeno
+
+[en #8441295481b91f65]
+[pt]
+Um causo pequeno
+
+[en #f17d5e941aede138]
+[pt]
+Falha pequena
+
+[en #b9e4f4d98541a272]
+[pt]
+Uma falha pequena?
+
+[en #8c153b00933955e1]
+[pt]
+Cauda arco-íris
+
+[en #88033bf99271511e]
+[pt]
+Uma cauda de cores fabulosas
+
+[en #9a913b4a600a4f5c]
+[pt]
+Uma cauda de cores
+fabulosas
+
+[en #6e7e90b71cfd199b]
+[pt]
+Vara restauradora
+
+[en #46bfe9ea432b2d4c]
+[pt]
+Ataque: 25
+Ao ser usado, recupera PV
+
+[en #25cdab65d717ff64]
+[pt]
+Vara com grande
+poder curativo
+
+[en #8d4f37803777c810]
+[pt]
+Cachecol de fogo
+
+[en #d6bbdee0285b1a6e]
+[pt]
+Defesa: 20, Def. mágica: 10, Absorve: fogo
+
+[en #7ac79a57c8036d9b]
+[pt]
+Cachecol carregado
+de fogo
+
+[en #41883b685cc9975b]
+[pt]
+Arma Última
+
+[en #5b62d33e27d29bb2]
+[pt]
+Ataque: 180
+
+[en #bf18e6e35d3079fb]
+[pt]
+Espada com o nome
+do monstro mais
+poderoso
+
+[en #b1aa99d2c874c3ec]
+[pt]
+Escudo adamantino
+
+[en #1229abca312a2c9d]
+[pt]
+Defesa: 15, Def. mágica: 15, Resiste: gelo
+Protege de Silêncio, Mini, Confusão e Maldição
+
+[en #cdf51258aa1663a7]
+[pt]
+Escudo feito de
+adamantita
+
+[en #0c577268734fafa5]
+[pt]
+Elmo adamantino
+
+[en #ab76e4858dfba0d2]
+[pt]
+Defesa: 25, Def. mágica: 10, Resiste: raio
+Protege de Cegueira, Sapo e morte súbita
+
+[en #cf19b215fb59754c]
+[pt]
+Elmo feito de
+adamantita
+
+[en #e24c4175862b8693]
+[pt]
+Luvas adamantinas
+
+[en #cb41e7afaafd7c44]
+[pt]
+Defesa: 20, Def. mágica: 10
+Protege de Fúria, Sono e Paralisia
+
+[en #6a2999b976371355]
+[pt]
+Luvas feitas de
+adamantita
+
+[en #f7abdf1054201e3e]
+[pt]
+Armadura rosa
+
+[en #c64b94339cfba40c]
+[pt]
+Defesa: 25, Def. mágica: 10
+Protege de estados alterados
+
+[en #7d758dc676ce4638]
+[pt]
+Uma armadura rosa
+minúscula
+
+[en #3764330bd6415cd8]
+[pt]
+Defesa: 4, Def. mágica: 6
+Reduz pela metade o gasto de PM na batalha
+
+[en #044f96ec17bf9967]
+[pt]
+Reduzem pela
+metade o gasto de
+PM na batalha
+
+[en #58fe7071d55fe2ae]
+[pt]
+Caça-tesouros v2
+
+[en #3de061eb2c8c30b7]
+[pt]
+Defesa: 3, Def. mágica: 3
+Aumenta a frequência dos tesouros
+
+[en #c74b4b62ba13a9c2]
+[pt]
+Ajuda a achar
+tesouros com mais
+frequência
+
+[en #d40881748309e3c3]
+[pt]
+Anel rápido v2
+
+[en #a3adb258955072d3]
+[pt]
+Defesa: 5, Def. mágica: 5
+Reduz muito o tempo de espera
+
+[en #3db580d645662022]
+[pt]
+Reduz muito o
+tempo de espera
+
+[en #df1cd6ac3a2e1dde]
+[pt]
+Bracelete de gil v2
+
+[en #f46677aac5a18814]
+[pt]
+Defesa: 5, Def. mágica: 5
+Dobra os gil da batalha
+
+[en #3cb6a726ff1617a5]
+[pt]
+Dobra os gil ganhos
+na batalha
+
+[en #8c148dfc5e7387e8]
+[pt]
+Brac. de nível v2
+
+[en #fdb045bba5ee058a]
+[pt]
+Defesa: 3, Def. mágica: 2
+Multiplica por 1,5 a EXP da batalha
+
+[en #92b15ed606df824a]
+[pt]
+Multiplica por 1,5 a
+EXP da batalha
+
+[en #120034e3fbb2e1c8]
+[pt]
+Bracelete raro v2
+
+[en #fc18e1f68554efdb]
+[pt]
+Defesa: 5, Def. mágica: 3
+Aumenta a frequência dos tesouros raros
+
+[en #98a8704de713dd14]
+[pt]
+Ajuda a achar
+tesouros raros com
+mais frequência
+
+[en #0380866f006cff16]
+[pt]
+Anel limite
+
+[en #ed56db6b446d49c0]
+[pt]
+Defesa: 3, Def. mágica: 2
+Aumenta o dano máximo possível
+
+[en #b002f86f63b09854]
+[pt]
+Aumenta o dano
+máximo possível
+
+[en #7f932baa227d530f]
+[pt]
+Anel traseiro
+
+[en #64ce11be283fe894]
+[pt]
+Defesa: 2, Def. mágica: 1
+Permite causar mais dano na fila de trás
+
+[en #336818252399c490]
+[pt]
+Permite causar mais
+dano na fila de trás
+
+[en #b3fd59e855d37f0f]
+[pt]
+Anel provocador
+
+[en #2b4cd58806cc95da]
+[pt]
+Defesa: 5, Def. mágica: 5
+Atrai os ataques inimigos para quem o usa
+
+[en #de45d904db81126d]
+[pt]
+Atrai os ataques
+inimigos para quem
+o usa
+
+[en #86c8ae0a7d659902]
+[pt]
+Espada de Tokita
+
+[en #55a7bb1a27ca03db]
+[pt]
+*ITEM DE TESTE* Atravessa qualquer proteção
+
+[en #3aae86fa63878fc5]
+[pt]
+Pode atravessar
+qualquer proteção
+
+[en #a6d26b5ccc70276b]
+[pt]
+Arm. de Akiyama
+
+[en #226e364e34b2e18e]
+[pt]
+*ITEM DE TESTE* Bloqueia qualquer ataque
+
+[en #946a638f8be95718]
+[pt]
+Bloqueia qualquer
+tipo de ataque
+
+[en #c69ee9945edbbf56]
+[pt]
+Traje final
+
+[en #8bee3c6d9bc2b252]
+[pt]
+Defesa: 30, Def. mágica: 15
+Protege de Porco, Mini e Sapo
+
+[en #063c7b5b51f8b662]
+[pt]
+A roupa mais forte
+que existe
+
+[en #601abcf3a64b20fe]
+[pt]
+Armadura azul
+
+[en #b0c0afc0c6bfb4e5]
+[pt]
+Defesa: 45, Def. mágica: 25
+Protege de dragões, máquinas e gigantes
+
+[en #f22e61b59c4effc3]
+[pt]
+Uma armadura azul
+e pesada
+
+[en #18486e54f0b30d6a]
+[pt]
+Livro revelador
+
+[en #82e301f2129cde09]
+[pt]
+Aumenta os PM máximos em 50
+
+[en #64a1aff292a0a68f]
+[pt]
+Aumenta os PM
+máximos em 50
+
+[en #38beb377000ca802]
+[pt]
+Um cristal que perdeu o brilho
+
+[en #6ed46984a61106f0]
+[pt]
+Um cristal que
+perdeu o brilho
+
+[en #1b9fab3bca4aab38]
+[pt]
+Escudo lunar
+
+[en #fd2dbfb0d00bbcba]
+[pt]
+Escudo feito de
+metal lunar
+
+[en #0c19c709cb32ffc1]
+[pt]
+Elmo lunar
+
+[en #0046a392088e27dc]
+[pt]
+Defesa: 14, Def. mágica: 10
+
+[en #86d3cd8ad0b20353]
+[pt]
+Elmo feito de metal
+lunar
+
+[en #206e0de039cd74d6]
+[pt]
+Armadura lunar
+
+[en #e8209509c5cfe5d8]
+[pt]
+Defesa: 30, Def. mágica: 12
+Protege de estados alterados
+
+[en #69d43e3aefd9f857]
+[pt]
+Armadura feita de
+metal lunar
+
+[en #c4b50f7abbcb372f]
+[pt]
+Luvas lunares
+
+[en #a881baea22f30c76]
+[pt]
+Defesa: 12, Def. mágica: 9
+
+[en #886cd2e7f8ccc738]
+[pt]
+Luvas feitas de
+metal lunar
+
+[en #ebb08368308586a3]
+[pt]
+Faca de fase
+
+[en #c36f0ed3407005e4]
+[pt]
+Ataque: 150
+Eficaz contra máquinas e gigantes
+
+[en #9dd24cdec85ccb44]
+[pt]
+Faca gravada com a
+máscara da morte
+
+[en #03595e0971e373b4]
+[pt]
+Traje de fase
+
+[en #576b839d6d8d4f17]
+[pt]
+Defesa: 60, Def. mágica: 30
+Protege de máquinas e gigantes
+
+[en #9a455a814dfbcc1c]
+[pt]
+Roupa que cobre o
+corpo inteiro
+
+[en #340a8fb5313326ec]
+[pt]
+Elmo de fase
+
+[en #8f11685dc4506a7e]
+[pt]
+Defesa: 25, Def. mágica: 10
+Protege de máquinas e gigantes
+
+[en #b6b4bc2ccc45cd9a]
+[pt]
+Elmo em forma de
+máscara da morte
+
+[en #159d5abce3662931]
+[pt]
+Punhos de fase
+
+[en #64dfe3de854c36b9]
+[pt]
+Defesa: 20, Def. mágica: 10
+Protege de máquinas e gigantes
+
+[en #0a8da1efb71a01de]
+[pt]
+Luvas gravadas com
+a máscara da
+morte
+
+[en #b47a5873b3728f91]
+[pt]
+Escudo de fase
+
+[en #19308bf0333667c8]
+[pt]
+Defesa: 15, Def. mágica: 15
+Protege de máquinas e gigantes
+
+[en #745526642940b2f4]
+[pt]
+Escudo gravado
+com a máscara da
+morte
+
+[en #f6ca0916c40a1dc2]
+[pt]
+Anel de teste
+
+[en #827d7778151582bd]
+[pt]
+*ITEM DE TESTE* Um anel muito prático
+
+[en #bbca092f41d1fc19]
+[pt]
+Um anel muito
+prático

@@ -1,0 +1,67 @@
+# Titles of the tales.
+# Each text of the game is after [en], and the Spanish one after [es], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #0c9be2c260c26834]
+[es]
+Historia de Rydia
+
+[en #e11f2ec56535321e]
+[es]
+Eidolones encadenados
+
+[en #8a822cead24527de]
+[es]
+Historia de Yang
+
+[en #04656370c7f21877]
+[es]
+El maestro de Fabul
+
+[en #4a92d46f92923b14]
+[es]
+Historia de Palom
+
+[en #499ea4d92a3a6979]
+[es]
+El viaje del mago
+
+[en #cd18beb9e3fdf03e]
+[es]
+Historia de Edge
+
+[en #d98367813e6d0fca]
+[es]
+El pulso de Babil
+
+[en #c8bfca20521273a0]
+[es]
+Historia de Porom
+
+[en #27c28a6147d9aa2b]
+[es]
+La ballena lunar desaparecida
+
+[en #2693be6ebca14b2c]
+[es]
+Historia de Edward
+
+[en #57e93e41c1b1ae64]
+[es]
+El sino de Damcyan
+
+[en #d6a3b42c0c89a51e]
+[es]
+Historia de los lunarios
+
+[en #d7b0d0f3337333a2]
+[es]
+El planeta azul que fue
+
+[en #198b3a7895d44f77]
+[es]
+Los cristales
+
+[en #e1153675b17bfd1f]
+[es]
+El devorador de planetas

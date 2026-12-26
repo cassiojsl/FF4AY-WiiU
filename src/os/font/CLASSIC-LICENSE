@@ -1,0 +1,5 @@
+classic.ttf is "Final Fantasy" by David Fens, 2013, made with FontStruct (https://fontstruct.com), under the FontStruct
+Non-Commercial License: it may not be used commercially.
+
+classic.bin is made from it by tools/make_font.py: its letters drawn as an image, in the form the game reads. The font has no
+accents, which are put over its letters there; the signs it lacks, such as the full stop, are those of pixel.ttf (PIXEL-LICENSE).

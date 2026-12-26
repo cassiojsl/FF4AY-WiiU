@@ -1,0 +1,190 @@
+# Where functions of ours (src/mods/) are called from the middle of the game's:  address | instruction | how | function | target
+# tools/hooks.py says what each means. Most of these places were found by ff4tay-recomp (tools/apply_hooks.py, GPL-3), for the same game.
+
+# World (src/mods/world.c). How long a step takes, set for the character the player moves, held to run or not.
+80020100 | cmpwi r3, 0x0 | before | hook_run
+80020114 | stw r22, 0x38(r29) | after | hook_step
+80020128 | stw r23, 0x38(r29) | after | hook_step
+# A step has ended in a town or a cave: a battle comes up if the number drawn is lower than this one of the map's.
+80020518 | lwz r0, 0x2a8(r24) | after | hook_encounter
+# The same on the map of the world, which has code of its own.
+80076630 | lwz r0, 0x2104(r21) | after | hook_encounter
+# A game was loaded, so the quicksave is forgotten: r5 is what is written over its mark. The title menu does it too, if it is not equal.
+80054918 | li r5, 0x0 | after | hook_quicksave_mark
+80034470 | cmpwi r3, 0x0 | before | hook_quicksave_equal
+800345E0 | cmpwi r3, 0x0 | before | hook_quicksave_equal
+800348A4 | cmpwi r3, 0x0 | before | hook_quicksave_equal
+80034A2C | cmpwi r3, 0x0 | before | hook_quicksave_equal
+80034CC0 | cmpwi r3, 0x0 | before | hook_quicksave_equal
+80034EDC | cmpwi r3, 0x0 | before | hook_quicksave_equal
+80033D10 | cmpwi r3, 0x0 | before | hook_quicksave_equal
+# The Band the members have put together is looked for. Those with this bit are only learned in the story.
+800A7598 | lbz r0, 0xc3(r31) | after | hook_band_flags
+# The step the main loop begins at: the logos.
+80031DEC | li r0, 0x1 | after | hook_first_step
+
+# The language (src/mods/translate.c): the one kept in system.bin, as the title starts; its picture in French; and a file that was read (r22 is
+# its name, r23 is 0, r3 and r4 are where it is and its size, in memory of its own).
+80033228 | clrlwi r3, r30, 24 | after | hook_language
+80033418 | lis r3, lbl_801BA540@ha | before | hook_title_picture | 80033428
+80046118 | lmw r19, 0x4c(r1) | before | hook_file
+
+# Battle (src/mods/battle.c). Does this spell affect bosses?
+8009313C | lbz r5, 0xb8(r3) | after | hook_spell_flags
+800A5F34 | lwz r0, 0x4c(r3) | after | hook_sight_boss
+8009CE70 | lwz r0, 0x4c(r6) | after | hook_scan_boss
+80094FBC | lwz r0, 0x4c(r26) | after | hook_bluff_boss
+800A05D4 | addi r23, r5, 0x2 | after | hook_bluff_more
+800A0634 | cmpwi r0, 0x6 | before | hook_bluff_most | 800A0644
+80087794 | lwz r0, 0x1d38(r30) | after | hook_targets
+# The speed that divides the wait for the next turn, already 1 or more: as a battle starts, after a command, Defend, Swap Rows and Life,
+8008DB18 | divw r3, r3, r0 | before | hook_turn_speed
+80098ADC | divw r3, r3, r0 | before | hook_turn_speed
+800A70A8 | divw r5, r5, r0 | before | hook_turn_speed
+800A7430 | divw r5, r5, r0 | before | hook_turn_speed
+800960CC | divw r3, r3, r0 | before | hook_turn_speed
+# and for a Band, as it charges and after it.
+8008FAA8 | divw r3, r3, r0 | before | hook_band_speed
+800A8308 | divw r3, r3, r0 | before | hook_band_speed
+# What each step of a battle adds to the gauges of turns and commands.
+8007D298 | lwz r0, 0xcc(r5) | after | hook_gauge
+8007D2B8 | lwz r0, 0xcc(r27) | after | hook_gauge
+8007D35C | lwz r0, 0xcc(r27) | after | hook_gauge
+8007D818 | divw. r0, r0, r5 | before | hook_exp_shares
+# Optimize has taken everything off, and would now put on the best.
+8005EC20 | bl fn_800614C8 | after | hook_optimize | 800604D8
+
+# The sounds asked for are played, once a frame of the game. The press of Minus is looked for there too (src/mods/party.c).
+80066980 | stwu r1, -0x10(r1) | whole | hook_frame
+
+# Auto battle (src/mods/auto.c). A turn has come: does the member act by themselves (r3)? The window of commands opens for one who waited.
+8007D388 | bl fn_8007C488 | after | hook_auto_turn
+8007D118 | bl fn_8007E2D4 | before | hook_auto_opens
+# Before and after a step of the battle, and after it is drawn.
+800792A4 | mr r3, r31 | before | hook_auto_step
+800792AC | lwz r3, 0x0(r31) | before | hook_auto_again
+80079388 | bl fn_80079828 | after | hook_auto_shown
+
+# Party setup (src/mods/party.c). On a map, was the button of the menu pressed? At which screen does it open? As it closes, is this person of
+# the map seen? Has this character to stay in the party? Was the button of the status pressed?
+8001F50C | bl fn_80045BB8 | after | hook_party_asked
+8001F550 | bl fn_8004C2D4 | before | hook_party_screen
+8001F7F4 | cmpwi r3, 0x0 | before | hook_party_same | 8001F9B8
+800523C8 | lbz r0, 0x1a80(r4) | after | hook_party_stays
+800524B0 | lbz r0, 0x1a80(r4) | after | hook_party_stays
+80052750 | bl fn_80045BB8 | after | hook_party_status
+
+# Maps (src/mods/maps.c). One has come from its file; the music it starts with; whether a condition of its events is met (r30); the
+# characters of a tale and a saved game were loaded.
+80026E30 | bl fn_80044368 | after | hook_map
+80027264 | extsb r0, r0 | after | hook_map_music
+80030A6C | mr r3, r30 | before | hook_condition
+8003BEF4 | stwu r1, -0x80(r1) | whole | hook_characters_loaded
+80054A74 | stwu r1, -0x40(r1) | whole | hook_game_loaded
+
+# Descriptions (src/mods/texts.c): the records of the Bands and of the commands of a battle, and of the spells, were loaded.
+8007AE34 | stwu r1, -0x60(r1) | whole | hook_bands_loaded
+8007A920 | stwu r1, -0x60(r1) | whole | hook_commands_loaded
+8003E484 | stwu r1, -0x90(r1) | whole | hook_spells_loaded
+
+# The bestiary (src/mods/catalog.c): the records of the enemies were loaded, and one was beaten.
+8003DB40 | stwu r1, -0x70(r1) | whole | hook_enemies_loaded
+8008EFEC | bl GetEnemyRecord | after | hook_beaten
+
+# The new Challenge Dungeon (src/mods/dungeon.c): a line of an event sets the party; a text is looked up, and found; can the game be saved?
+80022D74 | cmpwi r5, 0x17 | before | hook_dungeon_party
+8002A918 | bl fn_800677BC | before | hook_dungeon_text
+8002A91C | cmpwi r23, 0x0 | before | hook_dungeon_text_found
+800509D8 | bl fn_80053434 | before | hook_dungeon_saves | 800509DC
+
+# Covering goes on after a Band (src/mods/battle.c), in the two ways one starts.
+8008F638 | stw r24, 0x3e8(r16) | before | hook_cover_kept
+8008F640 | subi r0, r29, 0x1 | after | hook_cover_mask
+8008F9E4 | stw r25, 0x3e8(r23) | before | hook_cover_kept
+8008F9EC | subi r0, r26, 0x1 | after | hook_cover_mask
+
+# Erasing a saved game (src/mods/erase.c): a step of the list to save and of that to load, and the title over them.
+80050B6C | lwz r0, 0x1c(r3) | before | hook_list | 800512B8
+800512F0 | lwz r0, 0x1c(r3) | before | hook_list | 80051880
+8005BD40 | lwz r6, 0x0(r30) | before | hook_list_title
+
+# Back to the Blue Planet (src/mods/planet.c): the tale changes, and its slot was filled; a slot is read, and filled; a new game; where a ship leads.
+800469A4 | cmpwi r7, 0x0 | before | hook_tale_mode
+80046CD8 | mr r3, r19 | before | hook_tale_slot
+80054B58 | lwz r6, 0x0(r3) | before | hook_slot_read
+8005454C | stb r31, 0x37ff(r30) | before | hook_slot_filled
+80038964 | stwu r1, -0x10(r1) | before | hook_new_game
+8006BA94 | stw r0, 0x165c(r28) | before | hook_ship
+
+# The windows at the bottom of a battle (src/mods/windows.c): where one is drawn, and where each asks for the height, the margin and the width; the arrows.
+80082A78 | bl fn_800438AC | before | hook_bar_window
+80082F28 | bl fn_800438AC | before | hook_bar_window
+80083220 | bl fn_800438AC | before | hook_bar_window
+800835F8 | bl fn_800438AC | before | hook_bar_window
+80083970 | bl fn_800438AC | before | hook_bar_window
+80083C10 | bl fn_800438AC | before | hook_bar_window
+8008437C | bl fn_800438AC | before | hook_bar_window
+800848B8 | bl fn_800438AC | before | hook_bar_window
+80084BE4 | bl fn_800438AC | before | hook_bar_window
+80084FFC | bl fn_800438AC | before | hook_bar_window
+80085340 | bl fn_800438AC | before | hook_bar_window
+80085664 | bl fn_800438AC | before | hook_bar_window
+800858F8 | bl fn_800438AC | before | hook_bar_window
+80087C98 | bl fn_800438AC | before | hook_bar_window
+80088634 | bl fn_800438AC | before | hook_bar_window
+80090DD8 | bl fn_800438AC | before | hook_bar_window
+800913C8 | bl fn_800438AC | before | hook_bar_window
+80082824 | bl fn_800197AC | after | hook_bar_height
+8008293C | bl fn_800197AC | after | hook_bar_height
+800831AC | bl fn_800197AC | after | hook_bar_height
+800835A0 | bl fn_800197AC | after | hook_bar_height
+80083908 | bl fn_800197AC | after | hook_bar_height
+80084314 | bl fn_800197AC | after | hook_bar_height
+80084844 | bl fn_800197AC | after | hook_bar_height
+80084B74 | bl fn_800197AC | after | hook_bar_height
+80084FA4 | bl fn_800197AC | after | hook_bar_height
+800852D4 | bl fn_800197AC | after | hook_bar_height
+800855F0 | bl fn_800197AC | after | hook_bar_height
+800858A4 | bl fn_800197AC | after | hook_bar_height
+800885CC | bl fn_800197AC | after | hook_bar_height
+80090D40 | bl fn_800197AC | after | hook_bar_height
+80091344 | bl fn_800197AC | after | hook_bar_height
+8008281C | bl fn_800198C4 | after | hook_bar_margin
+80082978 | bl fn_800198C4 | after | hook_bar_margin
+800831D0 | bl fn_800198C4 | after | hook_bar_margin
+800835D0 | bl fn_800198C4 | after | hook_bar_margin
+8008392C | bl fn_800198C4 | after | hook_bar_margin
+80084338 | bl fn_800198C4 | after | hook_bar_margin
+80084868 | bl fn_800198C4 | after | hook_bar_margin
+80084BB0 | bl fn_800198C4 | after | hook_bar_margin
+80084FD4 | bl fn_800198C4 | after | hook_bar_margin
+80085300 | bl fn_800198C4 | after | hook_bar_margin
+80085614 | bl fn_800198C4 | after | hook_bar_margin
+800858D4 | bl fn_800198C4 | after | hook_bar_margin
+800885F0 | bl fn_800198C4 | after | hook_bar_margin
+80090D7C | bl fn_800198C4 | after | hook_bar_margin
+80090D98 | bl fn_800198C4 | after | hook_bar_margin
+80091368 | bl fn_800198C4 | after | hook_bar_margin
+800831F0 | bl fn_800197B4 | after | hook_bar_width
+800835C8 | bl fn_800197B4 | after | hook_bar_width
+80083934 | bl fn_800197B4 | after | hook_bar_width
+80084340 | bl fn_800197B4 | after | hook_bar_width
+80084888 | bl fn_800197B4 | after | hook_bar_width
+80084FCC | bl fn_800197B4 | after | hook_bar_width
+800852F8 | bl fn_800197B4 | after | hook_bar_width
+80085634 | bl fn_800197B4 | after | hook_bar_width
+800858CC | bl fn_800197B4 | after | hook_bar_width
+800885F8 | bl fn_800197B4 | after | hook_bar_width
+80090D90 | bl fn_800197B4 | after | hook_bar_width
+80082E10 | bl fn_80014C5C | before | hook_bar_arrow
+80082E50 | bl fn_80014C5C | before | hook_bar_arrow
+8008355C | bl fn_80014C5C | before | hook_bar_arrow
+8008359C | bl fn_80014C5C | before | hook_bar_arrow
+80084294 | bl fn_80014C5C | before | hook_bar_arrow
+800842C8 | bl fn_80014C5C | before | hook_bar_arrow
+800847A0 | bl fn_80014C5C | before | hook_bar_arrow
+800847CC | bl fn_80014C5C | before | hook_bar_arrow
+80084B00 | bl fn_80014C5C | before | hook_bar_arrow
+80084B40 | bl fn_80014C5C | before | hook_bar_arrow
+80085AE4 | bl fn_80014C5C | before | hook_bar_arrow
+80085B24 | bl fn_80014C5C | before | hook_bar_arrow

@@ -1,0 +1,2926 @@
+# Names of places: in two lines, and in one.
+# Each text of the game is after [en], and the Portuguese one after [pt], with the same line breaks the game shows.
+# What is not here stays in English. Codes such as %s, %d or <K> must be kept, in the same order.
+
+[en #49cba0119f9dd8f3]
+[pt]
+Subt. de Agart
+Subsolo 1
+
+[en #3b5794ab8b4f4f15]
+[pt]
+Subt. de Agart - Subsolo 1
+
+[en #49cba1119f9ddaa6]
+[pt]
+Subt. de Agart
+Subsolo 2
+
+[en #3b5791ab8b4f49fc]
+[pt]
+Subt. de Agart - Subsolo 2
+
+[en #abca5ae968372110]
+[pt]
+Mina de Agart
+Subsolo 1
+
+[en #d672ffa2aeae93b7]
+[pt]
+Mina de Agart - Subsolo 1
+
+[en #abca5de968372629]
+[pt]
+Mina de Agart
+Subsolo 2
+
+[en #d67300a2aeae956a]
+[pt]
+Mina de Agart - Subsolo 2
+
+[en #abca5ce968372476]
+[pt]
+Mina de Agart
+Subsolo 3
+
+[en #d67301a2aeae971d]
+[pt]
+Mina de Agart - Subsolo 3
+
+[en #abca5fe96837298f]
+[pt]
+Mina de Agart
+Subsolo 4
+
+[en #d672faa2aeae8b38]
+[pt]
+Mina de Agart - Subsolo 4
+
+[en #70dac525e8345116]
+[pt]
+Agart
+
+[en #95aff00040c50a0e]
+[pt]
+Poço de Agart
+
+[en #04e65eee8a154a27]
+[pt]
+Ilhas Adamantinas
+
+[en #d228d46869540c42]
+[pt]
+Ilhas Adamantinas
+Floresta
+
+[en #a8d82a339506f4b1]
+[pt]
+Ilhas Adamantinas - Floresta
+
+[en #3c6cfe59cc57b071]
+[pt]
+Ilha Adamantina
+Planície
+
+[en #5b4f6ae5f99c146e]
+[pt]
+Ilha Adamantina - Planície
+
+[en #2cacf380d168dcb7]
+[pt]
+Gruta Adamantina
+Andar 1
+
+[en #90a376193295835d]
+[pt]
+Gruta Adamantina - Andar 1
+
+[en #2d532880d1f5cded]
+[pt]
+Gruta Adamantina
+Subsolo 1
+
+[en #8f1d0f19314a2dc3]
+[pt]
+Gruta Adamantina - Subsolo 1
+
+[en #2d532580d1f5c8d4]
+[pt]
+Gruta Adamantina
+Subsolo 2
+
+[en #8f1d1019314a2f76]
+[pt]
+Gruta Adamantina - Subsolo 2
+
+[en #2d532680d1f5ca87]
+[pt]
+Gruta Adamantina
+Subsolo 3
+
+[en #8f1d1119314a3129]
+[pt]
+Gruta Adamantina - Subsolo 3
+
+[en #2d532380d1f5c56e]
+[pt]
+Gruta Adamantina
+Subsolo 4
+
+[en #8f1d1219314a32dc]
+[pt]
+Gruta Adamantina - Subsolo 4
+
+[en #7cf04d74f81cdbe8]
+[pt]
+Ninho formiga-leão
+
+[en #2aee09bebda1ad94]
+[pt]
+Ninho formiga-leão
+Subsolo 1
+
+[en #ae5dbc8c329c3003]
+[pt]
+Ninho formiga-leão - Subsolo 1
+
+[en #2aee0cbebda1b2ad]
+[pt]
+Ninho formiga-leão
+Subsolo 2
+
+[en #ae5dbd8c329c31b6]
+[pt]
+Ninho formiga-leão - Subsolo 2
+
+[en #008162bba08af684]
+[pt]
+Quarto do Edge
+
+[en #920b08259a4d1dc6]
+[pt]
+Caverna de Eblan
+Subsolo 1
+
+[en #1605aaf7eb5b7521]
+[pt]
+Caverna de Eblan - Subsolo 1
+
+[en #920b07259a4d1c13]
+[pt]
+Caverna de Eblan
+Subsolo 2
+
+[en #1605a7f7eb5b7008]
+[pt]
+Caverna de Eblan - Subsolo 2
+
+[en #69c9b1ddb2edd4b7]
+[pt]
+Castelo de Eblan
+
+[en #5bcdbd8c684a212c]
+[pt]
+Castelo de Eblan
+Andar 1
+
+[en #2be6dfee2e2334b7]
+[pt]
+Castelo de Eblan - Andar 1
+
+[en #5bcacf8c684809eb]
+[pt]
+Castelo de Eblan
+Andar 2
+
+[en #2be9bdee2e2530c8]
+[pt]
+Castelo de Eblan - Andar 2
+
+[en #429aabd382228554]
+[pt]
+Castelo de Eblan
+Sala do trono
+
+[en #c0a32939153da7e5]
+[pt]
+Castelo de Eblan - Sala do trono
+
+[en #7be2df39f727faa2]
+[pt]
+Enterprise
+
+[en #b6c43785573da73f]
+[pt]
+Enterprise
+Convés
+
+[en 31 #b6c43785573da73f]
+[pt]
+Enterprise Convés
+
+[en #f87dda6d1f0deb5c]
+[pt]
+Final
+Download
+
+[en #5e4b1e46e04fb4f2]
+[pt]
+Final Download
+
+[en #548435dd43245eac]
+[pt]
+Mapa do final
+
+[en #b4cf2e6cde655559]
+[pt]
+Andar da entrada
+
+[en #77e33bdfa37acee5]
+[pt]
+Kaipo
+
+[en #71943eb8189d8e77]
+[pt]
+Abertura
+
+[en #01e6af3fa1d37749]
+[pt]
+Cais de Kaipo
+
+[en #4faf8b236a14de11]
+[pt]
+Aposentos
+de Edward
+
+[en #24243b4ad85385e3]
+[pt]
+Aposentos de Edward
+
+[en #ce472c5ce09fedd3]
+[pt]
+Quarto do Edward
+
+[en #ed9d490c25dc2fc7]
+[pt]
+Forja do Kokkol
+
+[en #a296ae1c17a739fc]
+[pt]
+Forja do Kokkol
+Andar 1
+
+[en #1fa697bf902b3047]
+[pt]
+Forja do Kokkol - Andar 1
+
+[en #a293c01c17a522bb]
+[pt]
+Forja do Kokkol
+Andar 2
+
+[en #1faa75bf902edf58]
+[pt]
+Forja do Kokkol - Andar 2
+
+[en #250d62b8912646af]
+[pt]
+Salão do Cristal
+
+[en #c6504131e8182597]
+[pt]
+Casa do Kluya
+Lembrança
+
+[en #210d4155bc4bdf66]
+[pt]
+Casa do Kluya - Lembrança
+
+[en #0f2f4c504c639dad]
+[pt]
+Casa do Cid
+
+[en #c7c3fb5d82f30070]
+[pt]
+Casa das
+sílfides
+
+[en 56 #c7c3fb5d82f30070]
+[pt]
+Casa das sílfides
+
+[en #0d1dd4aae9659836]
+[pt]
+Casa das
+sílfides - Andar 2
+
+[en #c36ec008a25ddce9]
+[pt]
+Casa das sílfides - Andar 2
+
+[en #65e64eb5f2a249c7]
+[pt]
+Caverna Sílfide
+Subsolo 1
+
+[en #5cc3fddf0e99dd34]
+[pt]
+Caverna Sílfide - Subsolo 1
+
+[en #65e64fb5f2a24b7a]
+[pt]
+Caverna Sílfide
+Subsolo 2
+
+[en #5cc400df0e99e24d]
+[pt]
+Caverna Sílfide - Subsolo 2
+
+[en #65e650b5f2a24d2d]
+[pt]
+Caverna Sílfide
+Subsolo 3
+
+[en #5cc3ffdf0e99e09a]
+[pt]
+Caverna Sílfide - Subsolo 3
+
+[en #7a391ae3182a86b5]
+[pt]
+Créditos
+
+[en #08ce982dc81adb65]
+[pt]
+Câmara do sono
+
+[en #c63f5b2095f2cfca]
+[pt]
+Aposentos
+de Cecil
+
+[en #992cfe84f927893c]
+[pt]
+Aposentos de Cecil
+
+[en #64521da6d933cea5]
+[pt]
+Torre de Zot
+Lembrança
+
+[en #36281e59b5dbb660]
+[pt]
+Torre de Zot - Lembrança
+
+[en #e683024f7ecc440e]
+[pt]
+Castelo de Damcyan
+
+[en #757c3249ce166a93]
+[pt]
+Castelo de Damcyan
+Andar 1
+
+[en #6330fdf9b684e864]
+[pt]
+Castelo de Damcyan - Andar 1
+
+[en #75802049ce1a34d4]
+[pt]
+Castelo de Damcyan
+Andar 2
+
+[en #632e0ff9b682d123]
+[pt]
+Castelo de Damcyan - Andar 2
+
+[en #e4c9090282704391]
+[pt]
+Castelo de Damcyan
+Tesouro - Andar 1
+
+[en #c533fbb2dd6d5ad3]
+[pt]
+Castelo de Damcyan - Tesouro - Andar 1
+
+[en #e41c2a0281ddc5cf]
+[pt]
+Castelo de Damcyan
+Tesouro - Subsolo 1
+
+[en #c56db8b2dd9e6141]
+[pt]
+Castelo de Damcyan - Tesouro - Subsolo 1
+
+[en #585003895e89aeee]
+[pt]
+Masmorra
+do Desafio
+
+[en #f61602a34b317cc8]
+[pt]
+Masmorra do Desafio
+
+[en #07165ee797a9f728]
+[pt]
+Masmorra
+do Desafio 2
+
+[en #21a01036e67e6afe]
+[pt]
+Masmorra do Desafio 2
+
+[en #b85916da7a73d704]
+[pt]
+Masm. Desafio
+Andar 1
+
+[en #dc2b0976fe8daf06]
+[pt]
+Masm. Desafio - Andar 1
+
+[en #b85528da7a700cc3]
+[pt]
+Masm. Desafio
+Andar 2
+
+[en #dc353b76fe965881]
+[pt]
+Masm. Desafio - Andar 2
+
+[en #b851c6da7a6d3066]
+[pt]
+Masm. Desafio
+Andar 3
+
+[en #dc31d976fe937c24]
+[pt]
+Masm. Desafio - Andar 3
+
+[en #b84ee8da7a6b3455]
+[pt]
+Masm. Desafio
+Andar 4
+
+[en #dc20db76fe850c57]
+[pt]
+Masm. Desafio - Andar 4
+
+[en #b8f8bdda7afb6b42]
+[pt]
+Masm. Desafio
+Subsolo 1
+
+[en #dbfecc76fe680c74]
+[pt]
+Masm. Desafio - Subsolo 1
+
+[en #b8f8bcda7afb698f]
+[pt]
+Masm. Desafio
+Subsolo 2
+
+[en #dbfecf76fe68118d]
+[pt]
+Masm. Desafio - Subsolo 2
+
+[en #b8f8bbda7afb67dc]
+[pt]
+Masm. Desafio
+Subsolo 3
+
+[en #dbfece76fe680fda]
+[pt]
+Masm. Desafio - Subsolo 3
+
+[en #b8f8bada7afb6629]
+[pt]
+Masm. Desafio
+Subsolo 4
+
+[en #dbfec976fe68075b]
+[pt]
+Masm. Desafio - Subsolo 4
+
+[en #debea04fb1ff07c7]
+[pt]
+Câmara Chocobo
+Andar 3
+
+[en #87263a4fbef842d8]
+[pt]
+Câmara Chocobo - Andar 3
+
+[en #c0edf6533260772b]
+[pt]
+Bosque Chocobo
+
+[en #aba8a563e8f5ffd6]
+[pt]
+Vila Chocobo
+
+[en #778b228dee011887]
+[pt]
+Estrada do Diabo
+
+[en #b03ec9e3a363e7ae]
+[pt]
+Tomra
+
+[en #383f5b313d61a2b6]
+[pt]
+Sala de
+Treinamento
+
+[en #a1d78ceff1afdda8]
+[pt]
+Sala de Treinamento
+
+[en #f546140d682d59a2]
+[pt]
+Troia
+
+[en #39c983b4265d3422]
+[pt]
+Castelo de Troia
+
+[en #a8147f50c966d60d]
+[pt]
+Castelo de Troia
+Subsolo 1
+
+[en #d2c16c27c03a5586]
+[pt]
+Castelo de Troia - Subsolo 1
+
+[en #a8147c50c966d0f4]
+[pt]
+Castelo de Troia
+Subsolo 2
+
+[en #d2c16b27c03a53d3]
+[pt]
+Castelo de Troia - Subsolo 2
+
+[en #eccafa508612fea7]
+[pt]
+Castelo de Troia
+Enfermaria
+
+[en #557a8c97739825c2]
+[pt]
+Castelo de Troia - Enfermaria
+
+[en #a8478a50c9924257]
+[pt]
+Castelo de Troia
+Andar 1
+
+[en #d1b51d27bf5684f0]
+[pt]
+Castelo de Troia - Andar 1
+
+[en #a84ae850c99517e8]
+[pt]
+Castelo de Troia
+Andar 2
+
+[en #d1b13f27bf52d5df]
+[pt]
+Castelo de Troia - Andar 2
+
+[en #957058ce4d849e9e]
+[pt]
+Castelo de Troia
+Canal
+
+[en #3f3c6ec946ea1b49]
+[pt]
+Castelo de Troia - Canal
+
+[en #dbda77ccb69217b1]
+[pt]
+Base anã
+
+[en #8ea8e7d5e246ed10]
+[pt]
+Castelo anão
+
+[en #d4441e14deeb4651]
+[pt]
+Castelo anão
+Andar 1
+
+[en #9a097c720bb53d4e]
+[pt]
+Castelo anão - Andar 1
+
+[en #d439ec14dee29cd6]
+[pt]
+Castelo anão
+Andar 2
+
+[en #9a132e720bbd0d49]
+[pt]
+Castelo anão - Andar 2
+
+[en #d549bf14dfc9838f]
+[pt]
+Castelo anão
+Subsolo 1
+
+[en #99707f720b33359c]
+[pt]
+Castelo anão - Subsolo 1
+
+[en #d549c014dfc98542]
+[pt]
+Castelo anão
+Subsolo 2
+
+[en #997082720b333ab5]
+[pt]
+Castelo anão - Subsolo 2
+
+[en #5f509aea94c63397]
+[pt]
+Castelo anão
+Sala do trono
+
+[en #47cec13d639063b6]
+[pt]
+Castelo anão - Sala do trono
+
+[en #e87e1d8651f29c01]
+[pt]
+Castelo anão
+Enfermaria
+
+[en #2c67232f5274bbd0]
+[pt]
+Castelo anão - Enfermaria
+
+[en #b0bdf106843789e0]
+[pt]
+Mina anã
+Caminho
+
+[en #7b2ea9c03eaf1656]
+[pt]
+Mina anã Caminho
+
+[en #c3942d5e447b19fe]
+[pt]
+Taverna Lali-ho
+
+[en #3556549d59c56be8]
+[pt]
+A Graça do Rei
+
+[en #179cf46231380250]
+[pt]
+O Imperador
+
+[en #7636732467475f4f]
+[pt]
+A Graça
+da Rainha
+
+[en #cd75cde839612715]
+[pt]
+A Graça da Rainha
+
+[en #b44247fa0455f661]
+[pt]
+Caminho da Torre
+de Babil
+
+[en #faf13443c951c8cf]
+[pt]
+Caminho da Torre de Babil
+
+[en #307af3b4123d5b54]
+[pt]
+Gigante de Babil
+Lembrança
+
+[en #c4b91c9f46259a6d]
+[pt]
+Gigante de Babil - Lembrança
+
+[en #5debff221016ab52]
+[pt]
+Torre de Babil
+Subsolo 1
+
+[en #f42517c3899b69b5]
+[pt]
+Torre de Babil - Subsolo 1
+
+[en #5debfe221016a99f]
+[pt]
+Torre de Babil
+Subsolo 2
+
+[en #f42514c3899b649c]
+[pt]
+Torre de Babil - Subsolo 2
+
+[en #5debfd221016a7ec]
+[pt]
+Torre de Babil
+Subsolo 3
+
+[en #f42515c3899b664f]
+[pt]
+Torre de Babil - Subsolo 3
+
+[en #5debfc221016a639]
+[pt]
+Torre de Babil
+Subsolo 4
+
+[en #f42512c3899b6136]
+[pt]
+Torre de Babil - Subsolo 4
+
+[en #5debfb221016a486]
+[pt]
+Torre de Babil
+Subsolo 5
+
+[en #f42513c3899b62e9]
+[pt]
+Torre de Babil - Subsolo 5
+
+[en #5debfa221016a2d3]
+[pt]
+Torre de Babil
+Subsolo 6
+
+[en #f42510c3899b5dd0]
+[pt]
+Torre de Babil - Subsolo 6
+
+[en #5debf9221016a120]
+[pt]
+Torre de Babil
+Subsolo 7
+
+[en #f42511c3899b5f83]
+[pt]
+Torre de Babil - Subsolo 7
+
+[en #5dec08221016ba9d]
+[pt]
+Torre de Babil
+Subsolo 8
+
+[en #f4251ec3899b759a]
+[pt]
+Torre de Babil - Subsolo 8
+
+[en #15e5c23e2b6bc01e]
+[pt]
+Morada dos
+Hummingway
+
+[en #2a5c56b0b9afec90]
+[pt]
+Morada dos Hummingway
+
+[en #3b136e17655697eb]
+[pt]
+Quarto da Harley
+
+[en #aa8a068d4070dd5f]
+[pt]
+Porto de Baron
+
+[en #e2de11e3f1c337f3]
+[pt]
+Baron
+
+[en #1b0f9774a078fbb5]
+[pt]
+Castelo de Baron
+
+[en #5319d0396077eef6]
+[pt]
+Castelo de Baron
+Andar 1
+
+[en #fc6b48b3c5f5eaad]
+[pt]
+Castelo de Baron - Andar 1
+
+[en #53248239608171f1]
+[pt]
+Castelo de Baron
+Andar 2
+
+[en #fc6116b3c5ed4132]
+[pt]
+Castelo de Baron - Andar 2
+
+[en #535a733960aee7e4]
+[pt]
+Castelo de Baron
+Subsolo 1
+
+[en #fc2b01b3c5bf8e13]
+[pt]
+Castelo de Baron - Subsolo 1
+
+[en #64321365365665a0]
+[pt]
+Fabul
+Lembrança
+
+[en #454fb3eaf9a3e771]
+[pt]
+Fabul - Lembrança
+
+[en #f417ce3a29e6bb19]
+[pt]
+Castelo de Fabul
+
+[en #9db4818c056821aa]
+[pt]
+Castelo de Fabul
+Andar 1
+
+[en #a4e3f8b20e8f9de9]
+[pt]
+Castelo de Fabul - Andar 1
+
+[en #9dbf338c0571a4a5]
+[pt]
+Castelo de Fabul
+Andar 2
+
+[en #a4d9c6b20e86f46e]
+[pt]
+Castelo de Fabul - Andar 2
+
+[en #2497a772289d4968]
+[pt]
+Falcon
+
+[en #a5cd5168e3d5f267]
+[pt]
+Falcon
+Trecho
+
+[en #6edde931b9e7885d]
+[pt]
+Falcon Trecho
+
+[en #9cc7dcb08d98ab42]
+[pt]
+Andar dos flans
+
+[en #a734202a49d47c36]
+[pt]
+Sala do chefe
+Andar 3
+
+[en #0521eb508e8a937d]
+[pt]
+Sala do chefe - Andar 3
+
+[en #a730c22a49d1a6a5]
+[pt]
+Sala do chefe
+Andar 4
+
+[en #052549508e8d690e]
+[pt]
+Sala do chefe - Andar 4
+
+[en #a5bab72a4893ad92]
+[pt]
+Sala do chefe
+Subsolo 1
+
+[en #062ed0508f6f62f5]
+[pt]
+Sala do chefe - Subsolo 1
+
+[en #b2b5e57877709edc]
+[pt]
+Monte Hobs
+Mirante oeste
+
+[en #9af418e9e1dc5f57]
+[pt]
+Monte Hobs - Mirante oeste
+
+[en #201a23b56af06edf]
+[pt]
+Monte Hobs
+Travessia oeste
+
+[en #b04cd56445947b82]
+[pt]
+Monte Hobs - Travessia oeste
+
+[en #2a1a007e261ef1df]
+[pt]
+Monte Hobs
+Trilha leste
+
+[en #fc0536effe64461c]
+[pt]
+Monte Hobs - Trilha leste
+
+[en #a50d6634b5c3f9be]
+[pt]
+Monte Hobs
+Mirante leste
+
+[en #28d7e61106bf0065]
+[pt]
+Monte Hobs - Mirante leste
+
+[en #0b99f8eea3381f95]
+[pt]
+Monte Hobs
+Cume
+
+[en #33d7bbe73273d0b6]
+[pt]
+Monte Hobs - Cume
+
+[en #24e5243c28ee1dc2]
+[pt]
+Monte Hobs
+Encosta oeste
+
+[en #b9a9911a085094f1]
+[pt]
+Monte Hobs - Encosta oeste
+
+[en #e51ffe465468b93c]
+[pt]
+Monte Hobs
+Encosta leste
+
+[en #a5347e38e718960f]
+[pt]
+Monte Hobs - Encosta leste
+
+[en #aa5e0f65cb45cc47]
+[pt]
+Mysidia
+
+[en #04e601aea907834c]
+[pt]
+Mist
+
+[en #ccede399d1860413]
+[pt]
+Mist
+Lembrança
+
+[en #b5ea1873619540ea]
+[pt]
+Mist - Lembrança
+
+[en #cc52dac1be30d072]
+[pt]
+Penhasco de Mist
+
+[en #487786f65263160a]
+[pt]
+Penhasco de Mist
+Beirada
+
+[en #61feca7e0fbe9b6b]
+[pt]
+Penhasco de Mist - Beirada
+
+[en #cab90b0e5f2e2aec]
+[pt]
+Penhasco de Mist 2
+
+[en #cab9090e5f2e2786]
+[pt]
+Penhasco de Mist 4
+
+[en #8f29d7ce59a3e358]
+[pt]
+Caverna da Névoa
+Subsolo 1
+
+[en #f73511e2e97e8a7f]
+[pt]
+Caverna da Névoa - Subsolo 1
+
+[en #8f29dace59a3e871]
+[pt]
+Caverna da Névoa
+Subsolo 2
+
+[en #f73512e2e97e8c32]
+[pt]
+Caverna da Névoa - Subsolo 2
+
+[en #8f29d9ce59a3e6be]
+[pt]
+Caverna da Névoa
+Subsolo 3
+
+[en #f73513e2e97e8de5]
+[pt]
+Caverna da Névoa - Subsolo 3
+
+[en #af636524e73e64d7]
+[pt]
+Caverna da Névoa
+Entrada
+
+[en #a1719f6922c8f714]
+[pt]
+Caverna da Névoa - Entrada
+
+[en #2a438c497e2960ea]
+[pt]
+Mitril
+
+[en #5f1bfd8cd1941dee]
+[pt]
+Andar principal
+
+[en #0bfefbda9a8ac507]
+[pt]
+Último andar
+
+[en #584ed662ce5919e0]
+[pt]
+Casa da Rosa
+
+[en #f68ba32a87c0ade8]
+[pt]
+Saguão
+Andar 1
+
+[en #4c56bc653974370b]
+[pt]
+Saguão - Andar 1
+
+[en #f688452a87bdd857]
+[pt]
+Saguão
+Andar 2
+
+[en #4c59aa6539764e4c]
+[pt]
+Saguão - Andar 2
+
+[en #bdb1c54be9368cd8]
+[pt]
+Gruta da cascata
+
+[en #710739b8ac24819a]
+[pt]
+Torre leste
+Andar 1
+
+[en #f5f77c1c1699d3d9]
+[pt]
+Torre leste - Andar 1
+
+[en #7110ebb8ac2c5195]
+[pt]
+Torre leste
+Andar 2
+
+[en #f5ecca1c169050de]
+[pt]
+Torre leste - Andar 2
+
+[en #710df9b8ac2a3388]
+[pt]
+Torre leste
+Andar 3
+
+[en #f5f0ac1c169406bb]
+[pt]
+Torre leste - Andar 3
+
+[en #700134b8ab459a70]
+[pt]
+Torre leste
+Subsolo 1
+
+[en #f4dcfd1c15a97457]
+[pt]
+Torre leste - Subsolo 1
+
+[en #700137b8ab459f89]
+[pt]
+Torre leste
+Subsolo 2
+
+[en #f4dcfe1c15a9760a]
+[pt]
+Torre leste - Subsolo 2
+
+[en #009b5b62cb70dd15]
+[pt]
+Passagem leste
+Andar 1
+
+[en #6efcd92d1f622b5a]
+[pt]
+Passagem leste - Andar 1
+
+[en #0091a962cb690d1a]
+[pt]
+Passagem leste
+Andar 2
+
+[en #6f078b2d1f6bae55]
+[pt]
+Passagem leste - Andar 2
+
+[en #0e57a1a905705476]
+[pt]
+Sala do trono
+
+[en #f5095ad0b3dac6a7]
+[pt]
+Sala de música
+
+[en #5ae2f1dfc8dcd03b]
+[pt]
+Sala de descanso
+
+[en #8f2c878c892b6206]
+[pt]
+Lembrança
+
+[en #89074706d0b6bdf1]
+[pt]
+Lembrança
+Damcyan
+
+[en #97c6b9c10fab15d4]
+[pt]
+Lembrança - Damcyan
+
+[en #cfdb9381f678d22e]
+[pt]
+Lembrança
+Torre de Babil
+
+[en #46ed9e54d6df7f7d]
+[pt]
+Lembrança - Torre de Babil
+
+[en #3fb03c8d29a6584d]
+[pt]
+Lembrança
+Floresta
+
+[en #e44231907a1cddc2]
+[pt]
+Lembrança - Floresta
+
+[en #42876dd6dce67b7f]
+[pt]
+Lembrança
+Floresta 2
+
+[en #bdbc3aa4e3233d5c]
+[pt]
+Lembrança - Floresta 2
+
+[en #f672d21c29d9c3bc]
+[pt]
+Andar da lembrança
+
+[en #dbf3bfd8c730ca91]
+[pt]
+Sala dos
+desenvolvedores
+
+[en 186 #dbf3bfd8c730ca91]
+[pt]
+Sala dos desenvolvedores
+
+[en #f8ed9d426f53c3ad]
+[pt]
+Escadaria
+
+[en #3f3044fb086cc120]
+[pt]
+Sala de observação
+
+[en #0adde9bb428bb06a]
+[pt]
+Salão de Oração
+
+[en #5c1a14700e6f96bd]
+[pt]
+Altar de Oração
+
+[en #1a521678269aa510]
+[pt]
+Enfermaria
+
+[en #18eca570a2f651c4]
+[pt]
+Antiga sala dos
+desenvolvedores
+
+[en #00014522ce85f1e2]
+[pt]
+Antiga sala dos desenvolvedores
+
+[en #874245a61453b3e6]
+[pt]
+Andar da ponte
+
+[en #1e5ff0f50c741122]
+[pt]
+Espelho
+
+[en #20a43e9cc43801f0]
+[pt]
+Sala dos espelhos
+
+[en #71e1476768c12d51]
+[pt]
+Campo de
+treinamento
+
+[en #5e461a541f784a07]
+[pt]
+Campo de treinamento
+
+[en #244c3c350ac00d24]
+[pt]
+Superfície lunar
+
+[en #f8915d523ee2892c]
+[pt]
+Passagem lunar
+oculta 1
+
+[en #f8ac0e5aae34eece]
+[pt]
+Passagem lunar oculta 1
+
+[en #f8915a523ee28413]
+[pt]
+Passagem lunar
+oculta 4
+
+[en #f8ac135aae34f74d]
+[pt]
+Passagem lunar oculta 4
+
+[en #f89159523ee28260]
+[pt]
+Passagem lunar
+oculta 5
+
+[en #f8ac125aae34f59a]
+[pt]
+Passagem lunar oculta 5
+
+[en #f8915c523ee28779]
+[pt]
+Passagem lunar
+oculta 6
+
+[en #f8ac115aae34f3e7]
+[pt]
+Passagem lunar oculta 6
+
+[en #f8915b523ee285c6]
+[pt]
+Passagem lunar
+oculta 7
+
+[en #f8ac105aae34f234]
+[pt]
+Passagem lunar oculta 7
+
+[en #f89166523ee29877]
+[pt]
+Passagem lunar
+oculta 8
+
+[en #f8ac075aae34e2e9]
+[pt]
+Passagem lunar oculta 8
+
+[en #f89165523ee296c4]
+[pt]
+Passagem lunar
+oculta 9
+
+[en #f8ac065aae34e136]
+[pt]
+Passagem lunar oculta 9
+
+[en #fbe721b7999bfe21]
+[pt]
+Subsolo lunar
+Subsolo 10
+
+[en #97d71f310742ae50]
+[pt]
+Subsolo lunar - Subsolo 10
+
+[en #fbe720b7999bfc6e]
+[pt]
+Subsolo lunar
+Subsolo 11
+
+[en #97d720310742b003]
+[pt]
+Subsolo lunar - Subsolo 11
+
+[en #fbe71fb7999bfabb]
+[pt]
+Subsolo lunar
+Subsolo 12
+
+[en #97d721310742b1b6]
+[pt]
+Subsolo lunar - Subsolo 12
+
+[en #dfdffb745b924eeb]
+[pt]
+Subsolo lunar
+Subsolo 1
+
+[en #779952347d5e5040]
+[pt]
+Subsolo lunar - Subsolo 1
+
+[en #dfdffc745b92509e]
+[pt]
+Subsolo lunar
+Subsolo 2
+
+[en #779955347d5e5559]
+[pt]
+Subsolo lunar - Subsolo 2
+
+[en #dfdffd745b925251]
+[pt]
+Subsolo lunar
+Subsolo 3
+
+[en #779954347d5e53a6]
+[pt]
+Subsolo lunar - Subsolo 3
+
+[en #dfdffe745b925404]
+[pt]
+Subsolo lunar
+Subsolo 4
+
+[en #779957347d5e58bf]
+[pt]
+Subsolo lunar - Subsolo 4
+
+[en #dfdfff745b9255b7]
+[pt]
+Subsolo lunar
+Subsolo 5
+
+[en #779956347d5e570c]
+[pt]
+Subsolo lunar - Subsolo 5
+
+[en #dfe000745b92576a]
+[pt]
+Subsolo lunar
+Subsolo 6
+
+[en #779959347d5e5c25]
+[pt]
+Subsolo lunar - Subsolo 6
+
+[en #dfe001745b92591d]
+[pt]
+Subsolo lunar
+Subsolo 7
+
+[en #779958347d5e5a72]
+[pt]
+Subsolo lunar - Subsolo 7
+
+[en #dfdff2745b923fa0]
+[pt]
+Subsolo lunar
+Subsolo 8
+
+[en #77995b347d5e5f8b]
+[pt]
+Subsolo lunar - Subsolo 8
+
+[en #dfdff3745b924153]
+[pt]
+Subsolo lunar
+Subsolo 9
+
+[en #77995a347d5e5dd8]
+[pt]
+Subsolo lunar - Subsolo 9
+
+[en #9672163b34d473df]
+[pt]
+Túnel lunar
+
+[en #591ed39ee8a63c4d]
+[pt]
+Túnel lunar
+Trecho 1
+
+[en #e18b5a61aed233a8]
+[pt]
+Túnel lunar - Trecho 1
+
+[en #591ed09ee8a63734]
+[pt]
+Túnel lunar
+Trecho 2
+
+[en #e18b5d61aed238c1]
+[pt]
+Túnel lunar - Trecho 2
+
+[en #42ae0a79f0c025e3]
+[pt]
+Palácio de Cristal
+
+[en #353c434c4f01f7e7]
+[pt]
+Palácio de Cristal
+Andar 2
+
+[en #4362b6733c43d65c]
+[pt]
+Palácio de Cristal - Andar 2
+
+[en #4be3fde3236115e2]
+[pt]
+Cratera
+Fundo
+
+[en #0e770d7cd972622b]
+[pt]
+Cratera - Fundo
+
+[en #c95c2730bd25b64f]
+[pt]
+Cratera
+Borda oeste
+
+[en #92c667c5a0bf78f0]
+[pt]
+Cratera - Borda oeste
+
+[en #dda61e847da079c9]
+[pt]
+Cratera
+Borda leste
+
+[en #7c13ecdad80baff6]
+[pt]
+Cratera - Borda leste
+
+[en #2904572dadf1d0d6]
+[pt]
+Feymarch
+
+[en #b8c5c0be6206d193]
+[pt]
+Feymarch
+Nível médio
+
+[en #ab1460fd858bfbbc]
+[pt]
+Feymarch - Nível médio
+
+[en #53da4124b82b6923]
+[pt]
+Feymarch
+Nível inferior
+
+[en #54002717c494409a]
+[pt]
+Feymarch - Nível inferior
+
+[en #c8c51c28592475ee]
+[pt]
+Feymarch
+Nível superior
+
+[en #d42d5f520ce6ffd3]
+[pt]
+Feymarch - Nível superior
+
+[en #2919e068bbe46a12]
+[pt]
+Passagem dos
+Eidolons - Subsolo 1
+
+[en #a54d14b2dadedb28]
+[pt]
+Passagem dos Eidolons - Subsolo 1
+
+[en #2919df68bbe4685f]
+[pt]
+Passagem dos
+Eidolons - Subsolo 2
+
+[en #a54d17b2dadee041]
+[pt]
+Passagem dos Eidolons - Subsolo 2
+
+[en #2919de68bbe466ac]
+[pt]
+Passagem dos
+Eidolons - Subsolo 3
+
+[en #a54d16b2dadede8e]
+[pt]
+Passagem dos Eidolons - Subsolo 3
+
+[en #6b99211296f5fdf2]
+[pt]
+Câmara do rei
+dos Eidolons
+
+[en #7ff4982cbbd18e24]
+[pt]
+Câmara do rei dos Eidolons
+
+[en #6cfe755a58331ddc]
+[pt]
+Covil do Pai
+Subsolo 1
+
+[en #8fc0f148c6e4a2ab]
+[pt]
+Covil do Pai - Subsolo 1
+
+[en #6cfe785a583322f5]
+[pt]
+Covil do Pai
+Subsolo 2
+
+[en #8fc0f248c6e4a45e]
+[pt]
+Covil do Pai - Subsolo 2
+
+[en #6cfe775a58332142]
+[pt]
+Covil do Pai
+Subsolo 3
+
+[en #8fc0f348c6e4a611]
+[pt]
+Covil do Pai - Subsolo 3
+
+[en #f938c6ccd59b0651]
+[pt]
+Castelo antigo
+
+[en #ea3e6abea6c7ea02]
+[pt]
+Castelo antigo
+Andar 1
+
+[en #39079994d2fcd381]
+[pt]
+Castelo antigo - Andar 1
+
+[en #ea481cbea6cfb9fd]
+[pt]
+Castelo antigo
+Andar 2
+
+[en #38fd6794d2f42a06]
+[pt]
+Castelo antigo - Andar 2
+
+[en #3b0ab4b52326316f]
+[pt]
+Luz
+
+[en #2a182bce7d3059a9]
+[pt]
+Sala de reuniões
+
+[en #d043187343bfcfe8]
+[pt]
+Convés
+
+[en #0dd7da5239fac002]
+[pt]
+Andar da força
+
+[en #19ffa1d5a3324a53]
+[pt]
+Viveiro de
+chocobos negros
+
+[en #2a7a5b58f7606029]
+[pt]
+Viveiro de chocobos negros
+
+[en #7a0ac5ba364ba919]
+[pt]
+Viveiro de
+chocobos negros - S1
+
+[en #6aea95d34f2db6f7]
+[pt]
+Viveiro de chocobos negros - S1
+
+[en #a0fea55e71e044fb]
+[pt]
+Andar do enigma
+
+[en #4f9daf97fdc87ab4]
+[pt]
+Torre oeste
+Andar 1
+
+[en #86db41142da4cf7f]
+[pt]
+Torre oeste - Andar 1
+
+[en #4f9a4197fdc589f3]
+[pt]
+Torre oeste
+Andar 2
+
+[en #86de9f142da7a510]
+[pt]
+Torre oeste - Andar 2
+
+[en #4f965f97fdc1d416]
+[pt]
+Torre oeste
+Andar 3
+
+[en #86e291142dab761d]
+[pt]
+Torre oeste - Andar 3
+
+[en #a4c13875eac4541f]
+[pt]
+Passagem oeste
+Andar 1
+
+[en #a1a191067e92abb8]
+[pt]
+Passagem oeste - Andar 1
+
+[en #a4c41675eac65030]
+[pt]
+Passagem oeste
+Andar 2
+
+[en #a19db3067e8efca7]
+[pt]
+Passagem oeste - Andar 2
+
+[en #85777aba2e9a4a18]
+[pt]
+Andar do monte
+
+[en #cf2a657ec4d16aa7]
+[pt]
+Primeira câmara
+
+[en #9cded5fb4475f647]
+[pt]
+Quarto das crianças
+
+[en #cfe6852b45a35aaa]
+[pt]
+Monte Provações
+
+[en #352667a0e3af602c]
+[pt]
+Monte Provações
+Trilha
+
+[en #88200d3a571a6f21]
+[pt]
+Monte Provações - Trilha
+
+[en #fda3194f4b96f8a0]
+[pt]
+Monte Provações
+Travessia
+
+[en #6c3c3baa467c7727]
+[pt]
+Monte Provações - Travessia
+
+[en #35291d563ad3949f]
+[pt]
+Monte Provações
+Cume
+
+[en #db8a12910c15e15c]
+[pt]
+Monte Provações - Cume
+
+[en #9502cf2b76febd8e]
+[pt]
+Monte Provações
+Entrada
+
+[en #83b7a28d6368fc41]
+[pt]
+Monte Provações - Entrada
+
+[en #376e70be6282fee4]
+[pt]
+Gruta Magnética
+Subsolo 1
+
+[en #fe5f90484f1c3d13]
+[pt]
+Gruta Magnética - Subsolo 1
+
+[en #376e73be628303fd]
+[pt]
+Gruta Magnética
+Subsolo 2
+
+[en #fe5f91484f1c3ec6]
+[pt]
+Gruta Magnética - Subsolo 2
+
+[en #376e72be6283024a]
+[pt]
+Gruta Magnética
+Subsolo 3
+
+[en #fe5f92484f1c4079]
+[pt]
+Gruta Magnética - Subsolo 3
+
+[en #376e6dbe6282f9cb]
+[pt]
+Gruta Magnética
+Subsolo 4
+
+[en #fe5f93484f1c422c]
+[pt]
+Gruta Magnética - Subsolo 4
+
+[en #376e6cbe6282f818]
+[pt]
+Gruta Magnética
+Subsolo 5
+
+[en #fe5f94484f1c43df]
+[pt]
+Gruta Magnética - Subsolo 5
+
+[en #8a231f0e83a679bb]
+[pt]
+Gruta Magnética
+Entrada
+
+[en #b312782a14dea150]
+[pt]
+Gruta Magnética - Entrada
+
+[en #745e0380a5913a3b]
+[pt]
+Cabana desolada
+Lembrança
+
+[en #c2e31da6a76afbf2]
+[pt]
+Cabana desolada - Lembrança
+
+[en #8dfc8219f452c284]
+[pt]
+Taverna
+
+[en #d1d1bd7816f747aa]
+[pt]
+Taverna
+Andar 2
+
+[en #c8d72548cdbf80a5]
+[pt]
+Taverna - Andar 2
+
+[en #fd59d85a1b6bdc30]
+[pt]
+Torre das Provas
+
+[en #0729fb29f6718af1]
+[pt]
+Torre das Provas
+Andar 1
+
+[en #9d6e78f2344ed52e]
+[pt]
+Torre das Provas - Andar 1
+
+[en #071f4929f66807f6]
+[pt]
+Torre das Provas
+Andar 2
+
+[en #9d78aaf234577ea9]
+[pt]
+Torre das Provas - Andar 2
+
+[en #07232b29f66bbdd3]
+[pt]
+Torre das Provas
+Andar 3
+
+[en #9d7548f23454a24c]
+[pt]
+Torre das Provas - Andar 3
+
+[en #0718f929f6631458]
+[pt]
+Torre das Provas
+Andar 4
+
+[en #9d644af23446327f]
+[pt]
+Torre das Provas - Andar 4
+
+[en #071beb29f6653265]
+[pt]
+Torre das Provas
+Andar 5
+
+[en #9d6168f234442fa2]
+[pt]
+Torre das Provas - Andar 5
+
+[en #07123929f65d626a]
+[pt]
+Torre das Provas
+Andar 6
+
+[en #9d6b9af2344cd91d]
+[pt]
+Torre das Provas - Andar 6
+
+[en #07151b29f65f6547]
+[pt]
+Torre das Provas
+Andar 7
+
+[en #9d67a8f234490810]
+[pt]
+Torre das Provas - Andar 7
+
+[en #41a92519c98dded0]
+[pt]
+Pousada
+
+[en #d838f74c0b4cbdb3]
+[pt]
+Prólogo
+Fim
+
+[en #def6b67371dc5d8d]
+[pt]
+Prólogo Fim
+
+[en #e2d3eca991e138a3]
+[pt]
+Praça do mercado
+Andar 1
+
+[en #05e5eeb5f0cbdcb4]
+[pt]
+Praça do mercado - Andar 1
+
+[en #e2d6daa991e34fe4]
+[pt]
+Praça do mercado
+Andar 2
+
+[en #05e280b5f0c8ebf3]
+[pt]
+Praça do mercado - Andar 2
+
+[en #aade4ff1c01be43f]
+[pt]
+Recanto
+Andar 2
+
+[en #a236517113373d54]
+[pt]
+Recanto - Andar 2
+
+[en #a9613cf1bed7bee6]
+[pt]
+Recanto
+Subsolo 1
+
+[en #a0b9a07111f3be81]
+[pt]
+Recanto - Subsolo 1
+
+[en #f7198814fdad8252]
+[pt]
+Restaurante
+Andar 4
+
+[en #8f755b0b9c519c3d]
+[pt]
+Restaurante - Andar 4
+
+[en #52935c2104209d90]
+[pt]
+Profundezas
+Subsolo 16
+
+[en #ce4e74f347fc3bd5]
+[pt]
+Profundezas - Subsolo 16
+
+[en #52935d2104209f43]
+[pt]
+Profundezas
+Subsolo 17
+
+[en #ce4e73f347fc3a22]
+[pt]
+Profundezas - Subsolo 17
+
+[en #52936a210420b55a]
+[pt]
+Profundezas
+Subsolo 18
+
+[en #ce4e76f347fc3f3b]
+[pt]
+Profundezas - Subsolo 18
+
+[en #52936b210420b70d]
+[pt]
+Profundezas
+Subsolo 19
+
+[en #ce4e75f347fc3d88]
+[pt]
+Profundezas - Subsolo 19
+
+[en #528fdc21041d8e39]
+[pt]
+Profundezas
+Subsolo 20
+
+[en #ce447cf347f3f4e8]
+[pt]
+Profundezas - Subsolo 20
+
+[en #528fdb21041d8c86]
+[pt]
+Profundezas
+Subsolo 21
+
+[en #ce447df347f3f69b]
+[pt]
+Profundezas - Subsolo 21
+
+[en #528fda21041d8ad3]
+[pt]
+Profundezas
+Subsolo 22
+
+[en #ce447ef347f3f84e]
+[pt]
+Profundezas - Subsolo 22
+
+[en #528fd921041d8920]
+[pt]
+Profundezas
+Subsolo 23
+
+[en #ce447ff347f3fa01]
+[pt]
+Profundezas - Subsolo 23
+
+[en #692b05eed8823731]
+[pt]
+Profundezas
+Espaço distorcido
+
+[en #4fe9755f2b9b1718]
+[pt]
+Profundezas - Espaço distorcido
+
+[en #529362210420a7c2]
+[pt]
+Profundezas
+Subsolo 10
+
+[en #ce4e6ef347fc31a3]
+[pt]
+Profundezas - Subsolo 10
+
+[en #529363210420a975]
+[pt]
+Profundezas
+Subsolo 11
+
+[en #ce4e6df347fc2ff0]
+[pt]
+Profundezas - Subsolo 11
+
+[en #529360210420a45c]
+[pt]
+Profundezas
+Subsolo 12
+
+[en #ce4e70f347fc3509]
+[pt]
+Profundezas - Subsolo 12
+
+[en #529361210420a60f]
+[pt]
+Profundezas
+Subsolo 13
+
+[en #ce4e6ff347fc3356]
+[pt]
+Profundezas - Subsolo 13
+
+[en #52935e210420a0f6]
+[pt]
+Profundezas
+Subsolo 14
+
+[en #ce4e72f347fc386f]
+[pt]
+Profundezas - Subsolo 14
+
+[en #52935f210420a2a9]
+[pt]
+Profundezas
+Subsolo 15
+
+[en #ce4e71f347fc36bc]
+[pt]
+Profundezas - Subsolo 15
+
+[en #55ab4a40cfc08406]
+[pt]
+Profundezas
+Subsolo 1
+
+[en #37f948747eb1b861]
+[pt]
+Profundezas - Subsolo 1
+
+[en #528fe021041d9505]
+[pt]
+Profundezas
+Subsolo 24
+
+[en #ce4480f347f3fbb4]
+[pt]
+Profundezas - Subsolo 24
+
+[en #528fdf21041d9352]
+[pt]
+Profundezas
+Subsolo 25
+
+[en #ce4481f347f3fd67]
+[pt]
+Profundezas - Subsolo 25
+
+[en #528fde21041d919f]
+[pt]
+Profundezas
+Subsolo 26
+
+[en #ce4482f347f3ff1a]
+[pt]
+Profundezas - Subsolo 26
+
+[en #528fdd21041d8fec]
+[pt]
+Profundezas
+Subsolo 27
+
+[en #ce4483f347f400cd]
+[pt]
+Profundezas - Subsolo 27
+
+[en #528fe421041d9bd1]
+[pt]
+Profundezas
+Subsolo 28
+
+[en #ce4474f347f3e750]
+[pt]
+Profundezas - Subsolo 28
+
+[en #528fe321041d9a1e]
+[pt]
+Profundezas
+Subsolo 29
+
+[en #ce4475f347f3e903]
+[pt]
+Profundezas - Subsolo 29
+
+[en #55ab4940cfc08253]
+[pt]
+Profundezas
+Subsolo 2
+
+[en #37f945747eb1b348]
+[pt]
+Profundezas - Subsolo 2
+
+[en #55ab4840cfc080a0]
+[pt]
+Profundezas
+Subsolo 3
+
+[en #37f946747eb1b4fb]
+[pt]
+Profundezas - Subsolo 3
+
+[en #55ab4f40cfc08c85]
+[pt]
+Profundezas
+Subsolo 4
+
+[en #37f94b747eb1bd7a]
+[pt]
+Profundezas - Subsolo 4
+
+[en #55ab4e40cfc08ad2]
+[pt]
+Profundezas
+Subsolo 5
+
+[en #37f94c747eb1bf2d]
+[pt]
+Profundezas - Subsolo 5
+
+[en #55ab4d40cfc0891f]
+[pt]
+Profundezas
+Subsolo 6
+
+[en #37f949747eb1ba14]
+[pt]
+Profundezas - Subsolo 6
+
+[en #55ab4c40cfc0876c]
+[pt]
+Profundezas
+Subsolo 7
+
+[en #37f94a747eb1bbc7]
+[pt]
+Profundezas - Subsolo 7
+
+[en #55ab5340cfc09351]
+[pt]
+Profundezas
+Subsolo 8
+
+[en #37f93f747eb1a916]
+[pt]
+Profundezas - Subsolo 8
+
+[en #55ab5240cfc0919e]
+[pt]
+Profundezas
+Subsolo 9
+
+[en #37f940747eb1aac9]
+[pt]
+Profundezas - Subsolo 9
+
+[en #24d0b828b9c3ad67]
+[pt]
+Abismo
+
+[en #a4e3e357dea6bb75]
+[pt]
+Abismo
+
+[en #ff3f8f50e15a3f94]
+[pt]
+Fundo lunar
+Subsolo 12
+
+[en #0fab4ef379e959a1]
+[pt]
+Fundo lunar - Subsolo 12
+
+[en #c5fb0c811195b6fa]
+[pt]
+Fundo lunar
+Subsolo 5
+
+[en #f736192893fecc35]
+[pt]
+Fundo lunar - Subsolo 5
+
+[en #c5fb00811195a296]
+[pt]
+Fundo lunar
+Subsolo 9
+
+[en #f7361d2893fed301]
+[pt]
+Fundo lunar - Subsolo 9
+
+[en #15578bf36fb8232f]
+[pt]
+Câmara das
+sacerdotisas
+
+[en 320 #15578bf36fb8232f]
+[pt]
+Câmara das sacerdotisas
+
+[en #38683547f424bc1a]
+[pt]
+Rosto Lunar
+Interior
+
+[en #72e8b74443148681]
+[pt]
+Rosto Lunar - Interior
+
+[en #28a7c1aa8e466e08]
+[pt]
+Cabo oeste
+
+[en #2b18f6618b86963a]
+[pt]
+Canal antigo
+Subsolo 1
+
+[en #4055fcd43452283d]
+[pt]
+Canal antigo - Subsolo 1
+
+[en #2b18f5618b869487]
+[pt]
+Canal antigo
+Subsolo 2
+
+[en #4055f9d434522324]
+[pt]
+Canal antigo - Subsolo 2
+
+[en #2b18f4618b8692d4]
+[pt]
+Canal antigo
+Subsolo 3
+
+[en #4055fad4345224d7]
+[pt]
+Canal antigo - Subsolo 3
+
+[en #2b18f3618b869121]
+[pt]
+Canal antigo
+Subsolo 4
+
+[en #4055f7d434521fbe]
+[pt]
+Canal antigo - Subsolo 4
+
+[en #a4a37b780c96543c]
+[pt]
+Asas Vermelhas
+
+[en #c72669301f3210f3]
+[pt]
+Asas Vermelhas
+Trecho
+
+[en #db069f8eb3db40be]
+[pt]
+Asas Vermelhas - Trecho
+
+[en #f7e8730df840dd2b]
+[pt]
+Asas Vermelhas
+Convés
+
+[en #12412085bc326a34]
+[pt]
+Asas Vermelhas - Convés
+
+[en #13f5b94c7e73b89c]
+[pt]
+Asas Vermelhas
+Ramal
+
+[en #dff9f76b7534baa9]
+[pt]
+Asas Vermelhas - Ramal
+
+[en #467fc36aae9311c0]
+[pt]
+Convés
+
+[en #e31ce6a12ba2b692]
+[pt]
+Camarote
+
+[en #6cc7f5a91fd9db10]
+[pt]
+A bordo
+
+[en #a7ae6dfc44108a69]
+[pt]
+A bordo
+(do porto)
+
+[en #0b487570bb675e43]
+[pt]
+A bordo (do porto)
+
+[en #f49525241bba3b06]
+[pt]
+Armazém
+
+[en #b89da3be6f14ddb9]
+[pt]
+Andar do comboio
+
+[en #fd7f2ceff3d1cfeb]
+[pt]
+Porto
+
+[en #5a89c62cc78917ee]
+[pt]
+Depósito
+
+[en #d3bc998a00b26500]
+[pt]
+Prado
+
+[en #6dd7a6ae89635e63]
+[pt]
+Grande câmara
+Subsolo 1
+
+[en #81e6d3f628d37718]
+[pt]
+Grande câmara - Subsolo 1
+
+[en #ffe01351110041ec]
+[pt]
+Terceira câmara
+
+[en #d9eaf99131f67f77]
+[pt]
+Quarta câmara
+
+[en #3bd57980246026b3]
+[pt]
+Segunda câmara
+
+[en #2181ecf96e9622a5]
+[pt]
+Atrás da cascata
+Andar 1
+
+[en #cca9ecd3f1a915aa]
+[pt]
+Atrás da cascata - Andar 1
+
+[en #21773af96e8c9faa]
+[pt]
+Atrás da cascata
+Andar 2
+
+[en #ccb49ed3f1b298a5]
+[pt]
+Atrás da cascata - Andar 2
+
+[en #b7ad0e7b73b8b7dc]
+[pt]
+Cascata subterrânea
+
+[en #1ea0e909222c0e48]
+[pt]
+Lago subterrâneo
+Subsolo 1
+
+[en #7f1ea52eb84046af]
+[pt]
+Lago subterrâneo - Subsolo 1
+
+[en #1ea0ec09222c1361]
+[pt]
+Lago subterrâneo
+Subsolo 2
+
+[en #7f1ea62eb8404862]
+[pt]
+Lago subterrâneo - Subsolo 2
+
+[en #4066f1abe57670d5]
+[pt]
+Gruta
+subterrânea
+
+[en #2858f5f7e1e9b10b]
+[pt]
+Gruta subterrânea
+
+[en #15f18f6ae8b1dff2]
+[pt]
+Gruta subterrânea
+Interior
+
+[en #fc750e38cc41471c]
+[pt]
+Gruta subterrânea - Interior
+
+[en #939e693c337a7f1c]
+[pt]
+Subsolo
+
+[en #6791a0a38d4910c9]
+[pt]
+Subsolo
+Subsolo 10
+
+[en #c64d6f855955e4b8]
+[pt]
+Subsolo - Subsolo 10
+
+[en #67919fa38d490f16]
+[pt]
+Subsolo
+Subsolo 11
+
+[en #c64d70855955e66b]
+[pt]
+Subsolo - Subsolo 11
+
+[en #67919ea38d490d63]
+[pt]
+Subsolo
+Subsolo 12
+
+[en #c64d71855955e81e]
+[pt]
+Subsolo - Subsolo 12
+
+[en #67919da38d490bb0]
+[pt]
+Subsolo
+Subsolo 13
+
+[en #c64d72855955e9d1]
+[pt]
+Subsolo - Subsolo 13
+
+[en #1d0f9acef1060da3]
+[pt]
+Subsolo
+Subsolo 1
+
+[en #f2ccfc7c7b33fc58]
+[pt]
+Subsolo - Subsolo 1
+
+[en #1d0f9bcef1060f56]
+[pt]
+Subsolo
+Subsolo 2
+
+[en #f2ccff7c7b340171]
+[pt]
+Subsolo - Subsolo 2
+
+[en #1d0f9ccef1061109]
+[pt]
+Subsolo
+Subsolo 3
+
+[en #f2ccfe7c7b33ffbe]
+[pt]
+Subsolo - Subsolo 3
+
+[en #1d0f9dcef10612bc]
+[pt]
+Subsolo
+Subsolo 4
+
+[en #f2cd017c7b3404d7]
+[pt]
+Subsolo - Subsolo 4
+
+[en #1d0f9ecef106146f]
+[pt]
+Subsolo
+Subsolo 5
+
+[en #f2cd007c7b340324]
+[pt]
+Subsolo - Subsolo 5
+
+[en #1d0f9fcef1061622]
+[pt]
+Subsolo
+Subsolo 6
+
+[en #f2cd037c7b34083d]
+[pt]
+Subsolo - Subsolo 6
+
+[en #1d0fa0cef10617d5]
+[pt]
+Subsolo
+Subsolo 7
+
+[en #f2cd027c7b34068a]
+[pt]
+Subsolo - Subsolo 7
+
+[en #1d0fa1cef1061988]
+[pt]
+Subsolo
+Subsolo 8
+
+[en #f2ccf57c7b33f073]
+[pt]
+Subsolo - Subsolo 8
+
+[en #1d0fa2cef1061b3b]
+[pt]
+Subsolo
+Subsolo 9
+
+[en #f2ccf47c7b33eec0]
+[pt]
+Subsolo - Subsolo 9
+
+[en #e2f785c2e0dde972]
+[pt]
+Subsolo
+Passagem
+
+[en #9010629c9f71ddb4]
+[pt]
+Subsolo Passagem
+
+[en #a4dcd6c37a618adb]
+[pt]
+Canal subterrâneo
+Subsolo 2
+
+[en #5928b070561df111]
+[pt]
+Canal subterrâneo - Subsolo 2
+
+[en #a4dcd5c37a618928]
+[pt]
+Canal subterrâneo
+Subsolo 3
+
+[en #5928af70561def5e]
+[pt]
+Canal subterrâneo - Subsolo 3
+
+[en #2791342e652cdcc5]
+[pt]
+Entrada do canal
+Sul - Subsolo 1
+
+[en #478bf0d7141f56ec]
+[pt]
+Entrada do canal - Sul - Subsolo 1
+
+[en #012217c0b36f8bd2]
+[pt]
+Canal subterrâneo
+Entrada
+
+[en #3b18f9003d5875f7]
+[pt]
+Canal subterrâneo - Entrada
+
+[en #ce547270318e9683]
+[pt]
+Entrada do canal
+Norte - Subsolo 1
+
+[en #9f7b0a667aebcaf2]
+[pt]
+Entrada do canal - Norte - Subsolo 1
+
+[en #2050b9aea3b20616]
+[pt]
+Porão
+
+[en #266c27862113f2cf]
+[pt]
+Caverna subterrânea
+
+[en #eb1ddf284af1a38d]
+[pt]
+Masmorra
+
+[en #d0152422905e8c8d]
+[pt]
+Superfície
+
+[en #8a314de4fb21b2ab]
+[pt]
+Subterrâneo
+
+[en #983a26e08af58c8b]
+[pt]
+Passagem central
+Andar 1
+
+[en #4f3ce091dc943ffc]
+[pt]
+Passagem central - Andar 1
+
+[en #72ab0b99afbb5c3a]
+[pt]
+Ponto de passagem
+
+[en #20940573d05cbcf3]
+[pt]
+Andar da cidade
+
+[en #607e40094a133591]
+[pt]
+Câmara final
+
+[en #18d599f6666bdc63]
+[pt]
+Passagem
+
+[en #e85dd2faf549db78]
+[pt]
+Passagem
+Andar 1
+
+[en #1ef26767a8ba529b]
+[pt]
+Passagem - Andar 1
+
+[en #e85af4faf547df67]
+[pt]
+Passagem
+Andar 2
+
+[en #1ef55567a8bc69dc]
+[pt]
+Passagem - Andar 2
+
+[en #19464c8d57f23fa7]
+[pt]
+Observatório
+
+[en #687c3db8c25f8052]
+[pt]
+Observatório
+Sala
+
+[en #c88e59dfe922484d]
+[pt]
+Observatório - Sala
+
+[en #816cca0188430a1d]
+[pt]
+Sala de transporte
+
+[en #48b883b8758c3fa8]
+[pt]
+Torre
+Andar 2
+
+[en #30afe82f35a7a29f]
+[pt]
+Torre - Andar 2
+
+[en #48bc75b8759010b5]
+[pt]
+Torre
+Andar 3
+
+[en #30ac062f35a3ecc2]
+[pt]
+Torre - Andar 3
+
+[en #48bf53b875920cc6]
+[pt]
+Torre
+Andar 4
+
+[en #30c3c82f35b81549]
+[pt]
+Torre - Andar 4
+
+[en #1b61db587d3e3f26]
+[pt]
+Fuga
+
+[en #3aa0035781df267e]
+[pt]
+Entrada da
+caverna
+
+[en 394 #3aa0035781df267e]
+[pt]
+Entrada da caverna
+
+[en #128b4e4330a9aa9a]
+[pt]
+Provisões
+
+[en #da8473bceabc26cc]
+[pt]
+Caverna do sudeste
+
+[en #2c5072b990438e22]
+[pt]
+Plataforma 1
+
+[en #36d8164c474813ee]
+[pt]
+Porta
+Andar 2
+
+[en #97ad191d757571a1]
+[pt]
+Porta - Andar 2
+
+[en #ef5eb0373b328e3e]
+[pt]
+Hangar
+
+[en #9b0ba05d4bdfe704]
+[pt]
+Hangar
+
+[en #93005ba1cfcdeba4]
+[pt]
+Armas
+
+[en #7f8639cda38ddcf3]
+[pt]
+Armas e armaduras
+
+[en #2b3e0dd5065ba1be]
+[pt]
+Caverna Selada
+
+[en #a9315dcfe25e4771]
+[pt]
+Caverna Selada
+Subsolo 1
+
+[en #75567dfd3f058292]
+[pt]
+Caverna Selada - Subsolo 1
+
+[en #a9315acfe25e4258]
+[pt]
+Caverna Selada
+Subsolo 2
+
+[en #75567cfd3f0580df]
+[pt]
+Caverna Selada - Subsolo 2
+
+[en #a9315bcfe25e440b]
+[pt]
+Caverna Selada
+Subsolo 3
+
+[en #75567bfd3f057f2c]
+[pt]
+Caverna Selada - Subsolo 3
+
+[en #a93160cfe25e4c8a]
+[pt]
+Caverna Selada
+Subsolo 4
+
+[en #75567afd3f057d79]
+[pt]
+Caverna Selada - Subsolo 4
+
+[en #a93161cfe25e4e3d]
+[pt]
+Caverna Selada
+Subsolo 5
+
+[en #755679fd3f057bc6]
+[pt]
+Caverna Selada - Subsolo 5
+
+[en #aa703e6d93025cfc]
+[pt]
+Planície
+
+[en #6a0d95758e0cdde3]
+[pt]
+Armaduras
+
+[en #77752f8a94df76de]
+[pt]
+Baleia Lunar
+
+[en #b09676bcd25edde1]
+[pt]
+Baleia Lunar
+Pouso
+
+[en #3064f8c28df2b48c]
+[pt]
+Baleia Lunar - Pouso
+
+[en #67279b946d222262]
+[pt]
+Andar da magia
+
+[en #cb3216c7b3fe4f53]
+[pt]
+Moradia
+
+[en #0549317063fae498]
+[pt]
+Andar do labirinto
+
+[en #5f6876c6a9514967]
+[pt]
+Cratera
+Parede inferior
+
+[en #b3b5563795fcb960]
+[pt]
+Cratera - Parede inferior
+
+[en #c3ae52686b9db854]
+[pt]
+Cratera
+Borda
+
+[en #a080ed18016001bd]
+[pt]
+Cratera - Borda
+
+[en #4d64e682f4113b1c]
+[pt]
+Cratera
+Parede superior
+
+[en #592be3be92fda6b7]
+[pt]
+Cratera - Parede superior
+
+[en #65330e7e53ce6697]
+[pt]
+Cratera
+Parede média
+
+[en #1bd75c6871ccadbe]
+[pt]
+Cratera - Parede média
+
+[en #7787ac8ae76d8793]
+[pt]
+O poder
+em um só
+
+[en #15284fb2121ea6f9]
+[pt]
+O poder em um só
+
+[en #08b068453c00d626]
+[pt]
+Andar do poder
