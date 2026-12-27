@@ -11,6 +11,7 @@ FIRST, LAST, CELL, COLUMNS, SHEET = 32, 255, 24, 21, 512
 INSTEAD = {'\x7f': ' ', '\xa0': ' ', '\u02c6': '^', '\u2030': '%', '\u2013': '-', '\u02dc': '~', '\u2021': '\u2020'}  # The font lacks these.
 CLASSIC, BASE = 8, 10  # At 8 a dot of these is a pixel. Their foot is ten dots down the cell, as that of the others.
 MARKS = {'\u0301': ('.##', '##.'), '\u0300': ('##.', '.##'), '\u0302': ('.#.', '#.#'), '\u0303': ('.#.#', '#.#.'), '\u0308': ('##.##',), '\u030a': ('.#.', '#.#', '.#.'), '\u0327': ('.#', '##')}
+OURS = {'g': ('.#####', '##.##.', '##.##.', '.####.', '...##.', '####..')}  # The font's own is easily read as an 8. The last row is under the line.
 SIZE, UP = 32, 2  # At 32 a dot of the letters is two pixels. They sit two higher than the font has them, for the tails of g and y.
 
 
@@ -75,6 +76,10 @@ def classic(ttf, other):
         left, top = (code - FIRST) % COLUMNS * CELL, (code - FIRST) // COLUMNS * CELL
         if has(letter) or has(base) and mark in MARKS:
             dots, length = dots_of(letters, base), round(letters.getlength(base))
+            if base in OURS:
+                rows = OURS[base]
+                dots = {(x, BASE + 1 - len(rows) + y) for y, row in enumerate(rows) for x, dot in enumerate(row) if dot == '#'}
+                length = len(rows[0]) + 1
             if mark in MARKS:
                 if base == 'i':
                     dots = {(x, y) for x, y in dots if y > min(d for _, d in dots)}

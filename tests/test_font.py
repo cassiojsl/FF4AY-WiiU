@@ -92,6 +92,10 @@ class FontTest(unittest.TestCase):
             for accented in word[1:]:
                 self.assertLess(dots(word[0]), dots(accented), accented)
         self.assertEqual(max(y for _, y in dots('A')), max(y for _, y in dots('a')))
+        # The font's own g is easily read as an 8. This one is as high as an o, and has a tail.
+        rows = {letter: [y for _, y in dots(letter)] for letter in 'go'}
+        self.assertEqual(min(rows['g']), min(rows['o']))
+        self.assertEqual(max(rows['g']), max(rows['o']) + 2)
 
     def test_classic_in_the_game(self):
         shots = []
