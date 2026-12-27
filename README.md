@@ -31,7 +31,7 @@ This is a fan project, not affiliated with or endorsed by Square Enix or Nintend
 
 ### New features
 
-- **Spanish and Brazilian Portuguese translations:** neither language was available in the original game, including its European version. English, French and
+- **Spanish and Portuguese translations:** neither language was available in the original game, including its European version. English, French and
   Japanese are also supported.
 - **Picture filters:** Sharp, Bilinear, Soft, Scanlines and CRT, with adjustable saturation.
 - **Pixel fonts:** two optional fonts in the style of the classic games, Pixel and Classic.
